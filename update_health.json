@@ -1,11 +1,16 @@
 {
-  "date": "2026-11-28",
-  "checked_at": "2026-11-28T16:27:51.974116+02:00",
-  "status": "ok",
-  "editorial_status": "current",
-  "editorial_issues": [],
+  "date": "2026-11-29",
+  "checked_at": "2026-11-29T16:29:43.877150+02:00",
+  "status": "editorial_pending",
+  "editorial_status": "pending",
+  "editorial_issues": [
+    "macro_brief.json: missing valid current-day briefing",
+    "macro_brief.json: invalid or expired editorial timestamp"
+  ],
   "issues": [],
   "warnings": [
-    "Calendar: BLS: HTTPError; date-scoped fallback in use if present"
+    "Calendar: BLS: HTTPError; date-scoped fallback in use if present",
+    "macro_brief.json: missing valid current-day briefing",
+    "macro_brief.json: invalid or expired editorial timestamp"
   ]
 }

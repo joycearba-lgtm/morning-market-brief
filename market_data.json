@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T16:26:31.370236+02:00",
+  "updated_at": "2026-11-29T16:28:21.591859+02:00",
   "source": "Bank of Israel",
   "usd_ils": 3.293,
   "rate_date": "2026-11-27T10:21:05.3133752Z",
@@ -18403,16 +18403,12 @@
       "change_percent": 1.77,
       "source": "Yahoo Finance",
       "type": "daily_close",
-      "market_time": 1795779892
+      "market_time": 1795779893
     }
   },
   "commodities": {
     "WTI futures": {
       "history": [
-        {
-          "date": "2026-10-28",
-          "close": 102.78
-        },
         {
           "date": "2026-10-29",
           "close": 102.0
@@ -18510,10 +18506,6 @@
     "Gold futures": {
       "history": [
         {
-          "date": "2026-10-28",
-          "close": 4051.6001
-        },
-        {
           "date": "2026-10-29",
           "close": 4031.3999
         },
@@ -18595,14 +18587,14 @@
         },
         {
           "date": "2026-11-27",
-          "close": 3639.6001
+          "close": 3668.5
         }
       ],
       "history_range": "1mo",
       "history_status": "ok",
       "status": "ok",
-      "value": 3639.6,
-      "change_percent": 2.94,
+      "value": 3668.5,
+      "change_percent": 3.75,
       "source": "Yahoo Finance",
       "type": "daily_close",
       "market_time": 1795808698
