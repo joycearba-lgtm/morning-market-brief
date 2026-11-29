@@ -373,8 +373,9 @@ section.grid .card .value{font-size:11.5px!important}
 <section id="daily-audio-section" class="daily-audio-section" aria-label="סקירת הבוקר להאזנה">
   <div class="daily-audio-head"><strong>🎧 סקירת הבוקר להאזנה</strong></div>
   <p id="daily-audio-status" aria-live="polite">בודק אם הקלטת הבוקר זמינה…</p>
-  <audio id="daily-audio-player" controls preload="none" playsinline style="display:none;width:100%"></audio>
-  <div id="daily-speed-controls" class="daily-speed-controls" role="group" aria-label="מהירות ההאזנה" hidden>
+  <audio id="daily-audio-player" controls preload="none" playsinline src="./audio/morning-brief.mp3" style="display:block;width:100%"></audio>
+  <a id="daily-audio-direct" href="./audio/morning-brief.mp3" style="display:block;margin-top:6px;font-size:13px;color:#07663d">פתיחת ההקלטה האחרונה ישירות</a>
+  <div id="daily-speed-controls" class="daily-speed-controls" role="group" aria-label="מהירות ההאזנה">
     <span>מהירות:</span>
     <button type="button" data-rate="1" aria-pressed="true" aria-label="מהירות פי 1"><bdi>1</bdi></button>
     <button type="button" data-rate="1.5" aria-pressed="false" aria-label="מהירות פי 1.5"><bdi>1.5</bdi></button>
@@ -965,31 +966,29 @@ section.grid .card .value{font-size:11.5px!important}
     }
     add(data.takeaway);return parts;
   }
-  Promise.all([getJson('./daily_audio.json'),getJson('./macro_brief.json')])
-    .then(async ([info,brief])=>{
+  const direct=document.getElementById('daily-audio-direct');
+  status.textContent='ההקלטה האחרונה זמינה להאזנה; בודק את תאריך הסקירה…';
+  player.addEventListener('error',()=>{status.textContent='הנגן לא הצליח לטעון את ההקלטה. אפשר לנסות את הקישור הישיר.';});
+  getJson('./daily_audio.json').then(async info=>{
+    if(info.status!=='ok'||info.file!=='audio/morning-brief.mp3'||!/^\d{4}-\d{2}-\d{2}$/.test(info.date)){
+      status.textContent='הקלטה אחרונה · תאריך לא מאומת';return;
+    }
+    const recordingDate=info.date.split('-').reverse().join('.');
+    const audioUrl='./audio/morning-brief.mp3?v='+encodeURIComponent(info.generated_at||info.date);
+    direct.href=audioUrl;
+    if(player.paused && player.currentTime===0) player.src=audioUrl;
+    const seconds=Number(info.duration_seconds);
+    const duration=Number.isFinite(seconds)?' · '+Math.floor(seconds/60)+':'+String(Math.floor(seconds%60)).padStart(2,'0')+' דקות':'';
+    status.textContent='הקלטה אחרונה · סקירת '+recordingDate+duration;
+    try{
+      const brief=await getJson('./macro_brief.json');
+      if(brief.date!==info.date||info.date!==today)return;
       const digest=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(JSON.stringify(narrationParts(brief))));
       const hash=Array.from(new Uint8Array(digest),b=>b.toString(16).padStart(2,'0')).join('');
-      if(info.status!=='ok'||info.date!==brief.date||info.date>today||info.file!=='audio/morning-brief.mp3'||info.content_hash!==hash||info.coverage!=='full_editorial')
-        throw Error('Audio does not match current briefing');
-      const audioUrl='./audio/morning-brief.mp3?v='+encodeURIComponent(info.generated_at);
-      // Use the native media URL for iOS compatibility; provide a direct link
-      // even if embedded playback fails or the browser cannot buffer a Blob.
-      const direct=document.createElement('a');
-      direct.href=audioUrl;
-      direct.textContent='פתיחת ההקלטה ישירות';
-      direct.style.cssText='display:block;margin-top:6px;font-size:13px;color:#07663d';
-      player.insertAdjacentElement('afterend',direct);
-      player.preload='metadata';
-      player.src=audioUrl;
-      player.style.display='block';if(speedControls)speedControls.hidden=false;
-      const time=new Date(info.generated_at).toLocaleTimeString('he-IL',{timeZone:'Asia/Jerusalem',hour:'2-digit',minute:'2-digit'});
-      const seconds=Number(info.duration_seconds);
-      const duration=Number.isFinite(seconds)?' · '+Math.floor(seconds/60)+':'+String(Math.round(seconds%60)).padStart(2,'0')+' דקות':'';
-      const recordingDate=info.date.split('-').reverse().join('.');
-      status.textContent=(info.date===today?'תואמת לסקירה הנוכחית':'הקלטה אחרונה · סקירת '+recordingDate+' · טרם פורסמה סקירה חדשה')+' · הוכנה '+time+duration;
-      player.addEventListener('error',()=>{status.textContent='אם ההשמעה בנגן אינה זמינה, ניתן לפתוח את ההקלטה ישירות בקישור שלמטה.';});
-    })
-    .catch(()=>{player.style.display='none';if(speedControls)speedControls.hidden=true;status.textContent='הקלטה תוצג כאן לאחר שתהיה מוכנה ותתאים לסקירה הנוכחית.';});
+      if(info.content_hash===hash&&info.coverage==='full_editorial')status.textContent='סקירת היום · '+recordingDate+duration;
+    }catch{}
+  }).catch(()=>{status.textContent='הקלטה אחרונה · לא ניתן לאמת את התאריך כרגע';});
+
 
 })();
 </script>
