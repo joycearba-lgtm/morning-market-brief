@@ -489,7 +489,11 @@ section.grid .card .value{font-size:11.5px!important}
     if (!card) return;
     const value = card.querySelector('.value');
     const sub = card.querySelector('.sub');
-    if (item && item.status === 'ok' && typeof item.value === 'number' && Number.isFinite(item.value)) {
+    const good = q => q && q.status === 'ok' && typeof q.value === 'number' && Number.isFinite(q.value);
+    const previous = lastGoodQuotes.get(label);
+    if (good(item) && (!previous || !previous.market_time || item.market_time >= previous.market_time)) lastGoodQuotes.set(label,item);
+    else if (previous) item = {...previous,refresh_status:'failed'};
+    if (good(item)) {
       value.textContent = item.value.toLocaleString('en-US', {maximumFractionDigits: 2}) + suffix;
       setMovement(card, item.change_percent);
       sub.textContent = quoteTime(item);
@@ -499,6 +503,7 @@ section.grid .card .value{font-size:11.5px!important}
       sub.textContent = 'אין נתון מאומת לעדכון הנוכחי';
     }
   }
+  const lastGoodQuotes = new Map();
   function renderData(data) {
       const indices = data.indices || {};
       const commodities = data.commodities || {};
@@ -645,8 +650,11 @@ section.grid .card .value{font-size:11.5px!important}
    section.append(strong,p);parent.append(section);
    return section;
  }
+ let latestBrief=null;
  function show(brief){
-   if(!brief || !Array.isArray(brief.sections)) return;
+   if(!brief || !Array.isArray(brief.sections) || !brief.sections.some(s=>String(s.heading||'').startsWith('ישראל') && s.bullets?.some(x=>typeof x==='string'&&x.trim()))) return;
+   if(latestBrief && Date.parse(brief.generated_at)<Date.parse(latestBrief.generated_at)) return;
+   latestBrief=brief;
    pane.replaceChildren();advisor.replaceChildren();
    const until=Date.parse(brief.valid_until);
    const localParts=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Jerusalem',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());
@@ -657,9 +665,7 @@ section.grid .card .value{font-size:11.5px!important}
    const checkedLabel=Number.isFinite(generated)?new Date(generated).toLocaleString('he-IL',{timeZone:'Asia/Jerusalem',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}):brief.date;
    stamp.textContent=valid && brief.date!==todayJerusalem?'הסקירה האחרונה · '+checkedLabel+' · סקירת היום טרם פורסמה':valid?(brief.editorial_mode==='researched'?'סקירת בוקר מבוססת מקורות · עודכנה ':'סקירה מוגבלת המבוססת על כותרות · נוצרה ')+checkedLabel:'הסקירה האחרונה התיישנה · '+brief.date;
    if(!valid){
-     addText(pane,'לא פורסמה עדיין סקירת מאקרו מאומתת ליום זה','הסקירה הקודמת הוסתרה כדי שלא תוצג בטעות כסקירה מעודכנת. נתוני המדדים מוצגים בנפרד למעלה.');
-     advisorStatus.textContent='ניסוחי שיחה יומיים יופיעו עם סקירת מאקרו מאומתת';
-     return;
+     addText(pane,'סקירה קודמת · '+checkedLabel,'עדכון יומי חדש עדיין אינו זמין. מוצג התוכן האחרון לצורך הקשר בלבד.');
    }
    function freshnessBadge(meta){
      const raw=meta?.event_date;
@@ -705,7 +711,7 @@ section.grid .card .value{font-size:11.5px!important}
      }
      pane.append(overview);
    }
-   const expansion=document.createElement('details');expansion.className='brief-expansion';
+   const expansion=document.createElement('details');expansion.className='brief-expansion';expansion.open=true;
    const toggle=document.createElement('summary');toggle.textContent='להעמקה ולמקורות';
    expansion.append(toggle);pane.append(expansion);
    for(const section of brief.sections.slice(0,5)){
@@ -745,7 +751,7 @@ section.grid .card .value{font-size:11.5px!important}
    if(brief.takeaway && !/\\d+(?:[.,]\\d+)?\\s*%/.test(brief.takeaway)){addText(expansion,'מוקדי המעקב',brief.takeaway);}
    if(brief.methodology){const m=document.createElement('p');m.className='sub';m.style.cssText='margin:7px 0;font-size:12px';m.textContent=brief.methodology;expansion.append(m);}
    const pointCount=Math.min(3,(brief.advisor||[]).length);
-   advisorStatus.textContent=pointCount?pointCount+' נקודות לשיחה מתוך אירועי הסקירה מ־'+brief.date:'לא נמצא אירוע חדש שמצדיק מסר ייעודי ללקוח היום';
+   advisorStatus.textContent=!valid?'נקודות מהסקירה הקודמת · '+checkedLabel:pointCount?pointCount+' נקודות לשיחה מתוך אירועי הסקירה מ־'+brief.date:'לא נמצא אירוע חדש שמצדיק מסר ייעודי ללקוח היום';
    (brief.advisor||[]).slice(0,3).forEach((item,i)=>{
      if(!item || typeof item!=='object'){ if(typeof item==='string'&&item.trim())addText(advisor,'נקודה '+(i+1),item);return; }
      const el=document.createElement('section');el.className='advisor-point';

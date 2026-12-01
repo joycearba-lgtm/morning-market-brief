@@ -24,6 +24,8 @@ def current_research(candidate, now):
             and isinstance(sections,list) and len(sections)>=2
             and all(isinstance(s,dict) and s.get('bullets') for s in sections)
             and any(s.get('sources') for s in sections)
+            and any(s.get('heading','').startswith('ישראל') and s.get('bullets') for s in sections)
+            and any(s.get('heading','').startswith('העולם') and s.get('bullets') for s in sections)
         )
     except (KeyError,TypeError,ValueError):
         return False
