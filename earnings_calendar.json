@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-30T08:44:36+02:00",
+  "checked_at": "2026-12-01T07:28:04+02:00",
   "items": [
     {
       "company": "CrowdStrike",
@@ -60,6 +60,16 @@
       "expires_at": "2026-12-10T00:00:00+02:00",
       "confirmed": true,
       "source_url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026"
+    },
+    {
+      "company": "Adobe",
+      "ticker": "ADBE",
+      "report_date": "2026-12-09",
+      "release_window": "לאחר סגירת המסחר בארה״ב; השיחה בחצות שבין 9 ל־10 בדצמבר בישראל",
+      "call_at": "2026-12-10T00:00:00+02:00",
+      "expires_at": "2026-12-10T00:00:00+02:00",
+      "confirmed": true,
+      "source_url": "https://www.adobe.com/investor-relations.html"
     }
   ]
 }
