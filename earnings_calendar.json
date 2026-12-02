@@ -1,26 +1,6 @@
 {
-  "checked_at": "2026-12-01T07:28:04+02:00",
+  "checked_at": "2026-12-02T07:34:37+02:00",
   "items": [
-    {
-      "company": "CrowdStrike",
-      "ticker": "CRWD",
-      "report_date": "2026-12-01",
-      "release_window": "אחרי סגירת המסחר בארה״ב. השיחה בחצות לפי שעון ישראל, בלילה שלאחר תאריך הדוח",
-      "call_at": "2026-12-02T00:00:00+02:00",
-      "expires_at": "2026-12-02T00:00:00+02:00",
-      "confirmed": true,
-      "source_url": "https://crowdstrike.gcs-web.com/news-releases/news-release-details/crowdstrike-announces-date-fiscal-third-quarter-2027-financial"
-    },
-    {
-      "company": "Marvell Technology",
-      "ticker": "MRVL",
-      "report_date": "2026-12-01",
-      "release_window": "לפני שיחת המשקיעים; שעת פרסום מדויקת לא צוינה",
-      "call_at": "2026-12-01T23:30:00+02:00",
-      "expires_at": "2026-12-01T23:30:00+02:00",
-      "confirmed": true,
-      "source_url": "https://investor.marvell.com/news-events/press-releases/detail/1041/marvell-technology-inc-announces-conference-call-to-review-third-quarter-of-fiscal-year-2027-financial-results"
-    },
     {
       "company": "Salesforce",
       "ticker": "CRM",
