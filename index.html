@@ -1038,7 +1038,25 @@ section.grid .card .value{font-size:11.5px!important}
     recordingUrl=audioUrl;
     expectedDuration=Number(info.duration_seconds)||0;
     direct.href=audioUrl;
-    if(player.paused && player.currentTime===0) player.src=audioUrl;
+    if(player.paused && player.currentTime===0) {
+      player.controls=false;
+      status.textContent='טוען את ההקלטה המלאה…';
+      try {
+        const response=await fetch(audioUrl,{cache:'reload',signal:AbortSignal.timeout(15000)});
+        if(!response.ok||response.status===206)throw Error('Incomplete audio response');
+        const file=await response.blob();
+        if(!file.size)throw Error('Empty audio response');
+        const url=URL.createObjectURL(file);
+        player.src=url;
+        window.addEventListener('pagehide',event=>{
+          if(!event.persisted)URL.revokeObjectURL(url);
+        });
+      } catch {
+        player.src=audioUrl;
+      } finally {
+        player.controls=true;
+      }
+    }
     const seconds=Number(info.duration_seconds);
     const duration=Number.isFinite(seconds)?' · '+Math.floor(seconds/60)+':'+String(Math.floor(seconds%60)).padStart(2,'0')+' דקות':'';
     status.textContent='הקלטה אחרונה · סקירת '+recordingDate+duration;
