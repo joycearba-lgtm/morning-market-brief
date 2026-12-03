@@ -1073,19 +1073,23 @@ section.grid .card .value{font-size:11.5px!important}
 })();
 </script>
 <!-- FORECAST_SNAPSHOT_START -->
-<script type="application/json" id="forecast-snapshot">{"checked_at":"2026-12-03T07:27:53.611459+02:00","israel":{"rate_now":{"status":"ok","value":3.25,"as_of":"2026-12-03","source":"Bank of Israel official interest API","source_url":"https://boi.org.il/PublicApi/GetInterest","detail":"API rate checked on date shown; not the date of last rate decision"},"rate_1y":{"status":"unavailable","reason":"BOI expectation older than 35 days"},"inflation_1y":{"status":"unavailable","reason":"BOI expectation older than 35 days"},"inflation_now":{"status":"ok","value":1.1,"as_of":"2026-10","source":"CBS Israel CPI","source_url":"https://api.cbs.gov.il/index/data/price?id=120010&last=16&coef=true&format=json&download=false&lang=en","detail":"Last 12-month CPI change; reference month"}},"us":{"rate_now":{"status":"unavailable"},"inflation_now":{"status":"unavailable"},"inflation_1y":{"status":"unavailable","reason":"TimeoutError"},"rate_1y":{"status":"unavailable","reason":"Latest verified 12-month projection expired"}}}</script>
+<script type="application/json" id="forecast-snapshot">{"checked_at":"2026-12-03T10:28:07+02:00","israel":{"rate_now":{"status":"ok","value":3.25,"as_of":"2026-12-03","source":"Bank of Israel official interest API","source_url":"https://boi.org.il/PublicApi/GetInterest","detail":"API rate checked on date shown; not the date of last rate decision"},"rate_1y":{"status":"unavailable","reason":"BOI expectation older than 35 days"},"inflation_1y":{"status":"unavailable","reason":"BOI expectation older than 35 days"},"inflation_now":{"status":"ok","value":1.1,"as_of":"2026-10","source":"CBS Israel CPI","source_url":"https://api.cbs.gov.il/index/data/price?id=120010&last=16&coef=true&format=json&download=false&lang=en","detail":"Last 12-month CPI change; reference month"}},"us":{"rate_now":{"status":"ok","value":3.875,"as_of":"2026-10-28","source":"Federal Reserve","source_url":"https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm","display":"3.75%–4.00% · החלטת 28.10","lower":3.75,"upper":4},"inflation_now":{"status":"ok","value":0.4,"as_of":"2026-10","source":"BLS","source_url":"https://www.bls.gov/news.release/archives/cpi_11102026.htm","display":"+0.4% חודשי · אוקטובר","detail":"BLS לא פרסמה שינוי שנתי לאוקטובר 2026 עקב היעדר מדד השוואה לאוקטובר 2025."},"rate_1y":{"status":"ok","value":4.1,"as_of":"2026-09-16","source":"Federal Reserve SEP","source_url":"https://www.federalreserve.gov/monetarypolicy/files/fomcprojtabl20260916.pdf","display":"4.1% · חציון הפד לסוף 2027","expires_at":"2026-12-10T00:00:00+02:00"},"inflation_1y":{"status":"ok","value":3.04206,"as_of":"2026-11","source":"Cleveland Fed / FRED","source_url":"https://fred.stlouisfed.org/series/EXPINF1YR","display":"3.04% · צפי נובמבר"}}}</script>
 <!-- FORECAST_SNAPSHOT_END -->
+<script type="application/json" id="us-forecast-reference">{"rate_now":{"status":"ok","value":3.875,"as_of":"2026-10-28","source":"Federal Reserve","source_url":"https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm","display":"3.75%–4.00% · החלטת 28.10","lower":3.75,"upper":4},"inflation_now":{"status":"ok","value":0.4,"as_of":"2026-10","source":"BLS","source_url":"https://www.bls.gov/news.release/archives/cpi_11102026.htm","display":"+0.4% חודשי · אוקטובר","detail":"BLS לא פרסמה שינוי שנתי לאוקטובר 2026 עקב היעדר מדד השוואה לאוקטובר 2025."},"rate_1y":{"status":"ok","value":4.1,"as_of":"2026-09-16","source":"Federal Reserve SEP","source_url":"https://www.federalreserve.gov/monetarypolicy/files/fomcprojtabl20260916.pdf","display":"4.1% · חציון הפד לסוף 2027","expires_at":"2026-12-10T00:00:00+02:00"},"inflation_1y":{"status":"ok","value":3.04206,"as_of":"2026-11","source":"Cleveland Fed / FRED","source_url":"https://fred.stlouisfed.org/series/EXPINF1YR","display":"3.04% · צפי נובמבר"}}</script>
 <script>
 (function(){
   const asof = document.getElementById('forecast-asof');
   const fields = [...document.querySelectorAll('[data-forecast]')];
+  const usReference=JSON.parse(document.getElementById('us-forecast-reference').textContent);
   function display(data){
     for(const el of fields){
       const [country,key] = el.dataset.forecast.split('.');
-      const q = data?.[country]?.[key];
+      let q = data?.[country]?.[key];
+      const reference=country==='us'?usReference[key]:null;
+      if(reference && (q?.status!=='ok' || (q.as_of||'')<=reference.as_of))q=reference;
       const observationTime = q?.as_of ? Date.parse(q.as_of.length===7 ? q.as_of+'-01' : q.as_of) : NaN;
       const daysOld = (Date.now()-observationTime)/86400000;
-      const maxAge = key === 'rate_1y' ? 35 : key === 'inflation_1y' ? 75 : key === 'inflation_now' ? 100 : 21;
+      const maxAge = q===reference && reference ? (key==='rate_now'?65:100) : key === 'rate_1y' ? 35 : key === 'inflation_1y' ? 75 : key === 'inflation_now' ? 100 : 21;
       const stale = !Number.isFinite(daysOld) || daysOld < -1 || daysOld > maxAge;
       if(q?.status !== 'ok' || typeof q.value !== 'number' || !Number.isFinite(q.value) || stale || (q.expires_at && Date.now() >= Date.parse(q.expires_at))){
         el.textContent='אין צפי מאומת';
@@ -1093,10 +1097,10 @@ section.grid .card .value{font-size:11.5px!important}
         el.title='';
         continue;
       }
-      el.textContent = (key==='rate_now' && typeof q.lower==='number' && typeof q.upper==='number'
+      el.textContent = q.display || (key==='rate_now' && typeof q.lower==='number' && typeof q.upper==='number'
         ? q.lower.toFixed(2)+'%–'+q.upper.toFixed(2)+'%'
         : q.value.toFixed((country==='us' && key.startsWith('inflation')) || (country==='israel' && key==='rate_now') ? 2 : 1)+'%');
-      el.title = (q.source||'מקור') + ' · ' + (q.as_of||'תאריך לא ידוע');
+      el.title = (q.source||'מקור') + ' · ' + (q.as_of||'תאריך לא ידוע') + (q.detail?' · '+q.detail:'');
     }
     const when = data?.checked_at ? new Date(data.checked_at) : null;
     const date = when && Number.isFinite(when.getTime()) ? when.toLocaleDateString('he-IL',{timeZone:'Asia/Jerusalem'}) : 'לא ידוע';

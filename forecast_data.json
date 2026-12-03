@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03T07:27:53.611459+02:00",
+  "checked_at": "2026-12-03T10:28:07+02:00",
   "israel": {
     "rate_now": {
       "status": "ok",
@@ -28,18 +28,40 @@
   },
   "us": {
     "rate_now": {
-      "status": "unavailable"
+      "status": "ok",
+      "value": 3.875,
+      "as_of": "2026-10-28",
+      "source": "Federal Reserve",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+      "display": "3.75%–4.00% · החלטת 28.10",
+      "lower": 3.75,
+      "upper": 4
     },
     "inflation_now": {
-      "status": "unavailable"
-    },
-    "inflation_1y": {
-      "status": "unavailable",
-      "reason": "TimeoutError"
+      "status": "ok",
+      "value": 0.4,
+      "as_of": "2026-10",
+      "source": "BLS",
+      "source_url": "https://www.bls.gov/news.release/archives/cpi_11102026.htm",
+      "display": "+0.4% חודשי · אוקטובר",
+      "detail": "BLS לא פרסמה שינוי שנתי לאוקטובר 2026 עקב היעדר מדד השוואה לאוקטובר 2025."
     },
     "rate_1y": {
-      "status": "unavailable",
-      "reason": "Latest verified 12-month projection expired"
+      "status": "ok",
+      "value": 4.1,
+      "as_of": "2026-09-16",
+      "source": "Federal Reserve SEP",
+      "source_url": "https://www.federalreserve.gov/monetarypolicy/files/fomcprojtabl20260916.pdf",
+      "display": "4.1% · חציון הפד לסוף 2027",
+      "expires_at": "2026-12-10T00:00:00+02:00"
+    },
+    "inflation_1y": {
+      "status": "ok",
+      "value": 3.04206,
+      "as_of": "2026-11",
+      "source": "Cleveland Fed / FRED",
+      "source_url": "https://fred.stlouisfed.org/series/EXPINF1YR",
+      "display": "3.04% · צפי נובמבר"
     }
   }
 }
