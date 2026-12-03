@@ -10,12 +10,20 @@
       "detail": "API rate checked on date shown; not the date of last rate decision"
     },
     "rate_1y": {
-      "status": "unavailable",
-      "reason": "BOI expectation older than 35 days"
+      "status": "ok",
+      "value": 3.1,
+      "as_of": "2026-10-19",
+      "source": "בנק ישראל · ציטוטי SHIR",
+      "source_url": "https://www.boi.org.il/100367?culture=he",
+      "display": "3.1% · ציפיית שוק מ־19.10"
     },
     "inflation_1y": {
-      "status": "unavailable",
-      "reason": "BOI expectation older than 35 days"
+      "status": "ok",
+      "value": 1.8,
+      "as_of": "2026-11-18",
+      "source": "בנק ישראל · חוזי אינפלציה",
+      "source_url": "https://www.boi.org.il/publications/pressreleases/18-11-26b/",
+      "display": "1.8% · חוזי אינפלציה, פרסום 18.11"
     },
     "inflation_now": {
       "status": "ok",
