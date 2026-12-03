@@ -1,26 +1,6 @@
 {
-  "checked_at": "2026-12-02T07:34:37+02:00",
+  "checked_at": "2026-12-03T07:33:20+02:00",
   "items": [
-    {
-      "company": "Salesforce",
-      "ticker": "CRM",
-      "report_date": "2026-12-02",
-      "release_window": "אחרי סגירת המסחר בארה״ב. השיחה בחצות לפי שעון ישראל, בלילה שלאחר תאריך הדוח",
-      "call_at": "2026-12-03T00:00:00+02:00",
-      "expires_at": "2026-12-03T00:00:00+02:00",
-      "confirmed": true,
-      "source_url": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Announces-Date-of-Third-Quarter-Fiscal-2027-Earnings-Release-and-Webcast/default.aspx"
-    },
-    {
-      "company": "Zscaler",
-      "ticker": "ZS",
-      "report_date": "2026-12-02",
-      "release_window": "אחרי סגירת המסחר בארה״ב. שעה מדויקת לא צוינה",
-      "call_at": "2026-12-02T23:30:00+02:00",
-      "expires_at": "2026-12-02T23:30:00+02:00",
-      "confirmed": true,
-      "source_url": "https://ir.zscaler.com/news-releases/news-release-details/zscaler-host-first-quarter-fiscal-year-2027-earnings-conference"
-    },
     {
       "company": "Synopsys",
       "ticker": "SNPS",
@@ -45,11 +25,21 @@
       "company": "Adobe",
       "ticker": "ADBE",
       "report_date": "2026-12-09",
-      "release_window": "לאחר סגירת המסחר בארה״ב; השיחה בחצות שבין 9 ל־10 בדצמבר בישראל",
+      "release_window": "שעת פרסום הדוח אינה מצוינת בעמוד קשרי המשקיעים. השיחה בחצות שבין 9 ל־10 בדצמבר בישראל",
       "call_at": "2026-12-10T00:00:00+02:00",
       "expires_at": "2026-12-10T00:00:00+02:00",
       "confirmed": true,
       "source_url": "https://www.adobe.com/investor-relations.html"
+    },
+    {
+      "company": "Micron",
+      "ticker": "MU",
+      "report_date": "2026-12-17",
+      "release_window": "שעת פרסום הדוח לא צוינה בהודעת החברה",
+      "call_at": "2026-12-17T23:30:00+02:00",
+      "expires_at": "2026-12-17T23:30:00+02:00",
+      "confirmed": true,
+      "source_url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx"
     }
   ]
 }
