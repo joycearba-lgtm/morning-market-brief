@@ -124,12 +124,12 @@ body{background:var(--bg);color:var(--ink);font-family:Arial,"Noto Sans Hebrew",
 .compact-forecast{margin:10px 0 16px}
 .compact-forecast .section-title{margin-bottom:8px}
 .compact-forecast .section-title h2{font-size:19px;font-weight:850;min-inline-size:0;white-space:normal;overflow-wrap:anywhere}
-.compact-forecast .forecast-card{padding:12px 14px;border:1.5px solid #b8dbc6;border-top:4px solid #067d48;background:#fff;box-shadow:0 4px 14px rgba(0,92,52,.06)}
+.compact-forecast .forecast-card{padding:8px 12px;border:1.5px solid #b8dbc6;border-top:4px solid #067d48;background:#fff;box-shadow:0 4px 14px rgba(0,92,52,.06)}
 .forecast-two-countries{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .forecast-country{min-width:0}
 .forecast-country+.forecast-country{border-right:1px solid #dbe8df;padding-right:12px}
 .forecast-country-name{font-size:17px;font-weight:850;color:#075b3b;margin-bottom:7px}
-.forecast-country-data{display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
+.forecast-country-data{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 10px}
 .forecast-metric{display:grid;grid-template-columns:minmax(0,1fr);gap:2px;min-width:0}
 .forecast-metric > span{font-size:12px;line-height:1.4;font-weight:550;color:#375449}
 .forecast-metric > span,.forecast-metric small{min-inline-size:0;overflow-wrap:anywhere}
@@ -138,18 +138,18 @@ body{background:var(--bg);color:var(--ink);font-family:Arial,"Noto Sans Hebrew",
 .compact-forecast #forecast-asof{font-size:10px;line-height:1.6;margin:11px 0 0!important;border-top:1px solid #e2ece5;padding-top:6px;color:#61776a}
 @media(max-width:760px){
  .compact-forecast .section-title h2{font-size:18px}
- .compact-forecast .forecast-card{padding:10px 10px}
+ .compact-forecast .forecast-card{padding:7px 9px}
  .forecast-two-countries{gap:8px}
  .forecast-country+.forecast-country{padding-right:8px}
- .forecast-country-name{font-size:15px}
- .forecast-country-data{gap:7px}
+ .forecast-country-name{font-size:15px;margin-bottom:4px}
+ .forecast-country-data{gap:5px 8px}
  .forecast-metric{gap:1px}
  .forecast-metric span{font-size:11px;line-height:1.28}
  .forecast-metric strong{font-size:17px;line-height:1.2}
 }
 @media(max-width:480px){
  .forecast-two-countries{grid-template-columns:minmax(0,1fr)}
- .forecast-country+.forecast-country{border-right:0;padding-right:0;border-top:1px solid #dbe8df;padding-top:10px}
+ .forecast-country+.forecast-country{border-right:0;padding-right:0;border-top:1px solid #dbe8df;padding-top:7px}
 }
 #rate-inflation-forecast{scroll-margin-top:14px}
 .forecast-build-label{font-size:11px;font-weight:650;color:#0a7349;margin:-4px 0 7px}
