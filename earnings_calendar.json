@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03T07:33:20+02:00",
+  "checked_at": "2026-12-04T07:31:29+02:00",
   "items": [
     {
       "company": "Synopsys",
@@ -40,6 +40,16 @@
       "expires_at": "2026-12-17T23:30:00+02:00",
       "confirmed": true,
       "source_url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx"
+    },
+    {
+      "company": "Nike",
+      "ticker": "NKE",
+      "report_date": "2026-12-17",
+      "release_window": "אחרי נעילת וול סטריט, בסביבות 23:15 שעון ישראל",
+      "call_at": "2026-12-18T00:00:00+02:00",
+      "expires_at": "2026-12-17T23:00:00+02:00",
+      "confirmed": true,
+      "source_url": "https://investors.nike.com/news-events/press-releases/detail/580/nike-inc-announces-second-quarter-fiscal-2027-earnings-and-conference-call"
     }
   ]
 }

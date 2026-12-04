@@ -1,103 +1,115 @@
 {
-  "date": "2026-12-03",
-  "generated_at": "2026-12-03T07:33:20+02:00",
-  "valid_until": "2026-12-04T09:00:00+02:00",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T07:31:29+02:00",
+  "valid_until": "2026-12-05T09:00:00+02:00",
   "status": "automatic_conditional",
   "editorial_mode": "researched",
-  "title": "מרחב התמרון של איזנקוט הצטמצם, וול סטריט ננעלה במגמה מעורבת",
-  "methodology": "נעילות 2 בדצמבר ומסחר הבוקר באסיה מוצגים לפי מועדיהם.",
+  "title": "תל אביב עלתה בחדות כשהמגעים להרכבת ממשלה התחדשו",
+  "methodology": "נעילות 3 בדצמבר ומסחר הבוקר ביפן מוצגים לפי מועדיהם.",
   "morning_summary": {
-    "event": "בנעילת 2 בדצמבר ירדו המדדים המובילים בתל אביב. בוול סטריט דאו ג׳ונס עלה, נאסד״ק ירד ו־S&P 500 סיים כמעט ללא שינוי.",
-    "impact": "הפיצול בוול סטריט מדגיש את החשיבות של תוצאות החברות ושל עלות המימון, במיוחד במניות שהתמחור שלהן נשען על צמיחה עתידית.",
-    "watch": "דוח התעסוקה האמריקאי לנובמבר יתפרסם מחר, 4 בדצמבר, ב־15:30 שעון ישראל.",
-    "change": "יום אחרי ההסכם בין איזנקוט לבנט, בנט שלל ממשלת מיעוט הנשענת על הרשימה המשותפת, צעד שמצמצם את האפשרויות להשגת תמיכה בכנסת."
+    "event": "בנעילת 3 בדצמבר נרשמו עליות חדות בתל אביב. בוול סטריט הנאסד״ק עלה, דאו ג׳ונס ירד ו־S&P 500 עלה קלות, וחוזי הנפט ירדו.",
+    "impact": "התקדמות במגעים בישראל עשויה להפחית את אי־הוודאות המקומית. בארה״ב, נתוני התעסוקה היום יסייעו להעריך אם ציפיות הריבית מכבידות על שווי המניות.",
+    "change": "מאז הסקירה הקודמת הודיעו שישה חברי כנסת מסיעתו של בנט שימשיכו במגעים עם איזנקוט באופן עצמאי, ופתחו מחדש אפשרות שבנט שלל יום קודם.",
+    "watch": "היום ב־15:30, שעון ישראל, יתפרסם דוח התעסוקה האמריקאי לנובמבר."
   },
   "sections": [
     {
       "heading": "תמונת מצב",
       "bullets": [
-        "בנעילת 2 בדצמבר ירדו המדדים המובילים בתל אביב. בוול סטריט דאו ג׳ונס עלה, נאסד״ק ירד ו־S&P 500 סיים כמעט ללא שינוי. פרשנות: הפיצול בוול סטריט מדגיש את החשיבות של תוצאות החברות ושל עלות המימון, במיוחד במניות שהתמחור שלהן נשען על צמיחה עתידית."
+        "בנעילת 3 בדצמבר נרשמו עליות חדות בתל אביב. בוול סטריט הנאסד״ק עלה, דאו ג׳ונס ירד ו־S&P 500 עלה קלות, וחוזי הנפט ירדו. פרשנות: התקדמות במגעים בישראל עשויה להפחית את אי־הוודאות המקומית. בארה״ב, נתוני התעסוקה היום יסייעו להעריך אם ציפיות הריבית מכבידות על שווי המניות."
       ],
       "sources": [
         {
-          "label": "TV10 · 2.12",
-          "url": "https://tv10.co.il/news/capital-market/tel-aviv-stocks/128058/"
+          "label": "גלובס · 3.12",
+          "url": "https://en.globes.co.il/news/article.aspx?did=1001566046&h=3"
         },
         {
-          "label": "Portfolio Terminal · 2.12",
-          "url": "https://portfolio-terminal.com/markets/stock-market-close/december-2-2026"
+          "label": "AP · 3.12",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-0db2db40f8cd6c091c4a099bd5dea407"
+        },
+        {
+          "label": "WSJ · 3.12",
+          "url": "https://www.wsj.com/finance/commodities-futures/oil-gains-amid-rising-middle-east-tensions-16afefae"
         }
       ]
     },
     {
       "heading": "ישראל — האירועים והמשמעות לשווקים",
       "bullets": [
-        "אחרי בחירות אוקטובר, איזנקוט ממשיך במגעים להרכבת ממשלה. הודעת בנט אמש מצמצמת את הדרכים להשגת תמיכה בכנסת. לגיבוש רוב יש משמעות גם לתקציב 2027, משום שהוא משפיע על היכולת לאשר סדרי עדיפויות ולממן אותם. הגירעון המצטבר ל־12 חודשים עמד באוקטובר על 3.3% מהתוצר, לפי בנק ישראל.",
-        "לפי דיווח מאמש, נציגי צבא מישראל ומלבנון צפויים להיפגש בשבוע הבא. התקדמות במגעים עשויה להשפיע על הערכת הסיכון בצפון ועל ציפיות המשקיעים להוצאות ביטחון."
+        "שישה חברי כנסת מסיעתו של בנט הודיעו ב־3 בדצמבר שינהלו מגעים עצמאיים עם איזנקוט. מבחינת שוק האג״ח, תמיכה בהקמת ממשלה תאפשר להתקדם לדיוני תקציב 2027. היקף הוצאות הביטחון ומקורות המימון ישפיעו על כמות החוב שהמדינה תצטרך לגייס. לפי בנק ישראל, הגירעון המצטבר באוקטובר עמד על 3.3% מהתוצר.",
+        "לפי דיווח שעודכן ב־3 בדצמבר, נציגים צבאיים מישראל ומלבנון צפויים להיפגש בשבוע הבא. התקדמות בשיחות עשויה להפחית את אי־הוודאות לגבי ההוצאות בצפון."
       ],
       "sources": [
         {
-          "label": "רויטרס · 2.12",
-          "url": "https://www.reuters.com/world/middle-east/eisenkots-path-ousting-netanyahu-narrows-coalition-ally-sets-new-demand-2026-12-02/"
+          "label": "רויטרס · 3.12",
+          "url": "https://www.investing.com/news/world-news/israels-eisenkot-back-on-track-in-bid-to-oust-netanyahu-after-brief-coalition-snag-5063832"
         },
         {
           "label": "בנק ישראל · 23.11",
-          "url": "https://www.boi.org.il/en/communication-and-publications/press-releases/the-monetary-committee-decides-on-november-23-2026-to-keep-the-interest-rate-unchanged-at-325-percent/"
+          "url": "https://www.boi.org.il/100908?culture=he"
         },
         {
-          "label": "Times of Israel · 2.12",
-          "url": "https://www.timesofisrael.com/liveblog_entry/israeli-lebanese-military-officials-to-meet-next-week-amid-extended-lull-in-talks/"
+          "label": "Jerusalem Post · 3.12",
+          "url": "https://www.jpost.com/israel-news/article-916919"
         }
       ]
     },
     {
       "heading": "העולם — מה עומד במוקד",
       "bullets": [
-        "סיילספורס פרסמה אמש עלייה בהכנסות ממנויים ותמיכה והעלתה את אמצע תחזית ההכנסות לשנת הכספים. חלק מהגידול הגיע מאיחוד אינפורמטיקה. לקראת דוח התעסוקה, השאלה לשוק הרחב היא אם נתוני השכר והתעסוקה יצדיקו ציפיות לריבית גבוהה יותר. זה עשוי להעלות את שיעור ההיוון של רווחים עתידיים גם בחברות שמעלות תחזיות."
+        "מנכ״ל אנבידיה העיד ב־3 בדצמבר בסנאט על פיקוח היצוא, ואישר ששבבים מתקדמים של החברה הוברחו לסין. אם הפיקוח יוחמר, השפעתו על המכירות תהיה תלויה במוצרים ובשווקים שייכללו בו. במקביל, נתוני תעסוקה ושכר חזקים היום עשויים לחזק ציפיות לריבית גבוהה יותר ולהכביד על שווי רווחים עתידיים."
       ],
       "sources": [
         {
-          "label": "סיילספורס · 2.12",
-          "url": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Third-Quarter-Fiscal-2027-Results/default.aspx"
+          "label": "AP · 3.12",
+          "url": "https://apnews.com/article/nvidia-huang-senate-hearing-12fa076ae441296b2a8f456869eb0a30"
         },
         {
-          "label": "הלשכה האמריקאית לסטטיסטיקת עבודה · לוח דצמבר",
+          "label": "ועדת הבנקאות של הסנאט · 3.12",
+          "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+        },
+        {
+          "label": "BLS · לוח דצמבר",
           "url": "https://www.bls.gov/schedule/2026/12_sched.htm?view=full"
-        },
-        {
-          "label": "רויטרס · 3.12",
-          "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-03/"
         }
       ]
     },
     {
       "heading": "אירופה, אסיה ונפט · בקצרה",
       "bullets": [
-        "סטוקס 600 עלה ב־2 בדצמבר בהובלת מניות הביטחון.",
-        "בפתיחת המסחר ב־3 בדצמבר נרשמו עליות ביפן ובדרום קוריאה.",
-        "חוזי ברנט המשיכו לעלות הבוקר לאחר עלייה אמש, על רקע דיווחים על פגיעות בתעבורה הימית במצר הורמוז."
+        "סטוקס 600 סיים את 3 בדצמבר בעלייה קלה, בסיוע מניות ביטחון ובינה מלאכותית.",
+        "בפתיחת המסחר ביפן ב־4 בדצמבר עלה הניקיי בעוד טופיקס הרחב ירד.",
+        "חוזי ברנט ו־WTI ירדו בסגירת 3 בדצמבר."
       ],
       "sources": [
         {
-          "label": "רויטרס · 2.12",
-          "url": "https://www.reuters.com/markets/europe/european-shares-muted-after-rally-with-fed-outlook-focus-2026-12-02/"
+          "label": "רויטרס · 3.12",
+          "url": "https://www.reuters.com/markets/europe/european-shares-gain-industrials-tech-boost-ahead-huang-testimony-economic-data-2026-12-03/"
         },
         {
-          "label": "רויטרס · 3.12",
-          "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-03/"
+          "label": "WSJ · 4.12",
+          "url": "https://www.wsj.com/finance/stocks/asian-stocks-rally-need-fundamentals-beyond-buybacks-support-measures-ca8bdc4b"
+        },
+        {
+          "label": "WSJ · 3.12",
+          "url": "https://www.wsj.com/finance/commodities-futures/oil-gains-amid-rising-middle-east-tensions-16afefae"
         }
       ]
     },
     {
       "heading": "אירועים קרובים",
       "bullets": [
-        "דוח התעסוקה האמריקאי לנובמבר יתפרסם מחר, 4 בדצמבר, ב־15:30 שעון ישראל.",
-        "סינופסיס תדווח ב־8 בדצמבר אחרי נעילת וול סטריט. שיחת המשקיעים בחצות, עם כניסת 9 בדצמבר בישראל."
+        "היום ב־15:30, שעון ישראל, יתפרסם דוח התעסוקה האמריקאי לנובמבר.",
+        "המנדט של איזנקוט מסתיים ביום ראשון, 6 בדצמבר, עם אפשרות לבקש הארכה. ביום שלישי סינופסיס תדווח אחרי נעילת וול סטריט."
       ],
       "sources": [
         {
-          "label": "הלשכה האמריקאית לסטטיסטיקת עבודה · לוח דצמבר",
+          "label": "BLS · לוח דצמבר",
           "url": "https://www.bls.gov/schedule/2026/12_sched.htm?view=full"
+        },
+        {
+          "label": "AP · 3.12",
+          "url": "https://apnews.com/article/israel-elections-netanyahu-eisenkot-knesset-middle-east-c3c451618d4538910a905083b0e44f83"
         },
         {
           "label": "סינופסיס · 5.11",
@@ -108,14 +120,14 @@
   ],
   "advisor": [
     {
-      "title": "סיילספורס · קצב הצמיחה של הפעילות הקיימת",
-      "insight": "העלאת התחזית של סיילספורס מגיעה ברבעון שבו אינפורמטיקה כבר תרמה להכנסות. בדיקת קצב הצמיחה של המנויים בניכוי הרכישה עוזרת לאמוד את הביקוש למוצרים הקיימים.",
-      "client_impact": "השוואה בין תחזית ההכנסות לתחזית הרווחיות תעזור להעריך אם עלויות שילוב הפעילות הנרכשת עלולות לדחות את התרומה לרווח.",
-      "reference": "סיילספורס · 2.12",
-      "source_url": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Third-Quarter-Fiscal-2027-Results/default.aspx",
-      "event_date": "2026-12-02"
+      "title": "תקציב 2027 ועלות החוב",
+      "insight": "ההתקדמות במגעים עשויה להפחית את אי־הוודאות סביב הקמת ממשלה. כדי להעריך את המשמעות לאג״ח ממשלתיות, צריך לראות כיצד הממשלה תממן את הוצאות הביטחון.",
+      "client_impact": "אם המימון יישען על גיוס חוב גדול מהצפוי, ההיצע הנוסף עשוי ללחוץ על מחירי האג״ח הארוכות גם בתקופה של רגיעה פוליטית.",
+      "reference": "רויטרס · 3.12",
+      "source_url": "https://www.investing.com/news/world-news/israels-eisenkot-back-on-track-in-bid-to-oust-netanyahu-after-brief-coalition-snag-5063832",
+      "event_date": "2026-12-03"
     }
   ],
   "takeaway": "",
-  "audio_market_summary": "בסגירת 2.12 תל אביב 35 ירד ב־0.34% ותל אביב 125 ירד ב־0.53%. אס אנד פי 500 ירד ב־0.04%, נאסדק קומפוזיט ירד ב־0.45% ודאו ג׳ונס עלה ב־0.63%."
+  "audio_market_summary": "בנעילת 3.12 מדד אס אנד פי 500 עלה ב־0.06%, נאסדק קומפוזיט עלה ב־0.34% ודאו ג׳ונס ירד ב־0.20%. בתל אביב שני המדדים המובילים עלו, אך לא אומתו שיעורי עלייה תואמים לנתוני הסגירה בקובץ האתר."
 }
