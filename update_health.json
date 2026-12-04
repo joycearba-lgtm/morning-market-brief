@@ -1,14 +1,11 @@
 {
-  "date": "2026-12-03",
-  "checked_at": "2026-12-03T07:28:06.567319+02:00",
-  "status": "editorial_pending",
-  "editorial_status": "pending",
-  "editorial_issues": [
-    "macro_brief.json: missing valid current-day briefing"
-  ],
+  "date": "2026-12-04",
+  "checked_at": "2026-12-04T08:15:52.736388+02:00",
+  "status": "ok",
+  "editorial_status": "current",
+  "editorial_issues": [],
   "issues": [],
   "warnings": [
-    "Calendar: BLS: HTTPError; date-scoped fallback in use if present",
-    "macro_brief.json: missing valid current-day briefing"
+    "Calendar: BLS: HTTPError; date-scoped fallback in use if present"
   ]
 }
