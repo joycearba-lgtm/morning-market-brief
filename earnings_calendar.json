@@ -1,11 +1,31 @@
 {
-  "checked_at": "2026-12-04T07:31:29+02:00",
+  "checked_at": "2026-12-05T07:29:17+02:00",
   "items": [
+    {
+      "company": "AutoZone",
+      "ticker": "AZO",
+      "report_date": "2026-12-08",
+      "release_window": "לפני פתיחת המסחר בארה״ב, לפני 16:30 בישראל. שעה מדויקת לא צוינה",
+      "call_at": "2026-12-08T17:00:00+02:00",
+      "expires_at": "2026-12-08T17:00:00+02:00",
+      "confirmed": true,
+      "source_url": "https://about.autozone.com/investor-relations/news-events"
+    },
+    {
+      "company": "lululemon",
+      "ticker": "LULU",
+      "report_date": "2026-12-08",
+      "release_window": "שעת פרסום הדוח לא צוינה. השיחה ב־23:30 בישראל",
+      "call_at": "2026-12-08T23:30:00+02:00",
+      "expires_at": "2026-12-08T23:30:00+02:00",
+      "confirmed": true,
+      "source_url": "https://corporate.lululemon.com/newsroom/press-releases/2026/11-24-2026-113020277"
+    },
     {
       "company": "Synopsys",
       "ticker": "SNPS",
       "report_date": "2026-12-08",
-      "release_window": "אחרי סגירת המסחר בארה״ב; שעת פרסום מדויקת לא צוינה",
+      "release_window": "אחרי סגירת המסחר בארה״ב. השיחה בחצות שבין 8 ל־9 בדצמבר בישראל",
       "call_at": "2026-12-09T00:00:00+02:00",
       "expires_at": "2026-12-09T00:00:00+02:00",
       "confirmed": true,
@@ -47,7 +67,7 @@
       "report_date": "2026-12-17",
       "release_window": "אחרי נעילת וול סטריט, בסביבות 23:15 שעון ישראל",
       "call_at": "2026-12-18T00:00:00+02:00",
-      "expires_at": "2026-12-17T23:00:00+02:00",
+      "expires_at": "2026-12-18T00:00:00+02:00",
       "confirmed": true,
       "source_url": "https://investors.nike.com/news-events/press-releases/detail/580/nike-inc-announces-second-quarter-fiscal-2027-earnings-and-conference-call"
     }
