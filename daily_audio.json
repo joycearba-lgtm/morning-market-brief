@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "status": "ok",
   "file": "audio/morning-brief.mp3",
   "engine": "BlueTTS open source",
   "voice": "libri_female_6147",
-  "generated_at": "2026-12-04T07:33:12.984918+02:00",
-  "brief_generated_at": "2026-12-04T07:31:29+02:00",
-  "content_hash": "41f9be82fff636476904cd5d0d0c50681e9ffe73a0dd91f70425cee5f2cc64b6",
-  "duration_seconds": 168.6,
+  "generated_at": "2026-12-05T07:31:39.357513+02:00",
+  "brief_generated_at": "2026-12-05T07:29:17+02:00",
+  "content_hash": "cdf14272f1c9f50fa601c545da26acbd691d6f7e42e11b01673239b2fd03c033",
+  "duration_seconds": 194.7,
   "coverage": "full_editorial",
   "narration_version": 4
 }
