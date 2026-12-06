@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-05T07:29:17+02:00",
+  "checked_at": "2026-12-06T07:33:15+02:00",
   "items": [
     {
       "company": "AutoZone",
@@ -50,6 +50,16 @@
       "expires_at": "2026-12-10T00:00:00+02:00",
       "confirmed": true,
       "source_url": "https://www.adobe.com/investor-relations.html"
+    },
+    {
+      "company": "General Mills",
+      "ticker": "GIS",
+      "report_date": "2026-12-17",
+      "release_window": "בבוקר לפי שעון מרכז ארה״ב, לפני השידור ב־16:00 שעון ישראל. שעה מדויקת לא צוינה",
+      "call_at": "2026-12-17T16:00:00+02:00",
+      "expires_at": "2026-12-17T16:00:00+02:00",
+      "confirmed": true,
+      "source_url": "https://investors.generalmills.com/press-releases/press-release-details/2026/General-Mills-to-Webcast-Fiscal-2027-Second-Quarter-Earnings-Results-on-December-17-2026/default.aspx"
     },
     {
       "company": "Micron",
