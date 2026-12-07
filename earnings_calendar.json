@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-06T07:33:15+02:00",
+  "checked_at": "2026-12-07T07:32:12+02:00",
   "items": [
     {
       "company": "AutoZone",
@@ -12,16 +12,6 @@
       "source_url": "https://about.autozone.com/investor-relations/news-events"
     },
     {
-      "company": "lululemon",
-      "ticker": "LULU",
-      "report_date": "2026-12-08",
-      "release_window": "שעת פרסום הדוח לא צוינה. השיחה ב־23:30 בישראל",
-      "call_at": "2026-12-08T23:30:00+02:00",
-      "expires_at": "2026-12-08T23:30:00+02:00",
-      "confirmed": true,
-      "source_url": "https://corporate.lululemon.com/newsroom/press-releases/2026/11-24-2026-113020277"
-    },
-    {
       "company": "Synopsys",
       "ticker": "SNPS",
       "report_date": "2026-12-08",
@@ -30,6 +20,16 @@
       "expires_at": "2026-12-09T00:00:00+02:00",
       "confirmed": true,
       "source_url": "https://investor.synopsys.com/news/news-details/2026/Synopsys-Announces-Earnings-Release-Date-For-Fourth-Quarter-and-Fiscal-Year-2026/default.aspx"
+    },
+    {
+      "company": "Casey’s General Stores",
+      "ticker": "CASY",
+      "report_date": "2026-12-08",
+      "release_window": "אחרי סגירת המסחר בארה״ב. השיחה ב־9 בדצמבר ב־15:30 שעון ישראל",
+      "call_at": "2026-12-09T15:30:00+02:00",
+      "expires_at": "2026-12-09T15:30:00+02:00",
+      "confirmed": true,
+      "source_url": "https://investor.caseys.com/news-releases/news-release-details/caseys-announces-timing-second-quarter-earnings-release-and-5"
     },
     {
       "company": "Broadcom",
