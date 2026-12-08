@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T07:32:12+02:00",
+  "checked_at": "2026-12-08T07:32:08+02:00",
   "items": [
     {
       "company": "AutoZone",
@@ -22,16 +22,6 @@
       "source_url": "https://investor.synopsys.com/news/news-details/2026/Synopsys-Announces-Earnings-Release-Date-For-Fourth-Quarter-and-Fiscal-Year-2026/default.aspx"
     },
     {
-      "company": "Casey’s General Stores",
-      "ticker": "CASY",
-      "report_date": "2026-12-08",
-      "release_window": "אחרי סגירת המסחר בארה״ב. השיחה ב־9 בדצמבר ב־15:30 שעון ישראל",
-      "call_at": "2026-12-09T15:30:00+02:00",
-      "expires_at": "2026-12-09T15:30:00+02:00",
-      "confirmed": true,
-      "source_url": "https://investor.caseys.com/news-releases/news-release-details/caseys-announces-timing-second-quarter-earnings-release-and-5"
-    },
-    {
       "company": "Broadcom",
       "ticker": "AVGO",
       "report_date": "2026-12-09",
@@ -52,14 +42,24 @@
       "source_url": "https://www.adobe.com/investor-relations.html"
     },
     {
-      "company": "General Mills",
-      "ticker": "GIS",
-      "report_date": "2026-12-17",
-      "release_window": "בבוקר לפי שעון מרכז ארה״ב, לפני השידור ב־16:00 שעון ישראל. שעה מדויקת לא צוינה",
-      "call_at": "2026-12-17T16:00:00+02:00",
-      "expires_at": "2026-12-17T16:00:00+02:00",
+      "company": "Oracle",
+      "ticker": "ORCL",
+      "report_date": "2026-12-14",
+      "release_window": "אחרי סגירת המסחר בארה״ב. שיחת המשקיעים בחצות שבין 14 ל־15 בדצמבר בישראל",
+      "call_at": "2026-12-15T00:00:00+02:00",
+      "expires_at": "2026-12-15T00:00:00+02:00",
       "confirmed": true,
-      "source_url": "https://investors.generalmills.com/press-releases/press-release-details/2026/General-Mills-to-Webcast-Fiscal-2027-Second-Quarter-Earnings-Results-on-December-17-2026/default.aspx"
+      "source_url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx"
+    },
+    {
+      "company": "Accenture",
+      "ticker": "ACN",
+      "report_date": "2026-12-17",
+      "release_window": "הדוח יפורסם לפני שיחת המשקיעים ב־15:00 שעון ישראל. שעת הפרסום המדויקת לא צוינה",
+      "call_at": "2026-12-17T15:00:00+02:00",
+      "expires_at": "2026-12-17T15:00:00+02:00",
+      "confirmed": true,
+      "source_url": "https://newsroom.accenture.com/news/2026/accenture-to-announce-first-quarter-fiscal-2027-results"
     },
     {
       "company": "Micron",
