@@ -1,26 +1,6 @@
 {
-  "checked_at": "2026-12-08T07:32:08+02:00",
+  "checked_at": "2026-12-09T07:32:29+02:00",
   "items": [
-    {
-      "company": "AutoZone",
-      "ticker": "AZO",
-      "report_date": "2026-12-08",
-      "release_window": "לפני פתיחת המסחר בארה״ב, לפני 16:30 בישראל. שעה מדויקת לא צוינה",
-      "call_at": "2026-12-08T17:00:00+02:00",
-      "expires_at": "2026-12-08T17:00:00+02:00",
-      "confirmed": true,
-      "source_url": "https://about.autozone.com/investor-relations/news-events"
-    },
-    {
-      "company": "Synopsys",
-      "ticker": "SNPS",
-      "report_date": "2026-12-08",
-      "release_window": "אחרי סגירת המסחר בארה״ב. השיחה בחצות שבין 8 ל־9 בדצמבר בישראל",
-      "call_at": "2026-12-09T00:00:00+02:00",
-      "expires_at": "2026-12-09T00:00:00+02:00",
-      "confirmed": true,
-      "source_url": "https://investor.synopsys.com/news/news-details/2026/Synopsys-Announces-Earnings-Release-Date-For-Fourth-Quarter-and-Fiscal-Year-2026/default.aspx"
-    },
     {
       "company": "Broadcom",
       "ticker": "AVGO",
@@ -50,6 +30,26 @@
       "expires_at": "2026-12-15T00:00:00+02:00",
       "confirmed": true,
       "source_url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx"
+    },
+    {
+      "company": "Jabil",
+      "ticker": "JBL",
+      "report_date": "2026-12-16",
+      "release_window": "לפני פתיחת המסחר בארה״ב. שעת פרסום מדויקת לא צוינה",
+      "call_at": "2026-12-16T15:30:00+02:00",
+      "expires_at": "2026-12-16T15:30:00+02:00",
+      "confirmed": true,
+      "source_url": "https://investors.jabil.com/news/news-details/2026/Jabils-First-Quarter-of-Fiscal-Year-2027-Earnings-Announcement-Set/default.aspx"
+    },
+    {
+      "company": "Lennar",
+      "ticker": "LEN",
+      "report_date": "2026-12-16",
+      "release_window": "אחרי סגירת המסחר בארה״ב. שיחת המשקיעים ב־17 בדצמבר ב־18:00 שעון ישראל",
+      "call_at": "2026-12-17T18:00:00+02:00",
+      "expires_at": "2026-12-17T18:00:00+02:00",
+      "confirmed": true,
+      "source_url": "https://investors.lennar.com/press-releases/2026/12-02-2026-213019513"
     },
     {
       "company": "Accenture",
