@@ -1,11 +1,13 @@
 {
-  "date": "2026-12-08",
-  "checked_at": "2026-12-08T19:01:29.871827+02:00",
+  "date": "2026-12-09",
+  "checked_at": "2026-12-09T21:17:01.134135+02:00",
   "status": "ok",
   "editorial_status": "current",
   "editorial_issues": [],
   "issues": [],
   "warnings": [
+    "News: ביטחון: HTTPError",
+    "News: מאקרו ישראל: HTTPError",
     "Calendar: BLS: HTTPError; date-scoped fallback in use if present"
   ]
 }
