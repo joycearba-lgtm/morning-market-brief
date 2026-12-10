@@ -1,13 +1,13 @@
 {
-  "checked_at": "2026-12-09T21:17:00.632140+02:00",
-  "date": "2026-12-09",
+  "checked_at": "2026-12-10T23:13:35.570295+02:00",
+  "date": "2026-12-10",
   "mode": "today",
   "events": [
     {
-      "title": "החלטת ריבית הפד",
-      "at": "2026-12-09T21:00:00+02:00",
-      "source": "Federal Reserve",
-      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "title": "מדד המחירים לצרכן (CPI)",
+      "at": "2026-12-10T15:30:00+02:00",
+      "source": "BLS – official dated schedule (fallback)",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
       "priority": 1
     }
   ],
