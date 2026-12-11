@@ -1,16 +1,6 @@
 {
-  "checked_at": "2026-12-10T07:28:10+02:00",
+  "checked_at": "2026-12-11T07:35:30+02:00",
   "items": [
-    {
-      "company": "Ciena",
-      "ticker": "CIEN",
-      "report_date": "2026-12-10",
-      "release_window": "לפני פתיחת המסחר בארה״ב. שעת פרסום מדויקת לא צוינה",
-      "call_at": "2026-12-10T15:30:00+02:00",
-      "expires_at": "2026-12-10T15:30:00+02:00",
-      "confirmed": true,
-      "source_url": "https://investor.ciena.com/news/news-details/2026/Ciena-Announces-Reporting-Date-and-Web-Broadcast-for-Fiscal-Fourth-Quarter-and-Year-End-2026-Results/default.aspx"
-    },
     {
       "company": "Oracle",
       "ticker": "ORCL",
@@ -52,16 +42,6 @@
       "source_url": "https://newsroom.accenture.com/news/2026/accenture-to-announce-first-quarter-fiscal-2027-results"
     },
     {
-      "company": "General Mills",
-      "ticker": "GIS",
-      "report_date": "2026-12-17",
-      "release_window": "בבוקר לפי שעון מרכז ארה״ב, לפני השידור ב־16:00 שעון ישראל. שעה מדויקת לא צוינה",
-      "call_at": "2026-12-17T16:00:00+02:00",
-      "expires_at": "2026-12-17T16:00:00+02:00",
-      "confirmed": true,
-      "source_url": "https://investors.generalmills.com/press-releases/press-release-details/2026/General-Mills-to-Webcast-Fiscal-2027-Second-Quarter-Earnings-Results-on-December-17-2026/default.aspx"
-    },
-    {
       "company": "Micron",
       "ticker": "MU",
       "report_date": "2026-12-17",
@@ -80,6 +60,26 @@
       "expires_at": "2026-12-18T00:00:00+02:00",
       "confirmed": true,
       "source_url": "https://investors.nike.com/news-events/press-releases/detail/580/nike-inc-announces-second-quarter-fiscal-2027-earnings-and-conference-call"
+    },
+    {
+      "company": "Darden Restaurants",
+      "ticker": "DRI",
+      "report_date": "2026-12-18",
+      "release_window": "לפני פתיחת המסחר בארה״ב. שעת פרסום מדויקת לא צוינה",
+      "call_at": "2026-12-18T15:30:00+02:00",
+      "expires_at": "2026-12-18T15:30:00+02:00",
+      "confirmed": true,
+      "source_url": "https://investor.darden.com/news-releases/news-release-details/darden-restaurants-release-fiscal-2027-second-quarter-results"
+    },
+    {
+      "company": "Paychex",
+      "ticker": "PAYX",
+      "report_date": "2026-12-22",
+      "release_window": "לפני פתיחת המסחר בארה״ב. שעת פרסום מדויקת לא צוינה",
+      "call_at": "2026-12-22T16:30:00+02:00",
+      "expires_at": "2026-12-22T16:30:00+02:00",
+      "confirmed": true,
+      "source_url": "https://investor.paychex.com/news-events/press-releases/detail/862/paychex-schedules-second-quarter-fiscal-2027-earnings"
     }
   ]
 }
