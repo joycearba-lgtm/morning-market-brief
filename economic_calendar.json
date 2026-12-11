@@ -1,16 +1,8 @@
 {
-  "checked_at": "2026-12-10T23:13:35.570295+02:00",
-  "date": "2026-12-10",
-  "mode": "today",
-  "events": [
-    {
-      "title": "מדד המחירים לצרכן (CPI)",
-      "at": "2026-12-10T15:30:00+02:00",
-      "source": "BLS – official dated schedule (fallback)",
-      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
-      "priority": 1
-    }
-  ],
+  "checked_at": "2026-12-12T00:17:16.379013+02:00",
+  "date": "2026-12-12",
+  "mode": "upcoming",
+  "events": [],
   "source_note": "Includes dated BLS official schedule fallback when feed blocked; confirm any changes at the linked agency.",
   "errors": [
     "BLS: HTTPError"
