@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T00:15:47.164189+02:00",
+  "updated_at": "2026-12-12T22:57:30.108372+02:00",
   "source": "Bank of Israel",
   "usd_ils": 3.326,
   "rate_date": "2026-12-11T10:22:05.3360313Z",
@@ -10067,7 +10067,7 @@
       "change_percent": 1.09,
       "source": "Yahoo Finance",
       "type": "daily_close",
-      "market_time": 1797027347
+      "market_time": 1797027359
     },
     "Dow Jones": {
       "history": [
@@ -14274,13 +14274,17 @@
         {
           "date": "2026-12-10",
           "close": 4113.9302
+        },
+        {
+          "date": "2026-12-11",
+          "close": 4149.3901
         }
       ],
       "history_range": "5y",
       "history_status": "ok",
       "status": "ok",
-      "value": 4113.93,
-      "change_percent": -0.13,
+      "value": 4149.39,
+      "change_percent": 0.86,
       "source": "Yahoo Finance",
       "type": "daily_close",
       "market_time": 1796989468
@@ -18398,13 +18402,17 @@
         {
           "date": "2026-12-10",
           "close": 4040.22
+        },
+        {
+          "date": "2026-12-11",
+          "close": 4075.8999
         }
       ],
       "history_range": "5y",
       "history_status": "ok",
       "status": "ok",
-      "value": 4040.22,
-      "change_percent": -0.16,
+      "value": 4075.9,
+      "change_percent": 0.88,
       "source": "Yahoo Finance",
       "type": "daily_close",
       "market_time": 1796989667
@@ -18413,10 +18421,6 @@
   "commodities": {
     "WTI futures": {
       "history": [
-        {
-          "date": "2026-11-11",
-          "close": 86.53
-        },
         {
           "date": "2026-11-12",
           "close": 88.74
@@ -18496,23 +18500,23 @@
         {
           "date": "2026-12-10",
           "close": 81.91
+        },
+        {
+          "date": "2026-12-11",
+          "close": 77.2
         }
       ],
       "history_range": "1mo",
       "history_status": "ok",
       "status": "ok",
-      "value": 76.95,
-      "change_percent": -6.06,
+      "value": 77.2,
+      "change_percent": -5.75,
       "source": "Yahoo Finance",
       "type": "daily_close",
       "market_time": 1797026398
     },
     "Gold futures": {
       "history": [
-        {
-          "date": "2026-11-11",
-          "close": 4000.5
-        },
         {
           "date": "2026-11-12",
           "close": 3885.3
@@ -18592,13 +18596,17 @@
         {
           "date": "2026-12-10",
           "close": 3745.8
+        },
+        {
+          "date": "2026-12-11",
+          "close": 3743.7
         }
       ],
       "history_range": "1mo",
       "history_status": "ok",
       "status": "ok",
-      "value": 3753.4,
-      "change_percent": 0.2,
+      "value": 3743.7,
+      "change_percent": -0.06,
       "source": "Yahoo Finance",
       "type": "daily_close",
       "market_time": 1797026395

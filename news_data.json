@@ -1,19 +1,12 @@
 {
-  "updated_at": "2026-12-11T22:15:48.910090+00:00",
+  "updated_at": "2026-12-12T20:57:32.786075+00:00",
   "status": "ok",
   "items": [
-    {
-      "title": "נעילה בתל אביב: ת\"א 35 ללא שינוי, מניות הבנייה הובילו את העליות - גלובס",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6U0xvSk00cEpkdUh4RWFBRW5kM01hT1ItNE53SHNiSXB0a0JHZF8xaTBlVXRYQ3BqdGVBOWVjak11Y0FmVWhfSVA0c3hWVklEMmdjTmZfb2JaV1BjWUNHQ2ZTMlpfOXpY?oc=5",
-      "source": "גלובס",
-      "published_at": "2026-12-11T06:16:20+00:00",
-      "region": "ישראל"
-    },
     {
       "title": "הבורסה ננעלה בעליות של כ-1%; מדד נפט וגז נפל - גלובס",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpVmc5YmZndkVBR2o4cXpQS3JmdjR1VkVEb2FNOXcydWloc3B2TTVWU1BicXpUY0dGVk9NMGtZcmdsSHo2ZFUydC0yTVJjUDhsaFcyLUxoUmdZNi1IZXFoaWtqYmI0YWc3?oc=5",
       "source": "גלובס",
-      "published_at": "2026-12-11T05:18:51+00:00",
+      "published_at": "2026-12-11T12:38:33+00:00",
       "region": "ישראל"
     },
     {
@@ -24,195 +17,153 @@
       "region": "ישראל"
     },
     {
-      "title": "האתגר הבא של מניות הבנקים: להצדיק את השווי הגבוה שלהן - כלכליסט",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5FbllHQkJNRm9PVHg5ejdwRG9kQS1hSktWT19INzZ1aThyYk8tNXZGa2p0YWNzTkJNN3Mzdnc1YzFOV2o3b2JzV1lncGhKODBKQWhwU2tjdHgzUE92UDRyMkRLQQ?oc=5",
-      "source": "כלכליסט",
-      "published_at": "2026-12-10T20:16:07+00:00",
-      "region": "ישראל"
-    },
-    {
-      "title": "וול סטריט צוללת, תל אביב מגיבה: הבורסה נצבעה באדום, אבל מניה אחת בלטה במיוחד - PassportNews",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBHb0c2NWE4SUpVWlB6NkZQRmZDNDAwQWkxVkZ4SFBzd3JSTUpPREN5MUJNcUdLVTMxUWduU3FGVUlyRWxOcFFQZFV4UkM4U0ZYR0l3?oc=5",
-      "source": "PassportNews",
-      "published_at": "2026-12-10T16:12:00+00:00",
-      "region": "ישראל"
-    },
-    {
-      "title": "בורסת ת\"א ננעלה בירידות קלות; מניות הביטוח זינקו, ירידות בטכנולוגיה - גלובס",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zX3E1Z0FoeEN2engwOV9jWkpkNGFDQjRMUkhUdlJzZEY0RVlzT25naFZJbGhTSXQ4dXNtVWdNUENtV2RXNDZ2Y0JWLUJzMWcwbDBtMXB4b1M4b3E3bDZaRnJEd2U2RmRn?oc=5",
-      "source": "גלובס",
-      "published_at": "2026-12-10T15:11:29+00:00",
-      "region": "ישראל"
-    },
-    {
-      "title": "האבסורד בשוק האג\"ח המקומי עוד יתפוצץ לכולנו בפרצוף - שוק ההון - TheMarker - TheMarker",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRlotM19Ndy1NQ2hZSG5HajZ2bUF1NFllRzZYcmg3LTdEMXpXYVk1N2wzZkVrUHVWMnNndWd1Qld0Qi02a29rZzlwRHlRM05NaXA4TEhBcHlNb1ItQ3Ffb25wb3o2bXJibUUwMXJPRHVfeG1UcERwa2l4MkJkbG1BZnRUUnhadk1DTGZkT0ZTMjBicW9FVlRtNG1YS0liQlRhTV9V?oc=5",
-      "source": "TheMarker",
-      "published_at": "2026-12-10T06:31:00+00:00",
-      "region": "ישראל"
-    },
-    {
-      "title": "מדד הבנקים עלה 0.9%, קמטק ירדה 4.3% בנעילה בת\"א - ביזפורטל",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0T01rMkJXNFg0LXBNU2NwY0N2anhKUWE0cFQwZlBuWmJjWXFDU0NKRkZ1cmVYbGVCV1ludkdMY2Ywb0JJYWJjTW5ibzJIcV80VklqUk9jTEtJcGUydDA0dV90aWExOGhCMElFSWtOS2k?oc=5",
-      "source": "ביזפורטל",
-      "published_at": "2026-12-10T02:46:00+00:00",
-      "region": "ישראל"
-    },
-    {
-      "title": "הבנק הבינלאומי: טלפון, סניפים, בעלים, מניה, דיבידנד ומדד השירות - פואנטה",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81Z0ZGN1ZDMlVqcHpDdjZ1a3hHbTEyR3ozUkhNdVJ6ZmhLQVdUdHIyd3ozSi14U2ktVWhpSzItS2dSY2pyNWZZeHJBSVRLb2RRUWdpc2dPYWRRMWdlOUV2cGlLOHROSUtrRWc?oc=5",
-      "source": "פואנטה",
-      "published_at": "2026-12-10T00:43:55+00:00",
-      "region": "ישראל"
-    },
-    {
-      "title": "Oil prices drop, AI stocks stabilize following Wall Street sell-off - Boston Herald",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMVN6M2ZXTmd3ZDU5V09zaGhhR0xXMG9NSnBrWUpycHdudXoxcEFmNXRsV3NqcVFabkZrcGluNy14VTlhT0llMm1tcGtfTEtTUTRndnFwdjNvdmViNy1BOGFuZjBjRFYtRTNGRUVKRjBLR25pQnh2TGRDbWoxay13d2o2M2VFa2xTekVKQVNnWl9rTXI1TGZZclJndkpjTldZcV8yZWpPczNHcDQ?oc=5",
-      "source": "Boston Herald",
-      "published_at": "2026-12-11T22:08:56+00:00",
+      "title": "Is Wall Street Losing Confidence in Bitcoin After the Latest Crash? - The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWEozYnVFUkRVTlpHeTNNY3VxTFVaelZxWGZ2azBRVm1nc2VCR2JPWGdhLUIzZ3FlV0JRRThoZkUzck93Sm1HaHhubXpKTmw5N1cwT3JXOHpmLURKTjhiUzdtQmlJZWFoNWw5SkVybEVmYWwzaE5XWDJkYUZNNm5xRXlRYy1wWHJaNGlBTUNQMEhFXzh3MzVvcy1MUi1FeGw5ZkhSQWE4dnBPa29naVhwdXJqRlp6cWhPS3JMekkzQXdGWWQ5QjFWR2ZHNHJ3bUxzZUhvc2VpcHFsZXo4MDltaTNFMA?oc=5",
+      "source": "The Globe and Mail",
+      "published_at": "2026-12-12T20:31:35+00:00",
       "region": "חו״ל"
     },
     {
-      "title": "Wall Street stocks stage partial rebound after AI-led rout - AFP.com",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVTl4WW1WVnJKaGU2YmY2TDY5d18wRG9WS3hRUWNZZzVURFJNMmt5U2pKR1Y2VlE5Wmt4Z3kxanFWSHRJWFp0TDJveU9aUmVveG9NREEzMTcycjBvNkVXV0ptRmRZWU81cVVKTGVhXzhKa184SHE3WmhmWDBMaTlvTUVfZW9tV2Jq?oc=5",
-      "source": "AFP.com",
-      "published_at": "2026-12-11T22:03:03+00:00",
+      "title": "Federal Reserve looks to raise interest rates - Fox News",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9aZE5Gdm5KcGtkanY4SFoxU0c5MVUtRUlHSkpsNS1fZm40U3VtbHdDaXJnTEpqNTd1LWFRb1l0eHprZ1BkdnVzRFJBekU3aUoyMnZSazNn?oc=5",
+      "source": "Fox News",
+      "published_at": "2026-12-12T20:31:10+00:00",
       "region": "חו״ל"
     },
     {
-      "title": "Wall Street Logs Weekly Losses Despite Nasdaq, S&P 500 Rebound - marketscreener.com",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNEdjd0JPek9QWXJfS2ZnMldMZnIwRE9lS0FIQUtxLU9oek5idG9FM0l4Q2g4R1hEU1k1OWdUMFpldlhjRHRBSm1PczVHMWJHTV9ENjlpZC1uVGpLZnN2d21EenhlSTh4dVEzcHZ3WnoxMEMtZWlGY0I1VTEwc3RVSlQ0R1NLUXc4ZXU1ck5xUEw5NU1Vd1hoekNLZE9NOGtBRmRXMGs3ODZOaUR1QU1FeWpRRzM?oc=5",
-      "source": "marketscreener.com",
-      "published_at": "2026-12-11T21:48:16+00:00",
+      "title": "SCHD Is Up 33% in 2026. Here's Where Wall Street Analysts Think It's Going in 2027. - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRnNjMnB1T05jQmtZQTVUcGpGU3JTZ2VWNlZhQV9aSmV6V3ZjdUFQSno4WGcxVUkwbDNLYjE3dk82UDVwQkNFWEFLNDc4azNnbHhudGJZanlIV0NjQ0lUWnd0d2gxc3Q5TGNlU3R6bm5tby16V3BjTmliZnVuX0RIaWVzN3pzNmNtNFBnMWFsTndoak93YjdKcHhxSjlfck0?oc=5",
+      "source": "Nasdaq",
+      "published_at": "2026-12-12T20:20:00+00:00",
       "region": "חו״ל"
     },
     {
-      "title": "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now - The Journal Gazette",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPRThMUU5sS2trMDltWEFIdF9WbkdGaXhIMTg5SGUxVHEyNEVKR1VoLUtIRFFWaWJTRURTN1UtNVREczdCb1ROOVpRbFBhUmxLNXJpbHJXZVdENjJEcS1VVm1vMUVzOEFIZGxvSnBiakxLLWxrZURlRVFudnJOMm90WmNFMmtOenM4S2I3VXJXdFoxdWp2STNMMFIybENVcm9FV2tfMmE5Y3pIR1hmVVBicDVHY3NDWUpFTkZVVnlKQk5uUE9rcGpmNHVZaTJ0dEtJeld1dlE3MGNyVGllM1N3TFo4b0F2eGxPZ1l3WU9GYjNRc056NTFxaW05UFJuS3d2bTdodg?oc=5",
-      "source": "The Journal Gazette",
-      "published_at": "2026-12-11T21:47:00+00:00",
+      "title": "Is Wall Street Losing Confidence in Bitcoin After the Latest Crash? - 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTzZCbVNHZjhtZjJscnVha0dtMVNZV2JiX0RLSU9Mc0F2Nkg4Sm5zOGQtazM2czI3YjFCaE1xaXdWeXVsUHJrbWNjTVloNlZBZ093M0VNckFTbDZNdTAtb0x2cENYbTFBcWR6VHJBSW5wVlFIZWJsVFpzQlZZbjJrSVJ5XzloZnNzTHgtLVVncEtqVXBUY29rb2tmR0FYcXMzYWJZMDdHNUNjTVdxcWVoMFVURUZaLUhPa3o2Z0pLaDdDOVk?oc=5",
+      "source": "24/7 Wall St.",
+      "published_at": "2026-12-12T19:59:00+00:00",
       "region": "חו״ל"
     },
     {
-      "title": "Can Birkenstock Get Back on Track? Analysts Weigh In - WWD",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVWxvdVlGMGVTczliYnJfZ2l3ZVNNQUNFRGVKM09LcnBDWlFDSGwyekNiREZlb3J2bFgzY0VtVktWbnhhdFhzZnV0aXFHenU5RDB4YXk0c0NSRmhHVy03U0tfSlpWR3dpZXJYYV9zbVNKMWFtMTBoX1Vfa2c1bUswVW9kMUpYdXgxOVlZYkZ3T3J4NWljMnJpcEI2M3RJLXZGTVZDbFdob0RLeW5hS1ExTzlMRTF0SXlOWktN?oc=5",
-      "source": "WWD",
-      "published_at": "2026-12-11T21:27:20+00:00",
+      "title": "NBA star Tristan Thompson's brutal message for Wall Street: Financial advisers are lazy - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNkhQRGJ4S0t6OGdXRlFCUkJRQ1NsLXVRRUVibVFRUlplYmJOclRvWmFTVGxGWko2bkx6b0ZjeEVabGFQNFhpUVhvUkJmTXFjMnBOcldEYTY1NFE0WGhYNEFZMkhyZGVxNDBpN3V4eDF0N21RSVZXVjZzYXFjUVVzV3Y4QnlkOGE2Q1ZDbDl4MU5QZW5ZNXA0S3g2RkotZ3VhM0taMllsb3ZnQkZnU0RaSGxPR0FHaWFyZTlXWG5Qbk9rRjUtaU1EMVA3bC11dzI0LVBKWmZKU21QQQ?oc=5",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-12T17:59:18+00:00",
       "region": "חו״ל"
     },
     {
-      "title": "Chicago Fed president: Inflation worsening in ‘disturbing’ ways and central bank is falling behind - Chicago Tribune",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdEJwU21YQl9Pd3I3d0pfNjBvWWxFVkxyUjQ5elZ1T2ExRXJZNmN5TXdSazdsa245RkN2LU9ZODRlLV9RQVNXMk1kZDVKcUN1S0VXd2Y4VTE2SEJVdDI0VTE1MUVKRWhaWUR2SkV5TXFLM29uVF9Hd3lIbTBLOV9MeU5BVm9IdTVnVnItdQ?oc=5",
-      "source": "Chicago Tribune",
-      "published_at": "2026-12-11T21:15:54+00:00",
+      "title": "Will Lisa Cook Leave Her Role as a Federal Reserve Governor? - NEXT.io",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLTBYVXVCUURhckc1YTYxcXRQQUhveWZMT3NVN1p2d0xwVFBrYk03djVoVjlhbWhOYVNjNkJ2MExrZ0Z4WUxvRlFkWm4zMHJpRVNaWV9BOGJKQVAzY2xDbW9kMko5dE1OWDlVd0tJQzR2V0FWT3VMOUh2QVdEV0NTUnpuaVdxY3Zvc0h6QkFmZ09jRDVCWnByT2R5emw0cFFKSWlzQmNLRQ?oc=5",
+      "source": "NEXT.io",
+      "published_at": "2026-12-12T17:47:14+00:00",
       "region": "חו״ל"
     },
     {
-      "title": "Wall Street ends week in the red amid inflation and AI buildout concerns - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdXE4cks1dklGQlZuQzdWZlJ5ZkxEMTNUbGx2YzlSRVBxMkU0TVhmbVBJU3dvYnF3cTBHSGZBeEQ1d2lYT0Q5Z1hSekNMSEhhb3hZNVVra2dJY1Y0emxpN1ZZZnp4eUhJR0NERF9lWHAwMjh6SVF3WS1qNVJvd1ktcVFGRHBFTFRTZWVOblhhQ2pvQktOQ3M1RHNQVnN5bWp3dk13eTR0cjlCeHlYUE4zcG85dFk5QldHSmZSN1BLbGltdTNaSTFvd0c2Sks5NVhM?oc=5",
-      "source": "TradingView",
-      "published_at": "2026-12-11T21:13:37+00:00",
+      "title": "Is Piper Sandler Wrong to Give Up on Netflix? Wall Street Still Sees $84 - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMTJpTl93ZUJhX2w3VGtLS3dWRC1nRGVUSTRKT0xScGh2dXI0MzVDZTJkMnBTUmEtNC1rVlJfNk5hanlEci1rRWRoUWZPaXJaRVZkcEtfY2d0ODdyMUZ6Ti1BYWgtdXRfbFA3THZscjM5dy04dHRXaFhvZTZPX0h5bEQyQXZfUk5sM2Fpbkx1V2xfZVlhNlJrcmZ1WkhkUQ?oc=5",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-12T17:37:42+00:00",
       "region": "חו״ל"
     },
     {
-      "title": "Wall Street’s Great Money Machine Cracks as Fed Turns the Screws - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT1FOTmlYSE4xbU9KLTg1dkFUS2pqak9qRU04dTM1cmFfODAyc0xwWW4tVFlBQllzVU9nYzFHVzY5aXM3bmozSWlGWkdoT0ZHd2J1NTltQURiajVQQ1prZDU2ZGlqMTJfblh6Rmk5MmtwLV9ZeG9zSlk3QlFIUDllX0sxcHdBVEVlQ1Z6Z1FMeE1EUHFSYUpCcV96UFRDZS12ckNNLWo2WHRsMUVzNUlrRmdsbHlCQQ?oc=5",
-      "source": "Bloomberg",
-      "published_at": "2026-12-11T21:12:01+00:00",
+      "title": "AppLovin Soars 16% in a Week as Wall Street Shrugs Off a Short Seller’s “Scam Storefronts” Claim - TIKR.com",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNZzNpUENJRk5YTkEwODhpMW9hRXYzTWgwRkk4VVVCNUFNQ0pGLUw0Qi0wTGtoeGN4QnZmLVpITkNvRXJWWG9XUWp4clQ3a1QyUzNNY1RQSklPc1VFV0ZaMkF4bmFkT25vXzFsOXhVQXhZcGVXcjFaNk5wVF9DN0NiajVwVGtoNkUzT0s4VmNMcUVhRm5XSmxVaWlyMTUtOVh5YXY1UjIyVmo5NmFTNXFWbjMtOUZXUV9UTGNHa1RnU1pOV0d2ZFp1WnFnT0o4dFpvMjF0R2k0bkVjT0pKZjh4Q0szNTdFYmV4ZjBibldfMFk?oc=5",
+      "source": "TIKR.com",
+      "published_at": "2026-12-12T17:26:15+00:00",
       "region": "חו״ל"
     },
     {
-      "title": "'That impacts our consumers': What the Federal Reserve interest rate hike means for your wallet - RochesterFirst",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWDFHc0V2T1FnMXN6eEhlOFBXM0JoR244UTdEeWRKVS1XN19UX1NQQ2NpZV9SZkR0TmVFTlUwMGpyaVNNZnZMSjAxQVhIZVdOdW5tcjQ3YVlER2w3ZWc4aFdDc2pMUGNnRjdFV2tEMUJMd2xQUTVOakYxeW1yc1RiWHpUS09GZnZzZTExcHhkYUUxM29LOVlVOUktaWZqMnh4QkNNb2YxSjdPRTBiZHY1WW9XWWE2cV9rZjlBRXVKQ3FvRi1Ic2JhODVXNFNUYTJSVzliMWZ3?oc=5",
-      "source": "RochesterFirst",
-      "published_at": "2026-12-11T21:09:25+00:00",
+      "title": "Bear Market Worries Are Growing on Wall Street. Here's the 1 Portfolio Move History Says Is Key Right Now. - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb0NPMm1PbFFoZ2FfaW53MmxVcmJ2X1NxYjdxWWJ6M0dnNVh4X2xGbFNncFpOclpGWktIOW1wYUYtODFIMUlDV1luNGUwSEdIcHBTUGlDYnlZb3FDMHNpeFZWT3lkanVDNVZsQlpOV2x1SDJWNVNtemVRY1dxQTlfRkUxM01RTWU4MjhLbk1UcEtXOW5nWEdVUVhwbXVidw?oc=5",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-12T16:20:02+00:00",
       "region": "חו״ל"
     },
     {
-      "title": "The Federal Reserve’s Christopher Waller on where interest rates are headed in 2027 - Atlantic Council",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMjYwb1BSNk4wSmxPMmJEN1VELWFRcGtfelgyZENxeTB3bnZqLUU4dUlYRERNeHpST3lDaDFXS3dvZC01clZlUW1jU2YzZ3FYRURLNlJXMDF3cmxBQ3FTQW1oM3RKU0dSYXlUMURCQ29KQ3JOajM2R2pha25pME9FWThPVlFEcXc5TmVoQ0J0LTNiYl93aGtxTDg3bE55LUV5anBUajlXd0lOYWRLT3ppY0M1UTZFbVpzQWxKLWJ1NGJOU2l5VHdocnh0SEE?oc=5",
-      "source": "Atlantic Council",
-      "published_at": "2026-12-11T21:01:00+00:00",
-      "region": "חו״ל"
-    },
-    {
-      "title": "Morning Brief: Fed Debrief; Focus on U.S. CPI; BoC Raises Rates While SNB Remains on Hold - www.christophe-barraud.com",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcV9LV3NXRnFfM2NadTZvSGU1M3AxbVBhTUlEN0ItUXBwNFkxU3Q4eklMb095VmlJQm1ZenR3U1ljeDh5YnRObXotYVItbkwybFhMV2FxSUF1LTJVdi1lVTF5anA2MFp4TU5laWx3NWdWTUtFcU1neHpQZDg0WWtpRW9oeFBRUGhMclc0bnhYQ18wS0hZdEsyUGR0MDNDUm5TSHl5T0h1cGlucVllRXI2QXRfUmpwSVR1QU9JaWFB?oc=5",
-      "source": "www.christophe-barraud.com",
-      "published_at": "2026-12-10T09:15:05+00:00",
+      "title": "Bear Market Worries Are Growing on Wall Street. Here's the 1 Portfolio Move History Says Is Key Right Now. - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTWdFdnZvMjVXOVdPSUp3bWRlSnBBNFNzMjExRGVOaHg1YVZjMUh1NlNsaEh4RVR4THFuNEVWaC1YNEJIYjdXYVdseTVGM3hPZWNES0pMUldfcWFya3p4VnFLMHgxdVBPRmdSekh0QlAza0FKUGlQVXNpRlhJYnZTUFlOTlgxcU1GYWt2ZFAwamFxZUkxN3NqRnQxZ3FGNzJCdDJvcTlsLTB5dDB3UGZUVVZhWUtJRWJkRlF3QXp3?oc=5",
+      "source": "Nasdaq",
+      "published_at": "2026-12-12T16:20:00+00:00",
       "region": "חו״ל"
     }
   ],
   "macro_items": [
     {
+      "title": "Hiking Into the Rear-View Mirror: Is the Fed Making a Policy Mistake? - The Dark Side Of The Boom",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQVllX2lYLTdnTl9jT0x4VDB5R1pQeFZXSjMyOGVhQlNpOWNNdENaaUFEQXJSWG9fUGVQVnIxVC1nTjFhTzNZWTNsdHctV2VWRjRXUGpOMUV1S0FNZGFJc3pkZnJyUnFPRUFUSTMxMnpwMWgyRmNwY3pnWFlaTEhQZGdB?oc=5",
+      "source": "The Dark Side Of The Boom",
+      "published_at": "2026-12-12T19:30:42+00:00",
+      "region": "מאקרו ארה״ב"
+    },
+    {
+      "title": "Federal Reserve Signals Higher-for-Longer Rates as Neutral Rate Hits 11-Year High, Raising Risks for AI and Crypto Markets - Hokanews",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9BTklCWEdMTUhYWm94d3lORUFEdUgyenRmaS1UTmZqN2JwUEs4VllOekozWkFpTndoRDd4MzhaM3VTcDZNakpOREoyMFNVeHJiR2FiSW5FbzJCMEJxQVAtc2VIWlpJU2UyT1E1U3BYQnpsSmpYTEZSemxUZ20?oc=5",
+      "source": "Hokanews",
+      "published_at": "2026-12-12T18:37:00+00:00",
+      "region": "מאקרו ארה״ב"
+    },
+    {
+      "title": "Janus Henderson Executive Warns of 2027 Fed Hikes as Earnings Growth Peaks - www.tokenpost.com",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ROHZxQmlZVVh3ODFpWXNON2c2RzI0M0VaM2pkWmE4NGdEcFRVempyLXpzTlhHQlpBTUlJOUExMzNIcENINGJreVVNU3JicmhhTWdtV193?oc=5",
+      "source": "www.tokenpost.com",
+      "published_at": "2026-12-12T18:26:08+00:00",
+      "region": "מאקרו ארה״ב"
+    },
+    {
+      "title": "US Bank Stocks Enter Bear Markets as Economic Fears Grow - cwibc.co.id",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HbUJxcDBQMzlLaDBvVDhuMUlmTmJkNWRvdG1tc2N4UUVGUF9GS1JQMXduWkNqUVB3akt0d3VUcFJWb3ZQS1V5OUFVOUxWQTVYX2NOS0VyTlNtQi13TzFR?oc=5",
+      "source": "cwibc.co.id",
+      "published_at": "2026-12-12T18:16:00+00:00",
+      "region": "מאקרו ארה״ב"
+    },
+    {
+      "title": "UBS Sees Increased Risk of January Fed Rate Hike Following Higher Inflation and Growth Projections - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRWRhUHd3empjS2ZrQmo0b2ZxVXZvVTFiNFRjQ2djU2ZXeHk1RmhqekYyQjdsXzBOeDQ5VTJSczItQlZlVHZUcFNVckVQV21FSmFrM2VjZmZ4U05kU1FZN2tMbkNuVl9lWE5qRml1SEJPdkFycGFYa01nd2toa25vb2FNd2ticDY4RmkwcEhQbGEwRGp0SkduQTRBdDM?oc=5",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-12T15:29:02+00:00",
+      "region": "מאקרו ארה״ב"
+    },
+    {
+      "title": "Hawkish US Fed clouds global outlook; SBI sees rupee at 90-92, RBI pause in FY27 - BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMW9KMUs0cmFOclRZbWR2WmN1Vl9odU5QSDJBRF92cHNRaTNrdG5aTDRQcFo0M19GZ3pfZ2IyWEdKRHAxS0o1cUxyaWpLSzR4bTZCTi04OC1pR3ZjQ1ZYNFNoZjl2MURzRk5meFBQYk1ZbzNlYS02VXBSQklFa01aSUZnYVVEeDY1VkpfRU1ONG0xN0liNHJpZnhpVHdOTi01SjdDWkJRZ2tGZmczT3dTejlaMms3eHVhS1BFSVpjN2RKdDhkMUFrWV9IVjVwczZQRmowX1lZU2hGcWfSAeIBQVVfeXFMTk8tampCY09Oak53NWZpaGdURmc4eDJud1JjeUFTWUY5NGN3ZWNJckVyYVRyOG5SUGdhWV9ZX0lzTV9qRldHamVOYVhFWUhkTFNuay1FOHJCMlRpVWVQWGJ1V2VOQW5QYWc0UEppQ3lGRmRCcEl3RXB2cTBEY29VdzdiYW9FcUhuN0g3b3FmNUFuZ1hXTWRTd0pWRUtmR0dtVzQtS1pqYXhGcG8xUF9tc3Q3VEdxZDVqUE9KWE5Hdk1pNUF0TFUtdkFOQlREUFRBcHdQQXVURUVrUzdvNGdDNXhfdw?oc=5",
+      "source": "BusinessLine",
+      "published_at": "2026-12-12T10:06:01+00:00",
+      "region": "מאקרו ארה״ב"
+    },
+    {
+      "title": "'Fed Appears Riding A Tiger': SBI Research's Stark Warning, And Why India May Escape The Chaos - NDTV Profit",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNmYyMVdvdmlsdlFxc1dXc09EbWVPM2pVdTdTdmtiR1FoOHpsQXNHZFlRV1ZDNC1qWFFEcXlSNjdBbTAyTUdzbjl5SG5HWWV3NmFDMGFEcHhybTVPcmo3NG8wNk83MGRQNTQ4YS1YeXJjUnM2U3JQZ2hUU2M5ZGVWcm1VcXRIeWMzbzhDeEtudGdaY0ZhNXZSVm1tdWtxdmZHSGdnREVRb0ExNnhuQzJrVXZlc3pJbFgxWEpaVkRCQjZueGstNjlnMU03X3lEeGPSAdcBQVVfeXFMUDhNazg2dG5EN0pUZzJNdEUtUXdDMW1fY19YYjFHQk1XRjJZMzZwZ0dsVXFTck5vZVpaWWxLdmxoRXNqeGkyaGZldWpxNk5nSUtaZFVCbFFLZnVxYkNVTnExc2k4NHRUU2ViWmVvdU5XbGNMUmVKakhab2RxSHhmS1RzUk5RdkF2N3BPbzVPOUxTUkYzazZ6WGVmZzRhSDltMnRaTEFXdnBib0NTZTlNVUthWno3R0lmcXZ4S1R6OFpKY1hJM2EzX1dGRXd3RnBmNldLYmNjNEU?oc=5",
+      "source": "NDTV Profit",
+      "published_at": "2026-12-12T09:53:27+00:00",
+      "region": "מאקרו ארה״ב"
+    },
+    {
       "title": "FOMC Summary of Economic Projections, December 2026 - Federal Reserve Bank of St. Louis",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcVFsb2FrZ2JDYU02amR5YjltbjM2dFo4NVlKbkYtd3d1dEdQVThzY0ZFM3NMWG8yMjdCS2xnay10TkltWjJGSnVNRmFGN19veFVmRXk3TW0wU1VZVS10YVVRTjlPZExucWpoRDVOM1FYSlRLd0FaREZaYmN0Zy1ZQ3M5UlNpMEtvY2p1VVk0RnIwSVg1WFE?oc=5",
       "source": "Federal Reserve Bank of St. Louis",
-      "published_at": "2026-12-11T21:16:29+00:00",
+      "published_at": "2026-12-12T09:16:29+00:00",
       "region": "מאקרו ארה״ב"
     },
     {
-      "title": "Chicago Fed president: Inflation worsening in ‘disturbing’ ways and central bank is falling behind - Chicago Tribune",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdEJwU21YQl9Pd3I3d0pfNjBvWWxFVkxyUjQ5elZ1T2ExRXJZNmN5TXdSazdsa245RkN2LU9ZODRlLV9RQVNXMk1kZDVKcUN1S0VXd2Y4VTE2SEJVdDI0VTE1MUVKRWhaWUR2SkV5TXFLM29uVF9Hd3lIbTBLOV9MeU5BVm9IdTVnVnItdQ?oc=5",
-      "source": "Chicago Tribune",
-      "published_at": "2026-12-11T21:15:54+00:00",
+      "title": "US Fed Signals More Rate Hikes In 2027, Can Indias Economic Strength Shield Stock Markets? - Free Press Journal",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVTNxWXIwWHNzN1BNNGZOcXhzV25yNXcyajRGYWhFOG9McEZGWW00dl90NGVxeGJuSzNTZk5Rb2xIMW56eXZKcElFSVltN3BYZFJLRS1UMXBHNzc0YTRCcjFTYng1YUFlX082OXRYUERXSlBTWWlJaW1DaXlIZEZQNVhLQ09FNm94RC1sZHVvSDR4RC1VaktVX0N2V1pFWmRRVXBMT3Vsc05ndFlfczYtb1kzeTBIUk1ETVNpT1ZReXpYTTVNeGFXZ9IBzgFBVV95cUxQM0wtalZNaFhXLTl3NmNlaldqZ3BGSTRFYTJ6M2NJYlc4R3lXLVFCbDNiYjQ4QjlzbFdYaVR1RnRUQnJEdm1pX0loZGR3T1NDSnJxVGpXdWRUOU03Ulo0N0JFNGdVa0w3ME5UT2M4MHpnbnBKWXhGOVY2UjlWMVU0NWJpQi1YZ1d6SlRlUXljOG56THJ3QnRkSzJ4eDhGUzVLZl95dG4wcGNsbHZVckM4Tjk3T0tPS2lPMjF6Vmc1czNRdlNMWFZXakFtQ1Ytdw?oc=5",
+      "source": "Free Press Journal",
+      "published_at": "2026-12-12T05:02:52+00:00",
       "region": "מאקרו ארה״ב"
     },
     {
-      "title": "Goolsbee warns inflation may prompt Fed to get aggressive - Bond Buyer",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVngzVThEVzdHTDA3X1RtRFIwcnNvRXBka2dLZW85Tnlna0QtUV9uQlRRYlJFS09ELXdqT0ktNTBZSEZwSm93VUkwaE1kR1hnQ09iQk91NFZNSW9pQXlhTmdHY3VSZUduSlRvMkJ1bDc3bnNyR0NfRnk1anA0ZTNZMlgxWGNCeVBDQVo0aUl3TWFZZw?oc=5",
-      "source": "Bond Buyer",
-      "published_at": "2026-12-11T21:15:01+00:00",
+      "title": "Weekly Market Wrap: December 11, 2026 - Decorah News",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5OVVBqamxEbDJKZ1JhSnpRQlAySnRmcHZIaUEwa1FWRzJlMTNmNmJ1dkZwYklfbzhKRm1nZVdYZUQzYzBWUlVFZE8tQXg0QkQxLVFNUnFwVS0xS0wzaFd6Y2JxbVNYYlpEbmV4ZllUREVhUmpQVzhpdWJncw?oc=5",
+      "source": "Decorah News",
+      "published_at": "2026-12-12T05:00:00+00:00",
       "region": "מאקרו ארה״ב"
     },
     {
-      "title": "Dow falls more than 1,500 points Thursday after Fed rate increase, inflation report - ABC7 WWSB",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOenpRY0xjWmExU1FQX05nNzJWTk4yMFU5RkJhRHA0WHFKRFRaWUd4ZjNUODZnYVRQUkZyMFQ1ekxhVGdNa2s0bUE1ZHpya19fUmJDckdkaGlEbXo1Sm5Ga3dpNXN2QTg4QkI1SE5GWkE3eEwxOThfWXZpUUFnNzRCell6RUJKQy1SczIyNEdrakptQ0xlb2w5dEJ0M1NKVFRZUERaYTc3a0VFSFZwdnFVUF9KUEoydnREN2R2RdIB0AFBVV95cUxNcHo3QXd3YWFFalpwMUtWQnZKQ3p3Y05jWVQtTkI4MW5lZ0FVNEdHUUR3Q2I3UUdtbTBiZVhDTWtnU2JId25aMW05OEptdFlYQmRzYnNFMEtHTE0tcFNiTy1HOUhRLS1VZ1dfZjJVSkM4eFhSNFR0OHZBMmp1Xy1BRHF0VC1hRXRkYThlOTlERnJPRE1zWlVJbFNQRmFja0VzSUtpcXQ1OTBHakcyTHFQc1Q0YnZIQ2ozcVA0YlR2N3o2R0FMWkVoNXRUME1GRGo2?oc=5",
-      "source": "ABC7 WWSB",
-      "published_at": "2026-12-11T20:58:00+00:00",
-      "region": "מאקרו ארה״ב"
-    },
-    {
-      "title": "Fed policymakers express concerns about inflation path - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcHY2RnY4eTVjWUFrUjY5SlJCd1hXZGxnZTAwQnlHR0NiTlhNMHRkZUliT2p6V3ZCT3A1RlJZTVVYdm5tUXZGMkZ6WFNOSTh5cUZuNFFMM2xqRkxDVl83cXdpcG4yUDFWZzRaU1o4UXhhSTJhdjFPaGxIZU1uWlR2aHR2OHc3OHhENTZFLWxaM0NyUFJCVDlSeU8wYXN0VF9W?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-11T20:50:59+00:00",
-      "region": "מאקרו ארה״ב"
-    },
-    {
-      "title": "Treasuries Extend Gains as Tech Stock Losses Fuel Haven Bids - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTUdhMUNTaUZxTEF1V0ZDSzZLa1M3YTM5RnBjbnRoVDFqNmRPYlVtVWxCVjNjWFphOWZVcGRvRTNWQlBBYjcxMk5KQldubHBXY2JBX2hNa1JCQUx6ZzkyRFluYUZ0ckRZUUNlS0ctWUZYZWZfSzZXRklieklNTDgzYmtsXzFDY0ZqeDJnOEhGUS1CVG1DMVpteDJGcHc0QXFSbXZLUk5JSlFmVlBlemFERA?oc=5",
-      "source": "Bloomberg",
-      "published_at": "2026-12-11T20:23:42+00:00",
-      "region": "מאקרו ארה״ב"
-    },
-    {
-      "title": "Federal Reserve Reporting Slight-to-Moderate Growth for the Year - krmsradio.com",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQenJFQ3NDcW9aZ2J1NG1JYzl6by1Tc1pkWFB6R2IyWFRqU3FKT2dBLVdwaTZ5VW1rMjcxX2d3aGZrNGlxb0tXczNnV2VxaEpFR2NNdVBialBONnBxU0JrU2c5YjFXdjdFMFpxZEQxOENFYVdvQnd0RmgxMzA0LXJtQTZKbHNRenR3UkF6VE9NUHloZ2prb3c?oc=5",
-      "source": "krmsradio.com",
-      "published_at": "2026-12-11T17:21:31+00:00",
-      "region": "מאקרו ארה״ב"
-    },
-    {
-      "title": "Fed’s Goolsbee Says Data Center Inflation Is ‘Starting To Spread Out’ — Warns Rate-Hike Path Could Get Steeper - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNWkV4RWdvSVpBODZmVDJXLWQ0aXNDVkdsMjdwckFpcE15WGo3VDdaMGFuelplcTBoRjFTbExLLTRUZmNEMUgyeEptbEl6M2VyXy1ZOFdCZEV3TTZsVTMwTEFUbU1QeFFJLUdROGk0cUZhR2wtYmIyQm1UY3NRakNvRl91UUJETnRoY3R1UnM3R1ZLaU1IMWdfVFlfRmE0dWt3TE02Z19jQTNSRUNqQVg1cXlFOElNcW5LLU9icFFZNk9GbVpqNDlpNnVCTXJqZ2tTQ2FyakxUbndVMHN6LUpaQlRIOEFEa2NOZmF4cUZWRGI3TzQ3d0JLbDZSMA?oc=5",
-      "source": "TradingView",
-      "published_at": "2026-12-11T16:27:43+00:00",
-      "region": "מאקרו ארה״ב"
-    },
-    {
-      "title": "Fed’s Goolsbee Warns of Persistent Inflation as Excess Demand Concerns Grow - Kriptofoni",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOGN1angzUWMycnktMy0yY0JEcUxEQ0traERHdDRFakFMTHlQYl8wWFZxcl8xYXc5T0s4R2NwcjQyaS1ZRjdNTk1YcVloSmUxOTk1VThLNDNRazZHd3RDX083WFZuX21rMTZHV1k3RWRxREZfS0hNOWdmc0NycE96WQ?oc=5",
-      "source": "Kriptofoni",
-      "published_at": "2026-12-11T15:48:00+00:00",
-      "region": "מאקרו ארה״ב"
-    },
-    {
-      "title": "Persistent US inflation may prompt 50 bps Fed rate hikes in H1 2027: ICICI Bank report - ANI News",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZ1R5NC1YQWhqU0dKUmJ5UWVSMkVIWl9tYjI2bEctbXRsczI1cHY4QU12WVJSQUEwM0dySWhuX3otT3l5Q2ZXRUpkZkxwVWFOSU9TQ1JBUEJnZmxKMUluUHp6YmxwREp5NGlEUm9Nd1k0aExnR0MzQ19qRU1JbkxTX0Jyamg3UnU2UXFXSmhOOG1KQmxHTWhxQVBYUnVuVHRuVjc1dWRjWF9KaWpHbGsxaTdSUVI2LVc2djB2VWdTaDNrMS1SWWs1MzJKbElhUmwzQlRN?oc=5",
-      "source": "ANI News",
-      "published_at": "2026-12-11T15:17:00+00:00",
-      "region": "מאקרו ארה״ב"
+      "title": "מה הפיל את הנפט לשפל של 4 חודשים? טריוויה שבועית של ביזפורטל - ביזפורטל",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5xTW5zSFhWYTctbkg4SjNZV3ZCSGJ0eVVDQVJMWjhsSVhzZ3RkdE5GamhsY05PRmI4SWVGa2tIeGRUZFJ3clp0NWRUbm43TkxZLTBFb0Q0OGxlQVNhR0R2ZkdLRXZ2RzlmcS1MZ3RpOHk?oc=5",
+      "source": "ביזפורטל",
+      "published_at": "2026-12-12T06:11:00+00:00",
+      "region": "מאקרו ישראל"
     },
     {
       "title": "משכנתא ל-40 שנה חוסכת 550 שקל בחודש, אבל עולה עוד 382 אלף שקל בריבית - ביזפורטל",
@@ -222,208 +173,159 @@
       "region": "מאקרו ישראל"
     },
     {
+      "title": "אינפלציה בשוודיה עלתה ל-1.9% בנובמבר, סמוך ליעד הבנק המרכזי מאת Investing.com - Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5JZVdYZ2NUWURQRkNnalhpLWRCdVRubkVBWlVTaDAwd3RUWFJ1ZFE2UlZRZjJQRzVfRVhab21vaDFWRUdwUjNPUjBQbW5Sem5vMWpfUVVoVjZqQWo3d291aWNmSVdDQkE5QUZaX2J4UVZxVW9kSmZUWWZR?oc=5",
+      "source": "Investing.com",
+      "published_at": "2026-12-11T08:11:04+00:00",
+      "region": "מאקרו ישראל"
+    },
+    {
       "title": "המחירים עולים, האינפלציה עשויה לרדת: ההפתעה שמחכה לישראלים ביום ראשון | אריאל פייגלין - מעריב",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE51Z3NaMUktY2stdG1nT0dVYzJGa0w0V0xZVFZRQkRBQTVzWWU2aFA0T2dYWDFoaS1HNWw0QWpqaXZwT3drSXVNUWZtV2ZneGJfM0FMNE1nQ2VRTndBXzY2Q1hPU2JtUQ?oc=5",
       "source": "מעריב",
       "published_at": "2026-12-11T04:00:00+00:00",
       "region": "מאקרו ישראל"
-    },
-    {
-      "title": "בדיקה: הריבית של הבנקים על הפלוס והמינוס שלכם - והבנק שמנצח - אייס",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01cVcwSkdJanE0dUpYT2F6RGlkaHhTLS1MRE80SXM3U3Jidkw2YW9FTHRBVFRINHJsbjNVNmNYNnJVc3NCNlJGM2l0cmtsaUJ4dUlYbGtqUW5vNWpFWVdr?oc=5",
-      "source": "אייס",
-      "published_at": "2026-12-10T17:08:00+00:00",
-      "region": "מאקרו ישראל"
-    },
-    {
-      "title": "מייסד ביטקור: \"נציע עד 3% ריבית בהלוואות\" - אייס",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jbGd2Z3N5cWc3QXRsS0NzWTZhbUpKb2ppc1YtcTBaSkttOUpUQ3M2cldNUF8wWGxxZldiWXA3cFhBdnNiZHlIczVOQngwaVk4cTdzNGpKSlFtR0UtNU00?oc=5",
-      "source": "אייס",
-      "published_at": "2026-12-10T16:07:00+00:00",
-      "region": "מאקרו ישראל"
-    },
-    {
-      "title": "הריבית ירדה: מתי מחזור משכנתא באמת חוסך כסף, ומתי העמלות בולעות את הרווח - היום",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvdS1Tbm5aaWhfT3MxTThrWGNCdFFMZXR0cWxsdHNwSkhHbVJwdDl5Y0JueFdwbTQtV0hpMVptU3RTSHIwWW1KMmhqZFJ5RWNrVnEteWN0Q3hYV3dzVWVjTzBKSXF5UQ?oc=5",
-      "source": "היום",
-      "published_at": "2026-12-10T12:34:53+00:00",
-      "region": "מאקרו ישראל"
-    },
-    {
-      "title": "האם שוק האג\"ח מתקרר: מזרחי טפחות ואדגר גייסו בריבית המקסימום - ביזפורטל",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96a1Z6eWdxZy0welV3Q2dvVWVpdGtRS2EwckRKNmpRMGZOcllVR0R5cjluRVRVNWRMMEpLTHlWeENhN3Zja2ZjMWUxR19YZHpIeDBMTHlSUnlQSUtZbHFmSWdXUGdqUQ?oc=5",
-      "source": "ביזפורטל",
-      "published_at": "2026-12-10T12:01:00+00:00",
-      "region": "מאקרו ישראל"
-    },
-    {
-      "title": "הבנק הלאומי השוויצרי צופה אינפלציה גבוהה וצמיחה עולמית מתונה מאת Investing.com - Investing.com",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Xb3hCbU9VRURoSzNZUG0tWWEyM1ZUV210aUFzMHNwY1FsWmV6NWJRMnBzTnhrOXl6WWVkdWxCdVNTT1dKNFVHS0dYdVlGOVBZSzF0YzA0dXp0MmpwTnk4T2ZvNndEOXZDSGRYUTAtVmNMUktLVDdTQ0p3?oc=5",
-      "source": "Investing.com",
-      "published_at": "2026-12-10T09:12:46+00:00",
-      "region": "מאקרו ישראל"
-    },
-    {
-      "title": "הפד נחרץ להמשיך ולהעלות ריבית - פאנדר",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1rT2trd2RnQ05ZSTFiS0ZFUG03aktGa1JKNjZnRnNaU3RUSGRyc0FHdDR5WEtmTGFwVmZlVXJ1cHJxU0RZZ2tiRXhodGJfbUVr?oc=5",
-      "source": "פאנדר",
-      "published_at": "2026-12-10T07:09:04+00:00",
-      "region": "מאקרו ישראל"
-    },
-    {
-      "title": "מזרחי טפחות: הכף בישראל עדיין נוטה להשארת הריבית ללא שינוי - אייס",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBESldjWkhWWkxEZTU2QWpDakpqdEUxRWtzc2lpR0ZlVjIyeG1LN01fMWhObzRsdWcyZU1oT1JEeVRiSnJ5eHlrRlg4VExpbUItUFU1a3FZVUxhSHFMcjU0?oc=5",
-      "source": "אייס",
-      "published_at": "2026-12-10T05:26:30+00:00",
-      "region": "מאקרו ישראל"
-    },
-    {
-      "title": "טראמפ דרש להוריד ריבית, הפד העלה אותה – ועוד 12 חדשות שכדאי לדעת ביום שבו נחגג סילוק נתניהו משלטון בישראל - עניין מרכזי",
-      "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxOV1ZoWW10X1drX2ZuV1pJNDB5S09ZUTBtMm81S19FeG1XOV8tUS1NMnlXUW9DUU1WUTVuNFY5ZmpmMzRsZVJWSmFha1lzanFTQXUtb3lVa2ZBQ0R5NFgteUR4dXg3eTNVNE4yMklJcTd5ajVnRlp0UkdtWUJCX2UycDFCWWJFWWdrLUxNbXdtOGF6TDZYYkF1NzZJUmNHNTBnck4wRHB4WWI4bjduMEVIVU42aW5MaXdveE90X2ZkcmtmSXRDWEJBalh4Y25BUHI0ZHlaOE9GenU1SzZnaGx3anN3YXBBZVY4eGNGNVVxMEZLWm9CaVpnZzc3aGJtWG9TcHBTRUd2N3ZYVVlsbGhlVV9LR3FiUlp3MThUM1R0aURsYWVyRGhaT0dZQnA3aF80M3BReGNVR2pNVmtETlNibEtidGh5cXlSTlE?oc=5",
-      "source": "עניין מרכזי",
-      "published_at": "2026-12-10T05:04:35+00:00",
-      "region": "מאקרו ישראל"
     }
   ],
   "israel_focus": [
     {
-      "title": "בית כנסת שבת אחים בחדרה - כיפה",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWU1Jc0lHbGx4S3hpajd6NEc2eW1sYzlzcFQ5VTVjOTdIS3psSWVVajBsTDh0cnV6d1ZCTjlld2xUSHprdmxuUkZzUHE3R3B6UV96ZVdvNTBNREM2aEwzMC1zOExDcWI0TGNsZklwU2ktcjRGTGZ4OWJHWGdWdkpjeVVjRnB4S1h5dGs5S0xiS1hxcFJNc0pYa28xX1FnSDM4X1BCSQ?oc=5",
-      "source": "כיפה",
-      "published_at": "2026-12-11T21:46:31+00:00",
+      "title": "רימונים ורומנים: הסדרה שחושפת מה באמת קורה במסדרונות הכנסת - גלובס",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56bG1WQ3RvSDlxb1gzZWpleFp1TUdyOU13QVdHNnNxTjl4TUwtaVYyN3BYa0tRR2dvSkFIREtTZ1NWcFhvaE00cmh6S3FMbTlwcTI1WElpUEx3TVgyOGRFZ1NLMU42dkhR?oc=5",
+      "source": "גלובס",
+      "published_at": "2026-12-12T20:31:52+00:00",
+      "region": "בחירות"
+    },
+    {
+      "title": "יומן בחירות: יום שבת, 12 בדצמבר 2026 - זמן ישראל",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5wcE5GV01PeEZJSmtHXzc2a0JHQWU2U0RYbGhaZlBzUkx1aGRTdGVPT3ZnQW03QjNjMWJmRnBwSzQtdXN4?oc=5",
+      "source": "זמן ישראל",
+      "published_at": "2026-12-12T20:18:31+00:00",
+      "region": "בחירות"
+    },
+    {
+      "title": "הוא איים לטבוח ביהודים בבית כנסת בטקסס: חברת הבינה המלאכותית דיווחה לאף-בי-איי - Hebrew News",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1VTXpmbXFxOXo2ZDd6eHREaDZSYlZLaWpmemRheHFOSEhpS0wtb0lrSlNPZzNfOE9CX05zNHZtRC04N3Y5dFhvMDBrOUJ2b1RaX0E?oc=5",
+      "source": "Hebrew News",
+      "published_at": "2026-12-12T19:06:33+00:00",
+      "region": "בחירות"
+    },
+    {
+      "title": "האם חברי כנסת נוספים מהליכוד בדרך לממשלה? הרמז של נאור שירי - היום",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBINm5POWZQcVBUeGl0LXNxSkpGVXFabzdWemVCM21VUUV6c1NVVnlJT1g4MzR3Q1dFWkIxcjBhWF94TERLc2R6SVNJN25jbjZmajczZEs3ZGtmR0VnWlNPOHZ0WFVDd2VsdWwwNg?oc=5",
+      "source": "היום",
+      "published_at": "2026-12-12T14:05:13+00:00",
+      "region": "בחירות"
+    },
+    {
+      "title": "פו דה נהאט בו טאי לאן ולו בו גאו ג'יוי הן בחירות פופולריות, כאשר הדוכן תמיד שוקק לקוחות. - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS2lrSE56Z0IyOGFET2k0NmZaczJaNXhBSGRscGM0TldHTm4zcnJCRkdUeW5pWlZYajZxU1kxZURsY1BLclVxemJ5VDZDS2pTUjd3bDgxcldZLTM2UkR2UXBWUmc4VDZ3SGhiZDdob3l5OHQxMmttcmV5WVhoYzltNnN1a29DNzlaakgxSXBVQW5BMjI2azMyY2J1ZU8yQ3lxYkRjc3pjeHA5eUlM?oc=5",
+      "source": "Vietnam.vn",
+      "published_at": "2026-12-12T13:36:55+00:00",
+      "region": "בחירות"
+    },
+    {
+      "title": "דיווח: במהלך החפיפה שב נתניהו על עמדתו שלפיה יש לתקוף באיראן באופן מיידי - זמן ישראל",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1zdEY4ZEp5NEJaUDlnRDJvRjBjU3JSNlpJbE44TFh6M1gyRmd0d3BDbUFpZUhLQkVoX3hMY0VEUGt2UzY5WEZ5QURkcw?oc=5",
+      "source": "זמן ישראל",
+      "published_at": "2026-12-12T09:25:25+00:00",
+      "region": "בחירות"
+    },
+    {
+      "title": "מכוח פוליטי - להישגים: ממשלה חדשה, אתגר חדש עבור המפלגות הערביות - YNET",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CaHp5bkQ0NmwyTFVTRGRvMDgySHVtUVJ2dHJJNFhacXhzZU9VODRsUHpRM0YwQnNlemFsdks1QTZEMUwzaFVhbEFiS25YSTc3ZEV0SmFOUDRfZw?oc=5",
+      "source": "YNET",
+      "published_at": "2026-12-12T07:22:17+00:00",
+      "region": "בחירות"
+    },
+    {
+      "title": "טיפים לסיכוי כפול היום – בחירות 1X, X2 ותיקו ללא הימור | All Football - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1sQmZTdHN1RDd4Nkd5NXE1cnVpUHZWR1pRbVhoVi0wQ18zNFNWbjY0azdnQkVqQW9xVkZhSlYwN3J2WXE1Rmc3TlhkbUx1YnlWMHFkRFdZMkM?oc=5",
+      "source": "懂球帝",
+      "published_at": "2026-12-12T03:18:38+00:00",
+      "region": "בחירות"
+    },
+    {
+      "title": "וין לונג קיים במקביל בחירות לראשי כפרים, רובעים ושכונות, וכן לחברי ועדת הפיקוח העממית לקדנציה 2026-2031. - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdFZyaWJhRjhweXpxQWpfLU11Z3VOS0liWGZvRFBqQmtiUUFHcXBZTzVDeXByRE5IaVJuSXRUWHl5bXUwV0Jkc0JaaEhJTUtGaUtLLU5pNFd4NnpLX3RUQXBZbFcyZ3lnUDV3UEY5T05GdjVMUE1nSWZ6bmh0ZHZzRUhqNHRQQkNTMUh5T1p0THlYc1ZFMlc5TUtFTGF4b2NnOWdXb0ZWcXdvVktCLUlCQmVMN0kyUGYwdWVpYXNHM2ZGeUV6Umc0eFI3Tnc4SG00dmVLU093?oc=5",
+      "source": "Vietnam.vn",
+      "published_at": "2026-12-12T02:31:24+00:00",
       "region": "בחירות"
     },
     {
       "title": "בחירות המניות המובילות של גולדמן זאקס בסקטור הכלים לקראת 2027 מאת Investing.com - Investing.com",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zeGVQdmRPdDBIZHdQZmpxaUppeWF0YVlMNUtXbzY2SkVqVWY1ekFMNERMSHRQYlNSOUFjeWtXdGx1S1JFYi1nR1d5d2dMQzB6Sy01dU9MSGhxaUJnUUtOTDdLaGhGX0xPLTlRY1pZczA?oc=5",
       "source": "Investing.com",
-      "published_at": "2026-12-11T19:24:08+00:00",
+      "published_at": "2026-12-11T19:27:57+00:00",
       "region": "בחירות"
     },
     {
-      "title": "עד +55% פוטנציאל רווח: בחירות ה-AI הללו צומחות לקראת עונת הדוחות מאת Investing.com - Investing.com",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50WDVqamRwVkhsSjk3VlZldDlEWjhsLWk0dnhqcGV3MXlqdkNYNXBiakZ4eVBWUWotSzc1SHd5YjR6aTBUU2pITVE0MmFUbDF0TWxjV3U1YlJSQjU4MEQyb25Od3YtUDV0SXZKNS1GNVo?oc=5",
-      "source": "Investing.com",
-      "published_at": "2026-12-11T15:26:55+00:00",
-      "region": "בחירות"
-    },
-    {
-      "title": "Piper Sandler משנה את תמהיל מניות האינטרנט ומציגה את בחירות 2027 מאת Investing.com - Investing.com",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1FQ3hGN0R6SjBoWUptNTdZY2VEd0J5TVZrY1o3YXRLQmQtZVpNTUpNTUtYS2F0NzExQlZnTkEyMklucmg2OGZmN2J4OWRZV1BfNjdzLV8wS1pMQ3FVS2hlay03Rml2akFCOGFGQ0Z2TGo?oc=5",
-      "source": "Investing.com",
-      "published_at": "2026-12-11T13:41:55+00:00",
-      "region": "בחירות"
-    },
-    {
-      "title": "בחירות האינטרנט המובילות של ג’יי פי מורגן צ’ייס ל-2027 מאת Investing.com - Investing.com",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Ud1B4cFFYZl9tODlYMTZJZmdrbnJEWlJZSlNpdFFLNnVaUGkzZ0FUcmo1cm5wYzRURXZjVkE3UHF5RkFtUzNBVGZ1V1ZmU3NCWURhdnZRYXlMWXNrSmhWVlpWN01hN1gtS3RRSU5LNkw?oc=5",
-      "source": "Investing.com",
-      "published_at": "2026-12-11T12:28:23+00:00",
-      "region": "בחירות"
-    },
-    {
-      "title": "קואליציה קשה ואופוזיציה חסרת מעצורים: המבחן הגדול של איזנקוט | אבי בניהו - מעריב",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE83RWZkYXNQYWMxbmdPYWo2TEY1R21ITlo1RDJLdGNYWGZra05HY2lQVHVVYS04NWtVYzBWTnRsalQ2SzJuNzQ3UGRHWkhIeU8tdl9UQm84V2dMUzkwWENTTUxNQXE?oc=5",
-      "source": "מעריב",
-      "published_at": "2026-12-11T12:16:00+00:00",
-      "region": "בחירות"
-    },
-    {
-      "title": "הסערה סביב מנכ\"ל אנבידיה לימדה דבר אחד מפתיע על כנסת ישראל | עו\"ד אהוד פלג - מעריב",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Ha19nMnBtU0F0WjZBMHZ4c3FuM1lwU1VuRGpkR2JTcUxDbF9IYkdEdEZ5SFlSd2t6WlF0UnNhVjEzOEZlZFBxVk9Ka0pESWNyVldCVTh5NVBOS3g2V2ZQSmd0dng?oc=5",
-      "source": "מעריב",
-      "published_at": "2026-12-11T11:20:00+00:00",
-      "region": "בחירות"
-    },
-    {
-      "title": "חמישה חברי כנסת ממפלגות הקואליציה התנגדו לממשלת איזנקוט וזכו למחיאות כפיים מהימין - אמס",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB2SmJHTDJXbWx2aENJOVZ0MGMwcWVHQUl1UDRDTUFDcTFGX3Bra1RHdFd6NHQ5akdic3lFOUVza3NXbC0xd2dZNnVhdkRHdw?oc=5",
+      "title": "נתניהו המליץ לאיזנקוט לתקוף באיראן באופן מיידי והבטיח רשת ביטחון מהאופוזיציה - אמס",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1aem1pRFVYVHRTWXI4TGdBbEl5U0hDZ3paY2xpbHRuOExzUGdmaWU1TERFRThMdHo2STVWQjZfbGlMUjBGa0hBWFVDTE8wUQ?oc=5",
       "source": "אמס",
-      "published_at": "2026-12-11T09:12:45+00:00",
-      "region": "בחירות"
+      "published_at": "2026-12-12T16:30:16+00:00",
+      "region": "ביטחון"
     },
     {
-      "title": "שוטרי תחנת אשדוד עצרו חשוד בהתפרצות לבית כנסת ובגניבת שני זוגות תפילין - אשדוד אונליין",
-      "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxPalNEcHpIQmVBT1FCTHNaSVpvcVpyd3lBMmUtaFFVb2JGMlZnejNfSllnRHVmMndIbTdEcENYYWZnSTVGUFdDdzFMcVlKbncyeU5BZld0MV93ZEdfbnBlOXlidnpPXy1SRWRvQjFHYUFyUTBjdFJ2bnhGeFNPN192aUdiMFd3ZVhYTVJ1ZDlzWnVETnB0d0xEcTVmSmtac2kyclhpeHhSWnhJcDZCNWp3dEZvbHFsNFlMQnlleU5FYS1SYWdYdXNMbi1hUmVDUXVSazJuZS10dW9lUHZYenhWMmNZNWxIVlczaGlzTkxSclV1Mjc2ZFN0bU9DekVNTk56aGtrblNYQ05pWmhVUUxSZEd6OElLdW9QMl9rZm5zVkVlc25Ebi1jd0NfT1hFVFRQd3ZGc1dmUlFYR09nU293a1J0YVpMeGRocV9nVl9ySEZWQkU?oc=5",
-      "source": "אשדוד אונליין",
-      "published_at": "2026-12-11T07:50:39+00:00",
-      "region": "בחירות"
+      "title": "זה מה שנתניהו דרש מאיזנקוט לעשות מיד מול איראן | שיחת החפיפה נחשפת - כיכר השבת",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQajV6SU9VdjlhOFhyZXVtTUJ4YnFMMlBhSV9GSVB5cHVwQ05zTjdSblowQXlXb3Rhc0RVTUlsd094Z29TTHJYUk1sY0Nicl9RUUZQSVJVNXFNdm9PbW5FNzVfRTkzX0JyUWFoaThNTzdCaTFkZWliQjBpNGlKN29GWkxiNWN3MmNLeDE0?oc=5",
+      "source": "כיכר השבת",
+      "published_at": "2026-12-12T16:03:49+00:00",
+      "region": "ביטחון"
     },
     {
-      "title": "אחרי מערכת בחירות שהפכה את המילה \"ערבים\" לתחליף למילה אויב, \"סאדה\" היא צפיית חובה - YNET",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5DQ0ZabnpfaWVHc1dvY1dYRG5hUTlNVlpweVlWY2lfVEgwSFRxeXF0UjM3US1VSW8xRGFMaXlmLXRHQ1puYWhiNm83ak0tOUZiaHdXMzBfd25UT1FMVVIxcmVQb2l0Zw?oc=5",
+      "title": "התפתחויות במלחמה של ארה\"ב נגד איראן ב-12 השעות האחרונות; ציד רחפנים אמריקאים מתקדמים ונסיגה פוליטית של וושינגטון - نورنیوز",
+      "link": "https://news.google.com/rss/articles/CBMiqwZBVV95cUxOZm5XT1pIeUNRcVpNaGE3d2FINFZnaHRFek9sXzJFeWNPMWpudlhBNWNhc29vUmQ1dEJpSUlYTmVRanc0WGptMm1wVVFBdjg3SWNKSEI4OVRXamsxRkVwX3FDT1RkRGViQ2RYY3FUUGFvZTcwZGR3aEVaV2o5aWQ4REhxbHh5Y0pqM3FESXA4cjc2RVgtTG0wallhM3FVZ3dXTHJ0T3JkRUdOOFJ0SlZ0REhPUmVVV3g5SF9WZ1NaSDhFcUlxTW9ubC1mbS1oa2NzSUs5UTBwY1c0Y2tUWW5XUm1xRjBBY0RycnZ3dGNTUEgxLW40cjFvWUlfZmFybEpJazk4TmlqM1dBeHJwNGRXTTZ2RlJHTGIxZTVJV1A4LWQ2NkVaM2pmZEJLSmZXXzRadTBhUkdsWGFLUU1jeV9oQ0x1T3VoeVRKQVgwM2VQWUZHUVZZTTVFXzZfVW1vSVhLc3NibVRWaVpsWVhZTmlfT0NTSTdGT19rNFRUY2poRmFjYnl0WC1wWEVOVFFPVGk5eUxYb2VtaWdwX3ZYMFZ4WGdwMzdCRVpmM2JnUzdrclU3Y2xPZ2JJclRfNUEyUFJZNDFiOVZsdFEyOFdwOC1WZ1ZBeHBkOEZPNG5iUDlRN3NMRmZlWE5NMnFScGJjR0ItWk84d0ZWU2h0MW5iNWIteHlGLXpSZS1jdmFhWW83a1FVMDFiamRjVlVObmxPNURiQU9tRzVkSzZaWC1zRE5yV0FqU2FESHNEd19oWHFkRFNrcmMwcUpzeWxyNUJheVlUYjN4eURUd1lyMTM4a1R5cDh5QVN6Rk50X2Jvem9PeWthbUw0WTE0Z0Zub1l1bzlLQUV6Y1IyMEJDVUE2cWZyaXVnRE5KQkVjU2lEQ3Zad1hhTE5IcHlSNTI1Mkc5SFRiZE9uTmN4MEs3X3BGU1hnekRpcllEcF9Td242Mi0tUVVhVFNXZ25kQ2dfUGxGOUptVGxpeXhnY0U4OG54d3p1bzFZeG1LSFhRWEdxZnhTNnZDa2FiX0pUUTh0OXN0TlZKYXg1dHBhTmIwSk1VbG1aZjNDdEI5Si1JY2lR?oc=5",
+      "source": "نورنیوز",
+      "published_at": "2026-12-12T14:33:42+00:00",
+      "region": "ביטחון"
+    },
+    {
+      "title": "הניצחון על איראן יהיה לנתק את זרועות התמנון - YNET",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DVkI4VlBESGt6M29zQllNUHNtR0U0T0RkbmJSakNrd0I1RjJ5RE45Y3pyckh0MHhISkxYUUt0MXJwYk5EUHFJa25sQUxkYnBlTWliZmk1TE9jUQ?oc=5",
       "source": "YNET",
-      "published_at": "2026-12-11T06:00:00+00:00",
-      "region": "בחירות"
-    },
-    {
-      "title": "איראן אוסרת על ספינות העוגנות בנמלי ישראל לעבור במצר הורמוז למשך שנתיים - - شبكة يافا الإخبارية",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBUSHloSFRJR3BHQ1JQYVR6S0ZMWTRkR25Bd1NMaTlzMVp6UWRVOWh2S3NyOEZPZTRTU0gzVFhMTTdsX0VwX1ZGWFVNNl9RUktI?oc=5",
-      "source": "شبكة يافا الإخبارية",
-      "published_at": "2026-12-11T15:58:24+00:00",
+      "published_at": "2026-12-12T14:26:44+00:00",
       "region": "ביטחון"
     },
     {
-      "title": "כ\"ץ חושף: צה\"ל ערוך לביצוע מתקפה נוספת באיראן וממתין לאישור - C14",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5DUjExalZfdEZMUmRDd211WkUzaHdPOG50T28tZGtBRkVFTEIxY2w2d2x6cVZYeWZ2R1ZGZnJ3OUZ5SnNveFZvSWhtUjFIUQ?oc=5",
-      "source": "C14",
-      "published_at": "2026-12-11T13:58:20+00:00",
+      "title": "המפתח להכרעת איראן נמצא דווקא ברחובות ביירות - וואלה",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jTGxTOER6LUVCdlJMS2JHa2xqNk4xazdqQVFNZ2pjRVpQYXhjcXNqNUFQZnN3cDM5WVdxbEd1SE0xXy13SURqUnY2eDRjSTVkZ2xIWGd3N0YxVHM?oc=5",
+      "source": "וואלה",
+      "published_at": "2026-12-12T14:16:04+00:00",
       "region": "ביטחון"
     },
     {
-      "title": "\"אחרי 1 בינואר תהיה תוכנית פעולה באיראן של ארה\"ב וישראל\" - 103FM",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBuVVFyNnNWN05YYnVTczdFNXlFRTBEaVRMQVU3Q0Nwa21RcThEV0F5UmJITjNaVThaVG40eFZZRWx1aUN1c2ZxNWVYN083dmxOTTlvNmNEMWtyc2prQmh3dXVBdVp4M0ZYSm9rOUJyV1kxQWhIZW94M3d0WkhlSHM?oc=5",
-      "source": "103FM",
-      "published_at": "2026-12-11T12:26:42+00:00",
+      "title": "דובר בכיר של הכוחות המזוינים האיראניים: החלפת ראש הממשלה לא תמנע את קריסת ישראל - Tasnim",
+      "link": "https://news.google.com/rss/articles/CBMi_ARBVV95cUxOT1ppOGwwdDlRUTFDQi1NeENnZjYtOHZOb051X1d0MGxZYzlmdlRyc2VjSjlhSWJjV2NDRmNyRExDMVg1eDQyMHBkVl95UHI5S2EySVBJSnpMeGowYVBrc2swT0FzTHFxWU85R09YNjJiWTFIUmNZMFR1ODlWZlZuY2J1NnJZX09CbHFFLTJjYUdDT2VnYmJQZHlQVWVyWTc5YXFqQm1OQWlnNllscl9FRll2Mnhka3FjSEprS1JjcjlZMkx3YURfdVFyR28xTGc1b05VM0E2bmN3NVItYzlWUG5tQ3R3NmpZbGVhS21QOWpUX0hyc2JiVUVYdjgtMWlscWRRdmluaDRSb04xNW1FY041N1NBTkswVVk3UEtpWEJiYmNJRU9tZGR1NGNHMVNyTmEyS3NIMXdlTGdDVGdJN2Ztc1JzYnQ4NE94T3JhbTFQTkZzLWlKc2lOWWZYNnB3UDZpSmpveDFSdzVJT1RfTkxSUHNrM2ZhSmpUMzJEXzEyV3RteTJpZThjNDJ4UUxlSUJQMUlCS0ItNkJQTFhfMVIzOHBRVTBnWFphU1ZyQ3RaUXdKMW9WQVNaZzdITjA2MzZ1UHM2NmdFUW96aUFfM3JwMHNaLTZfSTVJUENEOFJycktBRkl4cmJmdkZtc1FEOEs3bjdyMEdmclhXUDJOVUloSkR0V0o4ZGZQUm55dV9peVpGLVlJNEhnQUxMUTA4Uy1qU3F6SVdfeUpYNC1OVGlmdXFFTTRaNTNDUW9HcFdpdWdoSUcxSTN4M0VlaEZTQ25teDY0N0NYWWVYWV9YcFBLVlB6RzQ0Y19ONzFFUG5EdEY2RWhmR3ItOC3SAYIFQVVfeXFMT3l6XzJXRE9IZlJwWWpiSEo4bEw0dDlJQXFvTS13ZE9mZU04WHQwNnNiYjFfWnJiNGhQbVhVNkVsSUZXMGpRbVp1MzZKWkRSU21yekl2RHdBZE01SFdHa0Q0VkZHTzJ2M1cyMVZUazhYcFJoM1RKeHVKbEh4VkpWdWlzM2NHOWhMdjFyakFUTGdYQXowSm9La25uXzRYR1RkNll6QmRXYXdFemxYdHJJcGlwTTV5TzdoRzUweHJXTV83U0RWWTUxOEpWcHZVVzM4eWtnalNac0F3QUxiT1V0anFXSlRtWG1wQnZtazV1V3BnX2Z4MXUwc05wUFU1ZmNlQ2NmMUd5cW13cy1NVGhwbmdZcVIzZDlZNDJXVmZheXBBUmRnNkRJRUktZzhUUGoyX3VrMUtYZ3BYNmlzZDlCWTgzVW9kbFh4ZjVUdFRCOGszZ3dtMDU2M1pTVE5BV2xqVjNQeGZNN01Oc3RrenZzb3BpMllLVmZsV0JVaU0tR2VJa0UyRUZjc3ZOb3VCWmNkS1NxdUVvWk5HZTNod3o0TUp1cWd1LU5qNXZtdzNKcGtHcUFFQ0FpZ2xIbHRBVmJvdzhUN3FSRzExUlhLOHAwQWkxMTVtdmlENW51dWVqemNJekhlMkM2Tk1fbEY4OTFCWEVZQ0VpZFZ5M25hQWZRVWRWWUhwNW5DS0ZxTkZkYzdXZ2lQY05FREpwZnZ3RmhpLTU5M3ZqT09Rem9qS2JIZ0UyMnFhOTV1dHV4a04xZmpNS2RtUlJvOGNxNm44eDJPSUJucmtMaXdiT2dqTnJUMzFMeU85bFp1QVd0amdaWVlZZ2s2UTRNaDA3eWZmUDdmR1BB?oc=5",
+      "source": "Tasnim",
+      "published_at": "2026-12-12T12:37:33+00:00",
       "region": "ביטחון"
     },
     {
-      "title": "הקונגרס האמריקאי הציע תקציב ביטחון שיא של 1.15 טריליון דולר. - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNT0Q2c3J5YjVoQ1YtUUQwSVRyb3pJOEF5SUo5cXhBOF9UTUczZG1kemVMcFpiR3JCdUdtVkZ0ODRrdkNVbVM0MmJJSzJaYmU2Vlg1aXBDVTJxbDNQZjJlN1ZtOGRnY1NwbGhzT0FDLTNyemhlVkpxVExjMS1HWDI0WmhuNHpLR3gyRkVYRVBfaw?oc=5",
+      "title": "איראן נאנקת כלכלית בשל המצור האמריקני וזרימת הנפט למערב כמעט לא נפגעה - עניין מרכזי",
+      "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxPdFFCTE9jNzZ5eFhZekhvcWhvQXAxQzdFN0RIVWljSjF5WmlkUmxNN1pYS3p6Q3hDQm9FM01yVmpPR1dWOVFrRHpfcUw4UVJtZkZTMVpDdVdNVnBFaWVBSG1rYVFvcUJHRTlwdlBvV2IwZDJiMjJvMnlaOUx6cjF5VUFjME5kWmRmNnMwZFJleGNMUFB5Z3NFZU85YVBuSnhUYWJ5WG0wZWtYYkxXTE9jOU1zM2w2bFR4b0RSd2kzZGJEbjZSaFUyWEQ0Z0FzN0RfUzF0S3pxTFR0M3B5MzNHbkRGUHlnWG1Odk9sRGNhRFpNdkhUUnRVdTNlXzVISkpldGhJd0RzVnduYmpzMjZFcy1zMzlaLUtXeWRaV19iMTlkT2JmY0JiUm9UNFpIQkFCbjdYOUtyZG1nbEI5eUtDVmlfT2d6TW1YSzR0TDUyZW12Y3p0a0JtUg?oc=5",
+      "source": "עניין מרכזי",
+      "published_at": "2026-12-12T10:07:19+00:00",
+      "region": "ביטחון"
+    },
+    {
+      "title": "טראמפ מהלל את איזנקוט ומזמין אותו לבית הלבן על רקע הסלמה עקובה מדם נגד הפלסטינים בעזה ובגדה - جريدة القدس",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4xSGxlZ3prWEczWGNIalN0NjhLZXlLVVZERjl3ZmZydTAtTUc3RGx0VHNBcng0YU1HRXdqWWc2YWZDS2tmWWdfRjd3?oc=5",
+      "source": "جريدة القدس",
+      "published_at": "2026-12-12T07:41:13+00:00",
+      "region": "ביטחון"
+    },
+    {
+      "title": "הסוחרים כבר מתמחרים הסכם עם איראן שאיזנקוט עוד לא הבטיח - ביזפורטל",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GRG9QdE41YklkLWw0TFNlN1lSalV6V1oyWVQ3OG50Z0N4Z3BkZHJQMXRULVJNSTRfVHVRQy0zNGIxejlmRGc3Vld5YzgtZUt5WWZQdk5BX2d5ejFpZU1jbWY5aG5KMFNjTUFWZ2pLQmk?oc=5",
+      "source": "ביזפורטל",
+      "published_at": "2026-12-12T06:02:00+00:00",
+      "region": "ביטחון"
+    },
+    {
+      "title": "ישראל: הממשלה החדשה קיימה ישיבה ראשונה, אישרה את הקמת הקבינט הביטחוני. - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUU8yVXVRRzB4aVBuQ3B3OEpDbUxwVDA1aHZ1RTc0ZWhOdXRsWmVqZmh5N3ZPengzbDByTno4UG10NVRsYnJsYjFRWUMyT3hHTmZYdVpsZm9YUExuZU55WUJ4T05DaUZIbmdWUldqdENiS21Bb3ViY1g1aklQWUgwTkp1S0pubndYaW43X3BVOXlTNzV2eUZBYWtENjl3TnV6RVBxUA?oc=5",
       "source": "Vietnam.vn",
-      "published_at": "2026-12-11T11:47:34+00:00",
-      "region": "ביטחון"
-    },
-    {
-      "title": "הכל על השולחן: \"על הפרק - תוכנית פעולה באיראן של ארצות הברית וישראל\" - מעריב",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE45eThJRDZYbkQ3YmM3WU9oUEpxZlhiRGNlMTh0ZEh4VVJfRkFrX0ZmUHJGRmdIcDJFYzZ6WjdNYlRVeXBjZ2VnQ2xLVG1xTkZtUDltd3V1ODJHb2R6NjRwdVhoQ18?oc=5",
-      "source": "מעריב",
-      "published_at": "2026-12-11T10:30:02+00:00",
-      "region": "ביטחון"
-    },
-    {
-      "title": "לפיד יחזיק בתיק החוץ בממשלה בראשות איזנקוט – כך על פי כלי תקשורת בעברית - نورنیوز",
-      "link": "https://news.google.com/rss/articles/CBMiowRBVV95cUxOSWgtRElHQU5seThSZE9pV1hNZFVtSjlUbm1xY0pPNWpGdldrbnViSG51YWJGY0dOSlNpSUZXcC1mVzR0NDdfZW4xVTJGZUpmQkJIamY3SVpacVV3anBWY1Nybk9VWHV1UktKVzMyOXBHUklYUnBBTFZNcHR5NnNrcTJoRTRXcVhJRmNrN0dOSFlGZEk5WFlTd05NMTVKMGlEMEN0SmI1MHFsWWNtZ3k0VE9WWFF6TGcxbXRCX1BmdWdpQkdNbUZhVVpPclpZanBYOERfZlpTN2tVUWdaMFFWU2xQbGZEZW9pQzlhRXhHR05BVWpWV015Q3hSMkRTNDktUHlkWkxCeVNNLUpLRjI2Sk5yckh0dkdRZWEzMVlJOGlNQTQzSE4zLU8wNFlaWGJSdDMyY29laE91WFAzQ2FBWC1RUno0bEl6aFFGeTdYNlF5aV9lZTRTc3ZfVHFiYVZmX2pOWjlOZ2VZT0ZJU2h6aGhJbUZHeDZodGpBRnhoLVBWSGxQSm1yUmpOMllycmpvSExQVXNLbDRyTjk3MkVHZHpUaXFOVExEM0U1TnNvcUN1azhuOHFhRjR3U0ZiTVlVNURJRFVoUE5MbkJfdXBhNks4djJZNlJlZHBsSUl4TExPZXZVWU9BZ1c3cnVWRUFuYzRCU011THJiYVVGem1UenJjenptSFRWdERTV294U0lPcmFGZldIVFZTQ1NhOU51dFVj?oc=5",
-      "source": "نورنیوز",
-      "published_at": "2026-12-11T06:30:00+00:00",
-      "region": "ביטחון"
-    },
-    {
-      "title": "איראן: לא ניתן לשלול אפשרות של מתקפה אמריקאית חדשה. - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQm9PRHNjZVljUndMaGtKaGtjdW5iUmhhUUpNSW5vX3l1MHlOeUZYR0dXRGd4NnpWTVhyMjFlb1ZYVjduM2N0cXNVclBvTjFXUE4yaUtYaFIxckc2UllKTnpmVFZjZzZEQTNjLW9rTnplRU9VQlNpZzVkdUNmZFcyY1hZRE9nYlJoT3lLbw?oc=5",
-      "source": "Vietnam.vn",
-      "published_at": "2026-12-11T06:11:32+00:00",
-      "region": "ביטחון"
-    },
-    {
-      "title": "מאיראן ועד עזה: ההכרעות הגורליות שמחכות לאיזנקוט וליברמן | ישראל זיו - מעריב",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5rZWJsaWsyMVllVFctLTR4MEM5dFY4Ui1oQWtNNTFlNnBPOWFZeEd0UUJzcU1RT3ZSaDh1aG5nVTVhTnBoWXctekl6Ni1xR3luZkxhTU1KdlhCVFlsckNPellxUDM?oc=5",
-      "source": "מעריב",
-      "published_at": "2026-12-11T04:00:00+00:00",
-      "region": "ביטחון"
-    },
-    {
-      "title": "האם ראש הממשלה החדש אייזנקוט ינקוט גישה רכה יותר כלפי איראן והמזרח התיכון, למרות היותו גנרל? - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPN1V0MGE3OEhwOWhuNkwwTjNPSzk2bmpsRGRncWVUU0xoUWxUZGY5N0FTcWUyNUJnSXBsRkdzeld1d1MyVzFSbDBjNXdMLW9fV0RneVc0R3RLaGVuZU5IQjAzZjJVdFlPTFNDcVpvTGIyUnplbmgybGRCTktOdmV3ZF9hSFVQMklzNnE1LUNPdzdudDRmZWFYcjc0ai1mZw?oc=5",
-      "source": "Vietnam.vn",
-      "published_at": "2026-12-11T03:18:17+00:00",
-      "region": "ביטחון"
-    },
-    {
-      "title": "אני תומך בתקיפות נוספות נגד איראן - نورنیوز",
-      "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNa0IzdUlvQUZENzd4M2owVGJNRzR1Slh0UXpNREpZaFNGb3QxQm5WQnl4anhxWkFQbUVhd1VKeHF0MjJrYkJ3RDNGeTVLckg4Q0hvakFTRkVuWkUxNm45S1c3TFV0ZWUwemgyTUs0N2s4eU1kZ1ByNkNpYUFXdVlqdUVJT1pJVG5HdlI0alp5ZFhDUXpyZ3E1WG8tYUJqY09qZk1MRUhKeFUxMi1BQXUxdXFKa29tR3RiZy1vYkxCMlMtdEtVbnc2VXVRSnpvRWVlSTJpSHA2bVl3VUlSUHY3aF92LWhVRGFibnkwWHBPdXdwTTlHdkl0TDViZEZWenhhSFRDdURGQ3BvTWZRVkp2MmR4WGVGN3ZXUFJlYzVIekRjZnd4SUJvcS1Xc0l4elN1eUE?oc=5",
-      "source": "نورنیوز",
-      "published_at": "2026-12-11T01:49:20+00:00",
+      "published_at": "2026-12-12T04:26:12+00:00",
       "region": "ביטחון"
     },
     {
@@ -438,34 +340,6 @@
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1rMW1mQjRySzhKbVI4bUxVeVpJY01ILTdjSXdaQWVGdm1xVFlHTlM4U0NtVGFIOEN5aHBOemUwQ2k1eUpuVHZaY1hyZGpyQQ?oc=5",
       "source": "אמס",
       "published_at": "2026-12-11T06:40:19+00:00",
-      "region": "פיסקלי"
-    },
-    {
-      "title": "ממשלה חדשה, משברים ישנים: המשימות הבוערות של השרים הנכנסים - YNET",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBod0doa2JKcVFUc3RFSUV1SVlUVTlEbjluV2VydkpBNmM0aVhxRFFnaDNFQlZabXMwV1hvZWlXUktyYTVUV2hvQWVWYlhQLURTWGgtX3pDTUtqVmZNSlE?oc=5",
-      "source": "YNET",
-      "published_at": "2026-12-10T12:46:09+00:00",
-      "region": "פיסקלי"
-    },
-    {
-      "title": "התקציב, הגיוס והביטחון: המבחנים שעלולים לפרק את ממשלת איזנקוט - גלובס",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5EWmJCZmVrVWhucHFsOGp6RENsZFhFWExRMU5uZjJHV3oxUjJZU2pfamtUczVvUTA2QmMzOFA3SWtQcG1mWUM2aVppV2dycVo1TGFRejVSbEl3bXNfcnQ0dFpfZzFLcFNL?oc=5",
-      "source": "גלובס",
-      "published_at": "2026-12-10T08:52:53+00:00",
-      "region": "פיסקלי"
-    },
-    {
-      "title": "כל השרים ו-120 חברי הכנסת - מה הם עשו ומה הם יעשו? - ביזפורטל",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1XMmltOVlsdERhNV9sWDlreUpJVDV5NUZhQWFhSElMY2FtSEpLRHNKR0cxeVJNRGNrWkpPWXJZVndwaURSa3l1eXg4eUdoU2tjU3pzWFJIX3laYUh1eVlDZW50ZlF3YUR2akxveGxRaklJdw?oc=5",
-      "source": "ביזפורטל",
-      "published_at": "2026-12-10T07:53:00+00:00",
-      "region": "פיסקלי"
-    },
-    {
-      "title": "שבועיים לבחירות: מפלגות הקואליציה אפילו לא טרחו לפרסם מצע כלכלי - כלכליסט",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KZlJpTnNycFExS3luUXNHdE14b2VnMnRCc0RZS3JIZjZpdkZGRWhYcGhsQjRUbl9LblZNYkRXMHRCdVJEdjZqeXhDeUJiX0NYQTQ2dlRYYVI5b2t6YWlyRDVtRmZMS2wz?oc=5",
-      "source": "כלכליסט",
-      "published_at": "2026-12-10T04:05:00+00:00",
       "region": "פיסקלי"
     }
   ],
