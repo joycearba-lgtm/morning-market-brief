@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-12T07:34:58+02:00",
+  "checked_at": "2026-12-13T07:29:49+02:00",
   "items": [
     {
       "company": "Oracle",
@@ -42,14 +42,14 @@
       "source_url": "https://newsroom.accenture.com/news/2026/accenture-to-announce-first-quarter-fiscal-2027-results"
     },
     {
-      "company": "Cintas",
-      "ticker": "CTAS",
+      "company": "General Mills",
+      "ticker": "GIS",
       "report_date": "2026-12-17",
-      "release_window": "שעת פרסום הדוח לא צוינה בהודעת החברה",
-      "call_at": "2026-12-17T17:00:00+02:00",
-      "expires_at": "2026-12-17T17:00:00+02:00",
+      "release_window": "בבוקר לפי שעון מרכז ארה״ב, לפני שיחת המשקיעים. שעת פרסום מדויקת לא צוינה",
+      "call_at": "2026-12-17T16:00:00+02:00",
+      "expires_at": "2026-12-17T16:00:00+02:00",
       "confirmed": true,
-      "source_url": "https://www.cintas.com/about/newsroom/details/news/2026/12/03/cintas-corporation-announces-webcast-for-second-quarter-fiscal-year-2027-results/"
+      "source_url": "https://investors.generalmills.com/press-releases/press-release-details/2026/General-Mills-to-Webcast-Fiscal-2027-Second-Quarter-Earnings-Results-on-December-17-2026/default.aspx"
     },
     {
       "company": "Micron",
