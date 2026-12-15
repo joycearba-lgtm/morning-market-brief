@@ -1,16 +1,6 @@
 {
-  "checked_at": "2026-12-14T07:31:19+02:00",
+  "checked_at": "2026-12-15T07:37:34+02:00",
   "items": [
-    {
-      "company": "Oracle",
-      "ticker": "ORCL",
-      "report_date": "2026-12-14",
-      "release_window": "אחרי סגירת המסחר בארה״ב. שיחת המשקיעים בחצות שבין 14 ל־15 בדצמבר בישראל",
-      "call_at": "2026-12-15T00:00:00+02:00",
-      "expires_at": "2026-12-15T00:00:00+02:00",
-      "confirmed": true,
-      "source_url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx"
-    },
     {
       "company": "Jabil",
       "ticker": "JBL",
@@ -70,6 +60,16 @@
       "expires_at": "2026-12-18T00:00:00+02:00",
       "confirmed": true,
       "source_url": "https://investors.nike.com/news-events/press-releases/detail/580/nike-inc-announces-second-quarter-fiscal-2027-earnings-and-conference-call"
+    },
+    {
+      "company": "Darden Restaurants",
+      "ticker": "DRI",
+      "report_date": "2026-12-18",
+      "release_window": "לפני פתיחת המסחר בארה״ב. שעת פרסום מדויקת לא צוינה",
+      "call_at": "2026-12-18T15:30:00+02:00",
+      "expires_at": "2026-12-18T15:30:00+02:00",
+      "confirmed": true,
+      "source_url": "https://investor.darden.com/news-releases/news-release-details/darden-restaurants-release-fiscal-2027-second-quarter-results"
     },
     {
       "company": "Paychex",
