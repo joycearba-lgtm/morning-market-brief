@@ -1,16 +1,12 @@
 {
-  "updated_at": "2026-12-15T18:46:52.487052+02:00",
+  "updated_at": "2026-12-16T03:27:21.673853+02:00",
   "source": "Bank of Israel",
-  "usd_ils": 3.314,
-  "rate_date": "2026-12-14T13:24:03.9123649Z",
+  "usd_ils": 3.356,
+  "rate_date": "2026-12-15T13:24:04.6339504Z",
   "status": "ok",
   "indices": {
     "S&P 500": {
       "history": [
-        {
-          "date": "2021-12-15",
-          "close": 4709.8501
-        },
         {
           "date": "2021-12-16",
           "close": 4668.6699
@@ -5022,26 +5018,23 @@
         {
           "date": "2026-12-14",
           "close": 6984.5801
+        },
+        {
+          "date": "2026-12-15",
+          "close": 6893.46
         }
       ],
       "history_range": "5y",
       "history_status": "ok",
       "status": "ok",
-      "value": 6950.14,
-      "change_percent": -0.49,
+      "value": 6893.46,
+      "change_percent": -1.3,
       "source": "Yahoo Finance",
-      "type": "latest_quote",
-      "market_time": 1797353211,
-      "previous_close": 6984.58,
-      "checked_at": "2026-12-15T18:46:52.487052+02:00",
-      "refresh_status": "ok"
+      "type": "daily_close",
+      "market_time": 1797370499
     },
     "Nasdaq Composite": {
       "history": [
-        {
-          "date": "2021-12-15",
-          "close": 15565.5801
-        },
         {
           "date": "2021-12-16",
           "close": 15180.4297
@@ -10053,19 +10046,20 @@
         {
           "date": "2026-12-14",
           "close": 23308.75
+        },
+        {
+          "date": "2026-12-15",
+          "close": 23106.4277
         }
       ],
       "history_range": "5y",
       "history_status": "ok",
       "status": "ok",
-      "value": 23340.71,
-      "change_percent": 0.14,
+      "value": 23106.43,
+      "change_percent": -0.87,
       "source": "Yahoo Finance",
-      "type": "latest_quote",
-      "market_time": 1797353207,
-      "previous_close": 23308.75,
-      "checked_at": "2026-12-15T18:46:52.487052+02:00",
-      "refresh_status": "ok"
+      "type": "daily_close",
+      "market_time": 1797372959
     },
     "Dow Jones": {
       "history": [
@@ -10148,26 +10142,23 @@
         {
           "date": "2026-12-14",
           "close": 48499.5508
+        },
+        {
+          "date": "2026-12-15",
+          "close": 47713.5117
         }
       ],
       "history_range": "1mo",
       "history_status": "ok",
       "status": "ok",
-      "value": 47975.97,
-      "change_percent": -1.08,
+      "value": 47713.51,
+      "change_percent": -1.62,
       "source": "Yahoo Finance",
-      "type": "latest_quote",
-      "market_time": 1797353211,
-      "previous_close": 48499.55,
-      "checked_at": "2026-12-15T18:46:52.487052+02:00",
-      "refresh_status": "ok"
+      "type": "daily_close",
+      "market_time": 1797370506
     },
     "TA-35": {
       "history": [
-        {
-          "date": "2021-12-14",
-          "close": 1883.5
-        },
         {
           "date": "2021-12-15",
           "close": 1887.01
@@ -14271,26 +14262,23 @@
         {
           "date": "2026-12-11",
           "close": 4149.3901
+        },
+        {
+          "date": "2026-12-14",
+          "close": 4229.2998
         }
       ],
       "history_range": "5y",
       "history_status": "ok",
       "status": "ok",
-      "value": 4201.23,
-      "change_percent": -0.66,
+      "value": 4229.3,
+      "change_percent": 1.93,
       "source": "Yahoo Finance",
-      "type": "latest_quote",
-      "market_time": 1797348259,
-      "previous_close": 4229.3,
-      "checked_at": "2026-12-15T18:46:52.487052+02:00",
-      "refresh_status": "ok"
+      "type": "daily_close",
+      "market_time": 1797348259
     },
     "TA-125": {
       "history": [
-        {
-          "date": "2021-12-14",
-          "close": 1965.9399
-        },
         {
           "date": "2021-12-15",
           "close": 1965.4
@@ -18398,19 +18386,20 @@
         {
           "date": "2026-12-11",
           "close": 4075.8999
+        },
+        {
+          "date": "2026-12-14",
+          "close": 4151.0601
         }
       ],
       "history_range": "5y",
       "history_status": "ok",
       "status": "ok",
-      "value": 4125.09,
-      "change_percent": -0.63,
+      "value": 4151.06,
+      "change_percent": 1.84,
       "source": "Yahoo Finance",
-      "type": "latest_quote",
-      "market_time": 1797348261,
-      "previous_close": 4151.06,
-      "checked_at": "2026-12-15T18:46:52.487052+02:00",
-      "refresh_status": "ok"
+      "type": "daily_close",
+      "market_time": 1797348261
     }
   },
   "commodities": {
@@ -18491,19 +18480,20 @@
         {
           "date": "2026-12-11",
           "close": 77.2
+        },
+        {
+          "date": "2026-12-14",
+          "close": 77.52
         }
       ],
       "history_range": "1mo",
       "history_status": "ok",
       "status": "ok",
-      "value": 75.89,
-      "change_percent": -2.1,
+      "value": 76.02,
+      "change_percent": -1.93,
       "source": "Yahoo Finance",
-      "type": "latest_quote",
-      "market_time": 1797352608,
-      "previous_close": 77.52,
-      "checked_at": "2026-12-15T18:46:52.487052+02:00",
-      "refresh_status": "ok"
+      "type": "daily_close",
+      "market_time": 1797383841
     },
     "Gold futures": {
       "history": [
@@ -18582,32 +18572,28 @@
         {
           "date": "2026-12-11",
           "close": 3743.7
+        },
+        {
+          "date": "2026-12-14",
+          "close": 3689.6001
         }
       ],
       "history_range": "1mo",
       "history_status": "ok",
       "status": "ok",
-      "value": 3719.4,
-      "change_percent": 0.81,
+      "value": 3716.7,
+      "change_percent": 0.73,
       "source": "Yahoo Finance",
-      "type": "latest_quote",
-      "market_time": 1797352603,
-      "previous_close": 3689.6,
-      "checked_at": "2026-12-15T18:46:52.487052+02:00",
-      "refresh_status": "ok"
+      "type": "daily_close",
+      "market_time": 1797383839
     }
   },
   "treasury_10y": {
     "status": "ok",
-    "value": 4.861,
-    "previous_close": 4.859,
+    "value": 4.84,
+    "change_bps": -2.0,
     "source": "Cboe 10Y Treasury Yield / Yahoo Finance",
     "type": "annual_yield_percent",
-    "market_time": 1797352304,
-    "checked_at": "2026-12-15T18:46:52.487052+02:00",
-    "refresh_status": "ok",
-    "change_bps": 0.2
-  },
-  "intraday_checked_at": "2026-12-15T18:46:52.487052+02:00",
-  "intraday_refresh_status": "ok"
+    "market_time": 1797364794
+  }
 }
