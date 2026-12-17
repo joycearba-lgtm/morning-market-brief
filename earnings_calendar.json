@@ -1,26 +1,6 @@
 {
-  "checked_at": "2026-12-16T07:36:25+02:00",
+  "checked_at": "2026-12-17T07:35:32+02:00",
   "items": [
-    {
-      "company": "Jabil",
-      "ticker": "JBL",
-      "report_date": "2026-12-16",
-      "release_window": "לפני פתיחת המסחר בארה״ב. שעת פרסום מדויקת לא צוינה",
-      "call_at": "2026-12-16T15:30:00+02:00",
-      "expires_at": "2026-12-16T15:30:00+02:00",
-      "confirmed": true,
-      "source_url": "https://investors.jabil.com/news/news-details/2026/Jabils-First-Quarter-of-Fiscal-Year-2027-Earnings-Announcement-Set/default.aspx"
-    },
-    {
-      "company": "Lennar",
-      "ticker": "LEN",
-      "report_date": "2026-12-16",
-      "release_window": "אחרי סגירת המסחר בארה״ב. שיחת המשקיעים ב־17 בדצמבר ב־18:00 שעון ישראל",
-      "call_at": "2026-12-17T18:00:00+02:00",
-      "expires_at": "2026-12-17T18:00:00+02:00",
-      "confirmed": true,
-      "source_url": "https://investors.lennar.com/press-releases/2026/12-02-2026-213019513"
-    },
     {
       "company": "Accenture",
       "ticker": "ACN",
@@ -40,6 +20,16 @@
       "expires_at": "2026-12-17T16:00:00+02:00",
       "confirmed": true,
       "source_url": "https://investors.generalmills.com/press-releases/press-release-details/2026/General-Mills-to-Webcast-Fiscal-2027-Second-Quarter-Earnings-Results-on-December-17-2026/default.aspx"
+    },
+    {
+      "company": "Cintas",
+      "ticker": "CTAS",
+      "report_date": "2026-12-17",
+      "release_window": "שעת פרסום הדוח לא צוינה בהודעת החברה",
+      "call_at": "2026-12-17T17:00:00+02:00",
+      "expires_at": "2026-12-17T17:00:00+02:00",
+      "confirmed": true,
+      "source_url": "https://www.cintas.com/about/newsroom/details/news/2026/12/03/cintas-corporation-announces-webcast-for-second-quarter-fiscal-year-2027-results/"
     },
     {
       "company": "Micron",
@@ -69,7 +59,7 @@
       "call_at": "2026-12-18T15:30:00+02:00",
       "expires_at": "2026-12-18T15:30:00+02:00",
       "confirmed": true,
-      "source_url": "https://investor.darden.com/news-releases/news-release-details/darden-restaurants-release-fiscal-2027-second-quarter-results"
+      "source_url": "https://investor.darden.com/news"
     },
     {
       "company": "Paychex",
