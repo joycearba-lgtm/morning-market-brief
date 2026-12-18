@@ -1,56 +1,6 @@
 {
-  "checked_at": "2026-12-17T07:35:32+02:00",
+  "checked_at": "2026-12-18T07:32:43+02:00",
   "items": [
-    {
-      "company": "Accenture",
-      "ticker": "ACN",
-      "report_date": "2026-12-17",
-      "release_window": "הדוח יפורסם לפני שיחת המשקיעים ב־15:00 שעון ישראל. שעת הפרסום המדויקת לא צוינה",
-      "call_at": "2026-12-17T15:00:00+02:00",
-      "expires_at": "2026-12-17T15:00:00+02:00",
-      "confirmed": true,
-      "source_url": "https://newsroom.accenture.com/news/2026/accenture-to-announce-first-quarter-fiscal-2027-results"
-    },
-    {
-      "company": "General Mills",
-      "ticker": "GIS",
-      "report_date": "2026-12-17",
-      "release_window": "בבוקר לפי שעון מרכז ארה״ב, לפני שיחת המשקיעים. שעת פרסום מדויקת לא צוינה",
-      "call_at": "2026-12-17T16:00:00+02:00",
-      "expires_at": "2026-12-17T16:00:00+02:00",
-      "confirmed": true,
-      "source_url": "https://investors.generalmills.com/press-releases/press-release-details/2026/General-Mills-to-Webcast-Fiscal-2027-Second-Quarter-Earnings-Results-on-December-17-2026/default.aspx"
-    },
-    {
-      "company": "Cintas",
-      "ticker": "CTAS",
-      "report_date": "2026-12-17",
-      "release_window": "שעת פרסום הדוח לא צוינה בהודעת החברה",
-      "call_at": "2026-12-17T17:00:00+02:00",
-      "expires_at": "2026-12-17T17:00:00+02:00",
-      "confirmed": true,
-      "source_url": "https://www.cintas.com/about/newsroom/details/news/2026/12/03/cintas-corporation-announces-webcast-for-second-quarter-fiscal-year-2027-results/"
-    },
-    {
-      "company": "Micron",
-      "ticker": "MU",
-      "report_date": "2026-12-17",
-      "release_window": "שעת פרסום הדוח לא צוינה בהודעת החברה",
-      "call_at": "2026-12-17T23:30:00+02:00",
-      "expires_at": "2026-12-17T23:30:00+02:00",
-      "confirmed": true,
-      "source_url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx"
-    },
-    {
-      "company": "Nike",
-      "ticker": "NKE",
-      "report_date": "2026-12-17",
-      "release_window": "אחרי נעילת וול סטריט, בסביבות 23:15 שעון ישראל",
-      "call_at": "2026-12-18T00:00:00+02:00",
-      "expires_at": "2026-12-18T00:00:00+02:00",
-      "confirmed": true,
-      "source_url": "https://investors.nike.com/news-events/press-releases/detail/580/nike-inc-announces-second-quarter-fiscal-2027-earnings-and-conference-call"
-    },
     {
       "company": "Darden Restaurants",
       "ticker": "DRI",
@@ -59,7 +9,17 @@
       "call_at": "2026-12-18T15:30:00+02:00",
       "expires_at": "2026-12-18T15:30:00+02:00",
       "confirmed": true,
-      "source_url": "https://investor.darden.com/news"
+      "source_url": "https://investor.darden.com/node/29591/pdf"
+    },
+    {
+      "company": "Winnebago Industries",
+      "ticker": "WGO",
+      "report_date": "2026-12-18",
+      "release_window": "לפני פתיחת המסחר בארה״ב. שעת פרסום מדויקת לא צוינה",
+      "call_at": "2026-12-18T17:00:00+02:00",
+      "expires_at": "2026-12-18T17:00:00+02:00",
+      "confirmed": true,
+      "source_url": "https://winnebago.gcs-web.com/news-releases"
     },
     {
       "company": "Paychex",
@@ -70,6 +30,16 @@
       "expires_at": "2026-12-22T16:30:00+02:00",
       "confirmed": true,
       "source_url": "https://investor.paychex.com/news-events/press-releases/detail/862/paychex-schedules-second-quarter-fiscal-2027-earnings"
+    },
+    {
+      "company": "KB Home",
+      "ticker": "KBH",
+      "report_date": "2026-12-22",
+      "release_window": "אחרי נעילת המסחר בארה״ב ב־22 בדצמבר. שעת פרסום מדויקת לא צוינה. השיחה בחצות שבין 22 ל־23 בדצמבר, שעון ישראל",
+      "call_at": "2026-12-23T00:00:00+02:00",
+      "expires_at": "2026-12-23T00:00:00+02:00",
+      "confirmed": true,
+      "source_url": "https://investor.kbhome.com/company-news/news-releases/press-release-details/2026/KB-HOME-TO-RELEASE-2026-FOURTH-QUARTER-AND-FULL-YEAR-EARNINGS-ON-DECEMBER-22-2026/default.aspx"
     }
   ]
 }
