@@ -1,26 +1,6 @@
 {
-  "checked_at": "2026-12-18T07:32:43+02:00",
+  "checked_at": "2026-12-19T07:31:14+02:00",
   "items": [
-    {
-      "company": "Darden Restaurants",
-      "ticker": "DRI",
-      "report_date": "2026-12-18",
-      "release_window": "לפני פתיחת המסחר בארה״ב. שעת פרסום מדויקת לא צוינה",
-      "call_at": "2026-12-18T15:30:00+02:00",
-      "expires_at": "2026-12-18T15:30:00+02:00",
-      "confirmed": true,
-      "source_url": "https://investor.darden.com/node/29591/pdf"
-    },
-    {
-      "company": "Winnebago Industries",
-      "ticker": "WGO",
-      "report_date": "2026-12-18",
-      "release_window": "לפני פתיחת המסחר בארה״ב. שעת פרסום מדויקת לא צוינה",
-      "call_at": "2026-12-18T17:00:00+02:00",
-      "expires_at": "2026-12-18T17:00:00+02:00",
-      "confirmed": true,
-      "source_url": "https://winnebago.gcs-web.com/news-releases"
-    },
     {
       "company": "Paychex",
       "ticker": "PAYX",
