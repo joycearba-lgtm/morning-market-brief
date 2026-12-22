@@ -1,11 +1,17 @@
 {
-  "date": "2026-12-21",
-  "checked_at": "2026-12-21T15:26:48.770585+02:00",
-  "status": "ok",
-  "editorial_status": "current",
-  "editorial_issues": [],
+  "date": "2026-12-22",
+  "checked_at": "2026-12-22T14:55:24.621403+02:00",
+  "status": "editorial_pending",
+  "editorial_status": "pending",
+  "editorial_issues": [
+    "macro_brief.json: missing valid current-day briefing",
+    "macro_brief.json: invalid or expired editorial timestamp"
+  ],
   "issues": [],
   "warnings": [
-    "Calendar: BLS: HTTPError; date-scoped fallback in use if present"
+    "News: מאקרו ארה״ב: HTTPError",
+    "Calendar: BLS: HTTPError; date-scoped fallback in use if present",
+    "macro_brief.json: missing valid current-day briefing",
+    "macro_brief.json: invalid or expired editorial timestamp"
   ]
 }

@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-21T15:26:35.338359+02:00",
+  "checked_at": "2026-12-22T14:55:11.618853+02:00",
   "israel": {
     "rate_now": {
       "status": "ok",
       "value": 3.25,
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "source": "Bank of Israel official interest API",
       "source_url": "https://boi.org.il/PublicApi/GetInterest",
       "detail": "API rate checked on date shown; not the date of last rate decision"

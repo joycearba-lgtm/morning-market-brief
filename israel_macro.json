@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T15:26:25.003562+02:00",
+  "checked_at": "2026-12-22T14:55:10.242294+02:00",
   "indicators": {
     "israel_cpi_yoy": {
       "status": "ok",
@@ -11,8 +11,12 @@
       "note": "CBS percentYear field, not calculated from mixed index base series"
     },
     "israel_unemployment": {
-      "status": "unavailable",
-      "reason": "HTTPError: HTTP Error 403: Forbidden"
+      "status": "ok",
+      "value": 3.06,
+      "unit": "%",
+      "observation_period": "2026-10",
+      "source": "OECD via FRED – Israel unemployment, seasonally adjusted, age 15+",
+      "source_url": "https://fred.stlouisfed.org/series/LRUNTTTTILM156S"
     }
   },
   "status": "ok"
