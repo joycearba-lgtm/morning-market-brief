@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-22",
-  "checked_at": "2026-12-22T14:55:24.621403+02:00",
+  "date": "2026-12-23",
+  "checked_at": "2026-12-23T14:36:25.786355+02:00",
   "status": "editorial_pending",
   "editorial_status": "pending",
   "editorial_issues": [
@@ -9,7 +9,7 @@
   ],
   "issues": [],
   "warnings": [
-    "News: מאקרו ארה״ב: HTTPError",
+    "News: מאקרו ישראל: HTTPError",
     "Calendar: BLS: HTTPError; date-scoped fallback in use if present",
     "macro_brief.json: missing valid current-day briefing",
     "macro_brief.json: invalid or expired editorial timestamp"
