@@ -1,25 +1,55 @@
 {
-  "checked_at": "2026-12-21T07:36:39+02:00",
+  "checked_at": "2026-12-24T07:34:07+02:00",
   "items": [
     {
-      "company": "Paychex",
-      "ticker": "PAYX",
-      "report_date": "2026-12-22",
-      "release_window": "לפני פתיחת המסחר בארה״ב. שעת פרסום מדויקת לא צוינה",
-      "call_at": "2026-12-22T16:30:00+02:00",
-      "expires_at": "2026-12-22T16:30:00+02:00",
+      "company": "RPM International",
+      "ticker": "RPM",
+      "report_date": "2027-01-05",
+      "release_window": "סביב 13:45 בשעון ישראל, לפי החברה",
+      "call_at": "2027-01-05T17:00:00+02:00",
+      "expires_at": "2027-01-05T17:00:00+02:00",
       "confirmed": true,
-      "source_url": "https://investor.paychex.com/news-events/press-releases/detail/862/paychex-schedules-second-quarter-fiscal-2027-earnings"
+      "source_url": "https://www.rpminc.com/media/2nfjbiuk/2q27-rpm-conference-call-release.pdf"
     },
     {
-      "company": "KB Home",
-      "ticker": "KBH",
-      "report_date": "2026-12-22",
-      "release_window": "אחרי נעילת המסחר בארה״ב ב־22 בדצמבר. שעת פרסום מדויקת לא צוינה. השיחה בחצות שבין 22 ל־23 בדצמבר, שעון ישראל",
-      "call_at": "2026-12-23T00:00:00+02:00",
-      "expires_at": "2026-12-23T00:00:00+02:00",
+      "company": "Conagra Brands",
+      "ticker": "CAG",
+      "report_date": "2027-01-06",
+      "release_window": "בבוקר בארה״ב, לפני השיחה. שעת פרסום מדויקת לא צוינה",
+      "call_at": "2027-01-06T16:30:00+02:00",
+      "expires_at": "2027-01-06T16:30:00+02:00",
       "confirmed": true,
-      "source_url": "https://investor.kbhome.com/company-news/news-releases/press-release-details/2026/KB-HOME-TO-RELEASE-2026-FOURTH-QUARTER-AND-FULL-YEAR-EARNINGS-ON-DECEMBER-22-2026/default.aspx"
+      "source_url": "https://www.conagrabrands.com/news-room/news-conagra-brands-to-release-fiscal-2027-second-quarter-earnings-on-january-6-2027-prn-122975"
+    },
+    {
+      "company": "Constellation Brands",
+      "ticker": "STZ",
+      "report_date": "2027-01-06",
+      "release_window": "אחרי נעילת המסחר בארה״ב ב־6 בינואר. שעת פרסום מדויקת לא צוינה",
+      "call_at": "2027-01-07T15:00:00+02:00",
+      "expires_at": "2027-01-07T15:00:00+02:00",
+      "confirmed": true,
+      "source_url": "https://ir.cbrands.com/news-events/press-releases/detail/349/constellation-brands-to-report-third-quarter-fiscal-2027-financial-results-on-january-6-2027-after-market-close-and-host-conference-call-on-january-7-2027-at-8-00-am-et"
+    },
+    {
+      "company": "TD SYNNEX",
+      "ticker": "SNX",
+      "report_date": "2027-01-07",
+      "release_window": "לפני פתיחת המסחר בארה״ב. חומרי הדוח באתר החברה צפויים סביב 14:00 בשעון ישראל",
+      "call_at": "2027-01-07T16:00:00+02:00",
+      "expires_at": "2027-01-07T16:00:00+02:00",
+      "confirmed": true,
+      "source_url": "https://ir.tdsynnex.com/news/news-details/2026/TD-SYNNEX-to-Announce-Fiscal-2026-Full-Year-and-Fourth-Quarter-Results-on-January-7-2027/"
+    },
+    {
+      "company": "Applied Digital",
+      "ticker": "APLD",
+      "report_date": "2027-01-07",
+      "release_window": "אחרי נעילת המסחר בארה״ב ב־7 בינואר. שעת פרסום מדויקת לא צוינה. השיחה בחצות שבין 7 ל־8 בינואר בשעון ישראל",
+      "call_at": "2027-01-08T00:00:00+02:00",
+      "expires_at": "2027-01-08T00:00:00+02:00",
+      "confirmed": true,
+      "source_url": "https://ir.applieddigital.com/news-events/press-releases/detail/169/applied-digital-sets-fiscal-second-quarter-2027-conference"
     }
   ]
 }
