@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-25T02:09:49.932169+00:00",
+  "checked_at": "2026-12-25T09:53:07.231177+00:00",
   "status": "ok",
   "symbol": "USDILS=X",
   "source": "Yahoo Finance",
   "type": "delayed_market_quote",
-  "value": 3.2937,
-  "market_time": "2026-12-25T00:17:22+00:00",
+  "value": 3.2733,
+  "market_time": "2026-12-25T07:56:42+00:00",
   "delay_notice": "Indicative delayed market quote, not Bank of Israel representative rate."
 }
