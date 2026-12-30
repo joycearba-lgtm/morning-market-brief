@@ -1,46 +1,46 @@
 {
-  "date": "2026-12-29",
-  "generated_at": "2026-12-29T07:34:23+02:00",
-  "valid_until": "2026-12-30T09:00:00+02:00",
-  "title": "חילופי נגיד בפתח וישראל בוחנת את יצוא הגז",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T07:38:05+02:00",
+  "valid_until": "2026-12-31T09:00:00+02:00",
+  "title": "התשואות בארה״ב עלו, ובישראל נבחנת החשיפה לאשראי נדל״ן",
   "status": "automatic_conditional",
   "editorial_mode": "researched",
-  "methodology": "סקירה מקורית על בסיס הודעות רשמיות ודיווחי שוק מתוארכים. השלכות אפשריות מוצגות בנפרד מהעובדות.",
+  "methodology": "סקירה מקורית המבוססת על הודעות רשמיות ודיווחים מתוארכים, עם הבחנה בין נתוני מסחר להשלכות אפשריות.",
   "morning_summary": {
-    "event": "בנעילת 28 בדצמבר המניות ירדו בתל אביב ובוול סטריט, חוזי הנפט סיימו בירידות ותשואת אג״ח ממשלת ארה״ב לעשר שנים כמעט לא השתנתה.",
-    "impact": "בישראל התחדדו שאלות המימון לקראת חילופי נגיד וגיבוש תקציב, ובארה״ב בלטה הרגישות של מניות הטכנולוגיה והתיירות לסיכונים שונים.",
-    "watch": "ב־30 בדצמבר ב־21:00 יפורסם פרוטוקול הפד. ב־4 בינואר ב־16:00 תתפרסם החלטת בנק ישראל, שהוריד את הריבית ל־3.25% ב־23 בנובמבר. השעות בשעון ישראל.",
-    "change": "מאז סקירת יום שני, שר האנרגיה הורה לבחון מחדש את מדיניות יצוא הגז. במקביל, מניות הגז בלטו בירידות במסחר בתל אביב."
+    "event": "בנעילת 29 בדצמבר המדדים המובילים בתל אביב עלו קלות, וול סטריט וחוזי הנפט ירדו, ותשואת אג״ח ממשלת ארה״ב לעשר שנים עלתה.",
+    "impact": "עליית התשואות בארה״ב מחדדת את השאלה כמה זמן יישאר המימון יקר, הן לחברות שצפויות להרוויח בעיקר בעתיד והן ללווים שצריכים למחזר חוב בקרוב.",
+    "watch": "הערב ב־21:00 יתפרסם פרוטוקול הפד. ב־4 בינואר ב־16:00 יפרסם בנק ישראל החלטת ריבית ותחזית מעודכנת. בהחלטת 23 בנובמבר הריבית בישראל נותרה 3.25%. השעות בשעון ישראל.",
+    "change": "מאז הסקירה הקודמת, תשואת האג״ח האמריקאית לעשר שנים עלתה ומניות הטכנולוגיה נחלשו. בישראל פורסמו פרטים על בדיקת החשיפה של מלווים חוץ־בנקאיים לנדל״ן."
   },
   "sections": [
     {
       "heading": "תמונת מצב",
       "bullets": [
-        "בנעילת 28 בדצמבר המניות ירדו בתל אביב ובוול סטריט, חוזי הנפט סיימו בירידות ותשואת אג״ח ממשלת ארה״ב לעשר שנים כמעט לא השתנתה.",
-        "פרשנות: בישראל התחדדו שאלות המימון לקראת חילופי נגיד וגיבוש תקציב, ובארה״ב בלטה הרגישות של מניות הטכנולוגיה והתיירות לסיכונים שונים."
+        "בנעילת 29 בדצמבר המדדים המובילים בתל אביב עלו קלות, וול סטריט וחוזי הנפט ירדו, ותשואת אג״ח ממשלת ארה״ב לעשר שנים עלתה.",
+        "פרשנות: עליית התשואות בארה״ב מחדדת את השאלה כמה זמן יישאר המימון יקר, הן לחברות שצפויות להרוויח בעיקר בעתיד והן ללווים שצריכים למחזר חוב בקרוב."
       ],
       "sources": [
         {
-          "label": "כלכליסט · נעילת תל אביב, 28.12",
-          "url": "https://www.calcalist.co.il/market/article/b6v611xui"
+          "label": "IsraelFM · נעילת תל אביב, 29.12",
+          "url": "https://he.israel.fm/economy/sykvm-hbvrsh-lnyyrvt-ark-btl-abyb-29-bdtsmbr-2026/"
         },
         {
-          "label": "רויטרס · וול סטריט, 28.12",
-          "url": "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/"
+          "label": "וול סטריט ג׳ורנל · נעילת ארה״ב, 29.12",
+          "url": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-amid-higher-treasury-yields-light-trading-5c830d1b"
         },
         {
-          "label": "וול סטריט ג׳ורנל · אג״ח ארה״ב, 28.12",
-          "url": "https://www.wsj.com/finance/jgbs-consolidate-amid-year-end-holiday-thinned-trade-a2044180"
+          "label": "רויטרס · נעילת חוזי הנפט, 29.12",
+          "url": "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/"
         }
       ],
       "items_meta": [
         {
-          "event_date": "2026-12-28",
+          "event_date": "2026-12-29",
           "kind": "last_session",
-          "session_date": "2026-12-28"
+          "session_date": "2026-12-29"
         },
         {
-          "event_date": "2026-12-28",
+          "event_date": "2026-12-29",
           "kind": "background"
         }
       ]
@@ -48,26 +48,26 @@
     {
       "heading": "ישראל — האירועים והמשמעות לשווקים",
       "bullets": [
-        "אמיר ירון הודיע על סיום כהונתו והציע להישאר עד סוף מרץ לפי הצורך. ממשלת איזנקוט מקדמת תקציב ל־2027–2028. גודל הגירעון יושפע מההכרעה על הוצאות הביטחון ומהמקורות שיימצאו למימונן.",
-        "לפי רויטרס, שר האנרגיה הורה אתמול לבחון את מדיניות יצוא הגז, בין היתר על רקע צורכי החשמל של מרכזי נתונים. הקצאת יותר גז למשק המקומי עשויה לצמצם את הכמות הזמינה לחוזי יצוא חדשים."
+        "ממשלת איזנקוט מקדמת תקציב ל־2027–2028. שרת האוצר הציגה ב־28 בדצמבר כוונה להגיש את התקציבים לצד רפורמות. היקף הוצאות הביטחון ואופן מימונן יקבעו כמה מרחב יישאר לצמצום הגירעון.",
+        "רשות שוק ההון ביקשה ממלווים חוץ־בנקאיים מידע על חשיפתם לבנייה ולנדל״ן, לאחר גידול באשראי לענף במחצית הראשונה של 2026. הבדיקה מתמקדת בין היתר במקורות המימון ובבטוחות."
       ],
       "sources": [
         {
-          "label": "בנק ישראל · מכתב הנגיד, 27.12",
-          "url": "https://www.boi.org.il/publications/pressreleases/27-12-2026b/"
+          "label": "רויטרס · הצעת תקציב, 28.12",
+          "url": "https://www.reuters.com/world/middle-east/israel-submit-budgets-both-2027-2028-finance-minister-says-2026-12-28/"
         },
         {
-          "label": "N12 · תקציב דו־שנתי, 27.12",
-          "url": "https://www.mako.co.il/news-money/2026_q4/Article-5c7291c13e8b2a1033.htm"
+          "label": "רשות שוק ההון · דרישת מידע, 28.12",
+          "url": "https://www.gov.il/he/pages/press_01076"
         },
         {
-          "label": "רויטרס · בחינת יצוא הגז, 28.12",
-          "url": "https://www.reuters.com/business/energy/israel-reassess-natural-gas-export-policy-local-ai-energy-needs-grow-2026-12-28/"
+          "label": "TPS · אשראי לנדל״ן, 29.12",
+          "url": "https://israel.fm/economy/israeli-regulator-probes-non-bank-lenders-real-estate-exposure-amid-15/"
         }
       ],
       "items_meta": [
         {
-          "event_date": "2026-12-27",
+          "event_date": "2026-12-28",
           "kind": "background"
         },
         {
@@ -79,100 +79,99 @@
     {
       "heading": "העולם — מה עומד במוקד",
       "bullets": [
-        "בוול סטריט נחלשו מניות טכנולוגיה גדולות לצד חברות שיט ותיירות. ברקע, ארה״ב תקפה בקובה וטראמפ אמר שיאפשר לחקיקה המגבילה גישה סינית לשבבי בינה מלאכותית מתקדמים להיכנס לתוקף."
+        "מניות טכנולוגיה גדולות נחלשו ב־29 בדצמבר במקביל לעליית תשואות האג״ח. פרוטוקול הפד הערב עשוי להבהיר מה יטה את הכף בהחלטה הבאה. ב־9 בדצמבר הפד העלה את טווח היעד לריבית הפדרלית לבין 4% ל־4.25%."
       ],
       "sources": [
         {
-          "label": "רויטרס · וול סטריט, 28.12",
-          "url": "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/"
+          "label": "וול סטריט ג׳ורנל · נעילת ארה״ב, 29.12",
+          "url": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-amid-higher-treasury-yields-light-trading-5c830d1b"
         },
         {
-          "label": "רויטרס · אסיה, 29.12",
-          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-29/"
-        }
-      ],
-      "items_meta": [
+          "label": "רויטרס · וול סטריט, 29.12",
+          "url": "https://ca.marketscreener.com/news/wall-st-eases-as-ai-worries-rising-yields-spur-caution-ce7959d8dd8df524"
+        },
         {
-          "event_date": "2026-12-28",
-          "kind": "last_session",
-          "session_date": "2026-12-28"
+          "label": "הפד · החלטת ריבית, 9.12",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
         }
       ]
     },
     {
       "heading": "אירופה, אסיה ונפט · בקצרה",
       "bullets": [
-        "באירופה, מדד סטוקס 600 עלה ב־28 בדצמבר בהובלת מניות אנרגיה ומניות מענפים דפנסיביים.",
-        "באסיה, ניקיי ביפן והמניות בדרום קוריאה עלו בתחילת המסחר ב־29 בדצמבר.",
-        "חוזי ברנט ו־WTI התאוששו בתחילת המסחר הבוקר. לפי רויטרס, תקיפות על כלי שיט במצר הורמוז החזירו את תשומת הלב לסיכוני אספקה מהמפרץ."
+        "סטוקס 600 כמעט לא השתנה ב־29 בדצמבר. עליות בבנקים ובאנרגיה קיזזו חולשה בענפים דפנסיביים.",
+        "בתחילת המסחר ב־30 בדצמבר ירדו ניקיי ביפן וקוספי בדרום קוריאה.",
+        "חוזי ברנט ו־WTI ננעלו בירידות ב־29 בדצמבר, אחרי שעלו במהלך היום בעקבות דיווחים על תקיפות מכליות במפרץ."
       ],
       "sources": [
         {
-          "label": "רויטרס · נעילת אירופה, 28.12",
-          "url": "https://new.streetinsider.com/Reuters/European%2Bstocks%2Bstarts%2Bfinal%2Bweek%2Bof%2Byear%2Bhigher%2Bas%2Benergy%2C%2Bdefensives%2Bgain/27515051.html"
+          "label": "רויטרס · אירופה, 29.12",
+          "url": "https://www.reuters.com/markets/europe/european-shares-climb-cuba-does-not-retaliate-us-strikes-2026-12-29/"
         },
         {
-          "label": "רויטרס · אסיה, 29.12",
-          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-29/"
+          "label": "רויטרס · אסיה, 30.12",
+          "url": "https://au.investing.com/news/economy-news/asia-shares-stumble-dollar-steady-ahead-of-fed-minutes-4857038"
         },
         {
-          "label": "רויטרס · חוזי הנפט, 29.12",
+          "label": "רויטרס · נעילת חוזי הנפט, 29.12",
           "url": "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/"
         }
       ],
       "items_meta": [
         {
-          "event_date": "2026-12-28",
+          "event_date": "2026-12-29",
           "kind": "last_session",
-          "session_date": "2026-12-28"
+          "session_date": "2026-12-29"
         },
         {
-          "event_date": "2026-12-29"
+          "event_date": "2026-12-30"
         },
         {
-          "event_date": "2026-12-29"
+          "event_date": "2026-12-29",
+          "kind": "last_session",
+          "session_date": "2026-12-29"
         }
       ]
     },
     {
       "heading": "אירועים קרובים",
       "bullets": [
-        "ב־30 בדצמבר ב־21:00 יפורסם פרוטוקול הפד. ב־4 בינואר ב־16:00 תתפרסם החלטת בנק ישראל, שהוריד את הריבית ל־3.25% ב־23 בנובמבר. השעות בשעון ישראל."
+        "הערב ב־21:00 יתפרסם פרוטוקול הפד. ב־4 בינואר ב־16:00 יפרסם בנק ישראל החלטת ריבית ותחזית מעודכנת. בהחלטת 23 בנובמבר הריבית בישראל נותרה 3.25%. השעות בשעון ישראל."
       ],
       "sources": [
         {
-          "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
-          "label": "הפדרל ריזרב · לוח דצמבר 2026"
+          "label": "הפד · לוח דצמבר",
+          "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
         },
         {
-          "url": "https://www.boi.org.il/roles/monetary-policy/interest-rate-dates/",
-          "label": "בנק ישראל · לוח החלטות 2027"
+          "label": "בנק ישראל · לוח 2027",
+          "url": "https://www.boi.org.il/roles/monetary-policy/interest-rate-dates/"
         },
         {
-          "url": "https://www.boi.org.il/publications/pressreleases/23-11-26/",
-          "label": "בנק ישראל · החלטת 23.11"
+          "label": "בנק ישראל · החלטת ריבית, 23.11",
+          "url": "https://www.boi.org.il/publications/pressreleases/23-11-26/"
         }
       ]
     }
   ],
   "advisor": [
     {
-      "title": "מה יקבע את תשואת האג״ח הארוכה בישראל",
-      "insight": "חילופי הנגיד מפנים תשומת לב לתוואי הריבית, ובמקביל התקציב יקבע כמה המדינה תצטרך לגייס. אם הוצאות הביטחון יגדלו בלי מימון מקביל, גיוס חוב מוגבר עשוי להכביד על מחירי האג״ח הארוכות.",
-      "client_impact": "לכן תשואת האג״ח הארוכה יכולה לעלות גם כשהריבית הקצרה נשארת יציבה.",
-      "reference": "בנק ישראל ו־N12 · 27.12",
-      "source_url": "https://www.boi.org.il/publications/pressreleases/27-12-2026b/",
-      "event_date": "2026-12-27"
+      "title": "אשראי נדל״ן ומועדי פירעון",
+      "insight": "בדיקת רשות שוק ההון מפנה את תשומת הלב לפער בין מועד החזר ההלוואות למועד שבו המלווה עצמו צריך לפרוע חוב. עיכוב בפרויקט עלול לדחות תקבולים בדיוק כשהמלווה צריך לגייס מחדש.",
+      "client_impact": "בטוחה עשויה לצמצם הפסד, אבל מימושה יכול לקחת זמן.",
+      "reference": "רשות שוק ההון · 28.12; TPS · 29.12",
+      "source_url": "https://israel.fm/economy/israeli-regulator-probes-non-bank-lenders-real-estate-exposure-amid-15/",
+      "event_date": "2026-12-28"
     },
     {
-      "title": "מה בחינת היצוא משנה בשווי מאגרי הגז",
-      "insight": "השווי של שותפות גז תלוי גם בשוק שאליו תוכל למכור את התפוקה. אם יותר גז יישמר בישראל, היקף היצוא העתידי עשוי לקטון, וביקוש מקומי חזק עשוי לקזז חלק מההשפעה.",
-      "client_impact": "ההשפעה על התזרים תלויה במחירי המכירה ובכמות שכבר מחויבת בחוזים.",
-      "reference": "רויטרס · 28.12",
-      "source_url": "https://www.reuters.com/business/energy/israel-reassess-natural-gas-export-policy-local-ai-energy-needs-grow-2026-12-28/",
-      "event_date": "2026-12-28"
+      "title": "תשואות האג״ח ושווי מניות הצמיחה",
+      "insight": "כשחלק גדול משווי החברה נשען על רווחים שיגיעו בעוד שנים, עלייה מתמשכת בתשואות עשויה להקטין את הערך הנוכחי שלהם.",
+      "client_impact": "פרוטוקול הפד יכול לסייע להבין אם השוק מתמחר ריבית גבוהה לזמן ממושך, ומה המשמעות למניות שנשענות על רווחים עתידיים.",
+      "reference": "וול סטריט ג׳ורנל · 29.12; הפד · 9.12",
+      "source_url": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-amid-higher-treasury-yields-light-trading-5c830d1b",
+      "event_date": "2026-12-29"
     }
   ],
   "takeaway": "",
-  "audio_market_summary": "בנעילת 28.12, ת״א 35 ירד ב־0.32% ות״א 125 ירד בכ־0.6%. בוול סטריט, בנעילת 28.12, אס אנד פי 500 ירד ב־0.16%, נאסד״ק קומפוזיט ירד ב־0.38% ודאו ג׳ונס ירד ב־0.11%."
+  "audio_market_summary": "בנעילת 29.12, ת״א 35 עלה ב־0.13% ות״א 125 עלה ב־0.10%. בוול סטריט, בנעילת 29.12, אס אנד פי 500 ירד ב־0.34%, נאסד״ק קומפוזיט ירד ב־0.61% ודאו ג׳ונס ירד ב־0.05%."
 }

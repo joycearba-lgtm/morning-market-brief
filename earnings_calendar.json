@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-29T07:34:23+02:00",
+  "checked_at": "2026-12-30T07:38:05+02:00",
   "items": [
     {
       "company": "RPM International",
@@ -63,16 +63,6 @@
       "source_url": "https://ir.tdsynnex.com/news/news-details/2026/TD-SYNNEX-to-Announce-Fiscal-2026-Full-Year-and-Fourth-Quarter-Results-on-January-7-2027/"
     },
     {
-      "company": "Lamb Weston",
-      "ticker": "LW",
-      "report_date": "2027-01-07",
-      "release_window": "סביב 15:00 בשעון ישראל לפי הודעת החברה",
-      "call_at": "2027-01-07T16:00:00+02:00",
-      "expires_at": "2027-01-07T16:00:00+02:00",
-      "confirmed": true,
-      "source_url": "https://lambweston.gcs-web.com/news-releases/news-release-details/lamb-weston-announce-fiscal-year-2027-second-quarter-financial"
-    },
-    {
       "company": "Applied Digital",
       "ticker": "APLD",
       "report_date": "2027-01-07",
@@ -81,6 +71,16 @@
       "expires_at": "2027-01-08T00:00:00+02:00",
       "confirmed": true,
       "source_url": "https://ir.applieddigital.com/news-events/press-releases/detail/169/applied-digital-sets-fiscal-second-quarter-2027-conference"
+    },
+    {
+      "company": "Albertsons Companies",
+      "ticker": "ACI",
+      "report_date": "2027-01-12",
+      "release_window": "אחרי נעילת המסחר בארה״ב ב־12 בינואר. שעת פרסום מדויקת לא צוינה. השיחה בחצות שבין 12 ל־13 בינואר בשעון ישראל",
+      "call_at": "2027-01-13T00:00:00+02:00",
+      "expires_at": "2027-01-13T00:00:00+02:00",
+      "confirmed": true,
+      "source_url": "https://www.businesswire.com/news/home/20261229235981/en/Albertsons-Companies-Announces-Third-Quarter-Fiscal-2026-Earnings-Release-and-Conference-Call-Date"
     }
   ]
 }
