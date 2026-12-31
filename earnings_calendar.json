@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-30T07:38:05+02:00",
+  "checked_at": "2026-12-31T07:33:11+02:00",
   "items": [
     {
       "company": "RPM International",
@@ -10,16 +10,6 @@
       "expires_at": "2027-01-05T17:00:00+02:00",
       "confirmed": true,
       "source_url": "https://www.rpminc.com/media/2nfjbiuk/2q27-rpm-conference-call-release.pdf"
-    },
-    {
-      "company": "Conagra Brands",
-      "ticker": "CAG",
-      "report_date": "2027-01-06",
-      "release_window": "בבוקר בארה״ב, לפני השיחה. שעת פרסום מדויקת לא צוינה",
-      "call_at": "2027-01-06T16:30:00+02:00",
-      "expires_at": "2027-01-06T16:30:00+02:00",
-      "confirmed": true,
-      "source_url": "https://www.conagrabrands.com/news-room/news-conagra-brands-to-release-fiscal-2027-second-quarter-earnings-on-january-6-2027-prn-122975"
     },
     {
       "company": "Constellation Brands",
@@ -40,17 +30,6 @@
       "expires_at": "2027-01-07T08:30:00+02:00",
       "confirmed": true,
       "source_url": "https://www.rorze.com/ir/calender/"
-    },
-    {
-      "company": "Acuity",
-      "ticker": "AYI",
-      "report_date": "2027-01-07",
-      "release_window": "פרסום ב־13:00 בשעון ישראל לפי הודעת החברה",
-      "release_at": "2027-01-07T13:00:00+02:00",
-      "call_at": "2027-01-07T15:00:00+02:00",
-      "expires_at": "2027-01-07T13:00:00+02:00",
-      "confirmed": true,
-      "source_url": "https://investors.acuityinc.com/news-releases/news-release-details/acuity-announce-fiscal-2027-first-quarter-results-january-7-2027"
     },
     {
       "company": "TD SYNNEX",
@@ -81,6 +60,26 @@
       "expires_at": "2027-01-13T00:00:00+02:00",
       "confirmed": true,
       "source_url": "https://www.businesswire.com/news/home/20261229235981/en/Albertsons-Companies-Announces-Third-Quarter-Fiscal-2026-Earnings-Release-and-Conference-Call-Date"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "ticker": "JPM",
+      "report_date": "2027-01-14",
+      "release_window": "סביב 14:00 בשעון ישראל לפי החברה",
+      "call_at": "2027-01-14T15:30:00+02:00",
+      "expires_at": "2027-01-14T15:30:00+02:00",
+      "confirmed": true,
+      "source_url": "https://www.jpmorganchase.com/ir/news/2026/jpmc-to-host-fourth-quarter-and-full-year-2026-earnings-call"
+    },
+    {
+      "company": "Citigroup",
+      "ticker": "C",
+      "report_date": "2027-01-14",
+      "release_window": "סביב 15:00 בשעון ישראל לפי החברה",
+      "call_at": "2027-01-14T18:00:00+02:00",
+      "expires_at": "2027-01-14T18:00:00+02:00",
+      "confirmed": true,
+      "source_url": "https://www.citigroup.com/global/news/press-release/2025/citi-third-fourth-quarter-2025-and-2026-earnings-calls"
     }
   ]
 }
