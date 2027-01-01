@@ -1,16 +1,6 @@
 {
-  "checked_at": "2026-12-31T07:33:11+02:00",
+  "checked_at": "2027-01-01T07:31:13+02:00",
   "items": [
-    {
-      "company": "RPM International",
-      "ticker": "RPM",
-      "report_date": "2027-01-05",
-      "release_window": "סביב 13:45 בשעון ישראל, לפי החברה",
-      "call_at": "2027-01-05T17:00:00+02:00",
-      "expires_at": "2027-01-05T17:00:00+02:00",
-      "confirmed": true,
-      "source_url": "https://www.rpminc.com/media/2nfjbiuk/2q27-rpm-conference-call-release.pdf"
-    },
     {
       "company": "Constellation Brands",
       "ticker": "STZ",
@@ -20,16 +10,6 @@
       "expires_at": "2027-01-07T15:00:00+02:00",
       "confirmed": true,
       "source_url": "https://ir.cbrands.com/news-events/press-releases/detail/349/constellation-brands-to-report-third-quarter-fiscal-2027-financial-results-on-january-6-2027-after-market-close-and-host-conference-call-on-january-7-2027-at-8-00-am-et"
-    },
-    {
-      "company": "RORZE",
-      "ticker": "6323",
-      "report_date": "2027-01-07",
-      "release_window": "פרסום ב־08:30 בשעון ישראל. מועד שיחת משקיעים לא צוין",
-      "release_at": "2027-01-07T08:30:00+02:00",
-      "expires_at": "2027-01-07T08:30:00+02:00",
-      "confirmed": true,
-      "source_url": "https://www.rorze.com/ir/calender/"
     },
     {
       "company": "TD SYNNEX",
@@ -72,6 +52,16 @@
       "source_url": "https://www.jpmorganchase.com/ir/news/2026/jpmc-to-host-fourth-quarter-and-full-year-2026-earnings-call"
     },
     {
+      "company": "Morgan Stanley",
+      "ticker": "MS",
+      "report_date": "2027-01-14",
+      "release_window": "סביב 14:30 בשעון ישראל לפי החברה",
+      "call_at": "2027-01-14T16:30:00+02:00",
+      "expires_at": "2027-01-14T16:30:00+02:00",
+      "confirmed": true,
+      "source_url": "https://www.morganstanley.com/press-releases/morgan-stanley-schedules-4q-and-fy-2026-investor-call"
+    },
+    {
       "company": "Citigroup",
       "ticker": "C",
       "report_date": "2027-01-14",
@@ -80,6 +70,16 @@
       "expires_at": "2027-01-14T18:00:00+02:00",
       "confirmed": true,
       "source_url": "https://www.citigroup.com/global/news/press-release/2025/citi-third-fourth-quarter-2025-and-2026-earnings-calls"
+    },
+    {
+      "company": "BNY",
+      "ticker": "BNY",
+      "report_date": "2027-01-15",
+      "release_window": "סביב 13:30 בשעון ישראל לפי החברה",
+      "call_at": "2027-01-15T18:00:00+02:00",
+      "expires_at": "2027-01-15T18:00:00+02:00",
+      "confirmed": true,
+      "source_url": "https://www.bny.com/corporate/global/en/about-us/newsroom/press-release/bny-announces-conference-calls-to-review-earnings-in-2027-130473.html"
     }
   ]
 }
