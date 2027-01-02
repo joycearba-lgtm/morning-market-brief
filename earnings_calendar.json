@@ -1,16 +1,6 @@
 {
-  "checked_at": "2027-01-01T07:31:13+02:00",
+  "checked_at": "2027-01-02T07:33:33+02:00",
   "items": [
-    {
-      "company": "Constellation Brands",
-      "ticker": "STZ",
-      "report_date": "2027-01-06",
-      "release_window": "אחרי נעילת המסחר בארה״ב ב־6 בינואר. שעת פרסום מדויקת לא צוינה",
-      "call_at": "2027-01-07T15:00:00+02:00",
-      "expires_at": "2027-01-07T15:00:00+02:00",
-      "confirmed": true,
-      "source_url": "https://ir.cbrands.com/news-events/press-releases/detail/349/constellation-brands-to-report-third-quarter-fiscal-2027-financial-results-on-january-6-2027-after-market-close-and-host-conference-call-on-january-7-2027-at-8-00-am-et"
-    },
     {
       "company": "TD SYNNEX",
       "ticker": "SNX",
@@ -30,16 +20,6 @@
       "expires_at": "2027-01-08T00:00:00+02:00",
       "confirmed": true,
       "source_url": "https://ir.applieddigital.com/news-events/press-releases/detail/169/applied-digital-sets-fiscal-second-quarter-2027-conference"
-    },
-    {
-      "company": "Albertsons Companies",
-      "ticker": "ACI",
-      "report_date": "2027-01-12",
-      "release_window": "אחרי נעילת המסחר בארה״ב ב־12 בינואר. שעת פרסום מדויקת לא צוינה. השיחה בחצות שבין 12 ל־13 בינואר בשעון ישראל",
-      "call_at": "2027-01-13T00:00:00+02:00",
-      "expires_at": "2027-01-13T00:00:00+02:00",
-      "confirmed": true,
-      "source_url": "https://www.businesswire.com/news/home/20261229235981/en/Albertsons-Companies-Announces-Third-Quarter-Fiscal-2026-Earnings-Release-and-Conference-Call-Date"
     },
     {
       "company": "JPMorgan Chase",
@@ -62,6 +42,16 @@
       "source_url": "https://www.morganstanley.com/press-releases/morgan-stanley-schedules-4q-and-fy-2026-investor-call"
     },
     {
+      "company": "Wells Fargo",
+      "ticker": "WFC",
+      "report_date": "2027-01-14",
+      "release_window": "סביב 14:00 בשעון ישראל לפי החברה",
+      "call_at": "2027-01-14T17:00:00+02:00",
+      "expires_at": "2027-01-14T17:00:00+02:00",
+      "confirmed": true,
+      "source_url": "https://newsroom.wf.com/news-releases/news-details/2026/Wells-Fargo-Updates-2026-Earnings-Release-Date-Information/default.aspx"
+    },
+    {
       "company": "Citigroup",
       "ticker": "C",
       "report_date": "2027-01-14",
@@ -70,6 +60,16 @@
       "expires_at": "2027-01-14T18:00:00+02:00",
       "confirmed": true,
       "source_url": "https://www.citigroup.com/global/news/press-release/2025/citi-third-fourth-quarter-2025-and-2026-earnings-calls"
+    },
+    {
+      "company": "Bank of America",
+      "ticker": "BAC",
+      "report_date": "2027-01-15",
+      "release_window": "סביב 13:45 בשעון ישראל לפי החברה",
+      "call_at": "2027-01-15T15:30:00+02:00",
+      "expires_at": "2027-01-15T15:30:00+02:00",
+      "confirmed": true,
+      "source_url": "https://www.nasdaq.com/press-release/bank-america-announces-fourth-quarter-2026-and-quarterly-2027-financial-reporting"
     },
     {
       "company": "BNY",
